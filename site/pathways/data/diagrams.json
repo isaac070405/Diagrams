@@ -1,0 +1,8351 @@
+{
+ "_note": "Schematic pathway drawn after textbook figures. No measured values. Layout is in SVG units (viewBox). Each node can cite a verified source and link to another site key.",
+ "groups": [
+  {
+   "id": "energy",
+   "name": {
+    "en": "Energy metabolism",
+    "zh-Hant": "能量代謝"
+   }
+  },
+  {
+   "id": "photo",
+   "name": {
+    "en": "Photosynthesis",
+    "zh-Hant": "光合作用"
+   }
+  },
+  {
+   "id": "chemo",
+   "name": {
+    "en": "Chemosynthesis",
+    "zh-Hant": "化能合成"
+   }
+  },
+  {
+   "id": "gene",
+   "name": {
+    "en": "Gene expression",
+    "zh-Hant": "基因表達"
+   }
+  },
+  {
+   "id": "cell",
+   "name": {
+    "en": "Cell death and signalling",
+    "zh-Hant": "細胞死亡與訊號"
+   }
+  },
+  {
+   "id": "digest",
+   "name": {
+    "en": "Digestion",
+    "zh-Hant": "消化"
+   }
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "etc-pathway",
+   "name": {
+    "en": "Electron transport chain",
+    "zh-Hant": "電子傳遞鏈"
+   },
+   "summary": {
+    "en": "Electrons from NADH and succinate pass through complexes I to IV in the inner mitochondrial membrane. Complexes I, III and IV pump protons into the intermembrane space, and ATP synthase uses the returning protons to make ATP.",
+    "zh-Hant": "NADH 與琥珀酸的電子經內膜上的複合體 I 至 IV 傳遞。複合體 I、III、IV 把質子泵入膜間腔，ATP 合酶利用回流的質子合成 ATP。"
+   },
+   "cite": ["fernandez-vizarra-2020"],
+   "viewBox": [
+    860,
+    430
+   ],
+   "bands": [
+    {
+     "id": "ims",
+     "y": 0,
+     "h": 180
+    },
+    {
+     "id": "mem",
+     "y": 180,
+     "h": 90
+    },
+    {
+     "id": "matrix",
+     "y": 270,
+     "h": 160
+    }
+   ],
+   "labels": [
+    {
+     "x": 20,
+     "y": 36,
+     "anchor": "start",
+     "text": {
+      "en": "Intermembrane space",
+      "zh-Hant": "膜間腔"
+     }
+    },
+    {
+     "x": 20,
+     "y": 412,
+     "anchor": "start",
+     "text": {
+      "en": "Matrix",
+      "zh-Hant": "基質"
+     }
+    },
+    {
+     "x": 305,
+     "y": 262,
+     "anchor": "middle",
+     "text": {
+      "en": "Inner membrane",
+      "zh-Hant": "內膜"
+     }
+    },
+    {
+     "x": 90,
+     "y": 352,
+     "anchor": "middle",
+     "text": {
+      "en": "NADH",
+      "zh-Hant": "NADH"
+     }
+    },
+    {
+     "x": 210,
+     "y": 352,
+     "anchor": "middle",
+     "text": {
+      "en": "Succinate",
+      "zh-Hant": "琥珀酸"
+     }
+    },
+    {
+     "x": 605,
+     "y": 352,
+     "anchor": "middle",
+     "text": {
+      "en": "½ O₂ → H₂O",
+      "zh-Hant": "½ O₂ → H₂O"
+     }
+    },
+    {
+     "x": 765,
+     "y": 372,
+     "anchor": "middle",
+     "text": {
+      "en": "ADP + Pi → ATP",
+      "zh-Hant": "ADP + Pi → ATP"
+     }
+    }
+   ],
+   "edges": [
+    {
+     "type": "electron",
+     "pts": [
+      [
+       90,
+       338
+      ],
+      [
+       90,
+       278
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       210,
+       338
+      ],
+      [
+       210,
+       278
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       140,
+       180
+      ],
+      [
+       305,
+       180
+      ],
+      [
+       305,
+       203
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       250,
+       232
+      ],
+      [
+       269,
+       230
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       341,
+       222
+      ],
+      [
+       374,
+       222
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       440,
+       168
+      ],
+      [
+       498,
+       133
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       542,
+       133
+      ],
+      [
+       595,
+       168
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       605,
+       278
+      ],
+      [
+       605,
+       336
+      ]
+     ]
+    },
+    {
+     "type": "proton",
+     "pts": [
+      [
+       65,
+       262
+      ],
+      [
+       65,
+       92
+      ]
+     ]
+    },
+    {
+     "type": "proton",
+     "pts": [
+      [
+       400,
+       262
+      ],
+      [
+       400,
+       92
+      ]
+     ]
+    },
+    {
+     "type": "proton",
+     "pts": [
+      [
+       580,
+       262
+      ],
+      [
+       580,
+       92
+      ]
+     ]
+    },
+    {
+     "type": "proton",
+     "pts": [
+      [
+       740,
+       92
+      ],
+      [
+       740,
+       163
+      ]
+     ]
+    },
+    {
+     "type": "flow",
+     "pts": [
+      [
+       765,
+       338
+      ],
+      [
+       765,
+       358
+      ]
+     ]
+    }
+   ],
+   "nodes": [
+    {
+     "id": "cI",
+     "kind": "complex",
+     "x": 40,
+     "y": 165,
+     "w": 100,
+     "h": 110,
+     "color": "#B0563A",
+     "name": {
+      "en": "Complex I",
+      "zh-Hant": "複合體 I"
+     },
+     "sub": {
+      "en": "NADH dehydrogenase",
+      "zh-Hant": "NADH 脫氫酶"
+     },
+     "text": {
+      "en": "Takes electrons from NADH and passes them on to coenzyme Q. The energy released is used to pump protons from the matrix into the intermembrane space. The human structure is PDB 5XTD.",
+      "zh-Hant": "接收 NADH 的電子並傳給輔酶 Q，釋出的能量用於把質子由基質泵入膜間腔。人類結構為 PDB 5XTD。"
+     },
+     "cite": ["guo-2017", "fernandez-vizarra-2020"],
+     "links": ["pdb:5XTD", "diag:respiration", "diag:electron-path"]
+    },
+    {
+     "id": "cII",
+     "kind": "complex",
+     "x": 170,
+     "y": 190,
+     "w": 80,
+     "h": 85,
+     "color": "#8A5A12",
+     "name": {
+      "en": "Complex II",
+      "zh-Hant": "複合體 II"
+     },
+     "sub": {
+      "en": "Succinate dehydrogenase",
+      "zh-Hant": "琥珀酸脫氫酶"
+     },
+     "text": {
+      "en": "One of the four multimeric enzymes of the chain. It passes electrons from succinate to coenzyme Q and, unlike complexes I, III and IV, does not pump protons.",
+      "zh-Hant": "電子傳遞鏈四個多聚體酶之一，把琥珀酸的電子傳給輔酶 Q。與複合體 I、III、IV 不同，它不泵質子。"
+     },
+     "cite": ["fernandez-vizarra-2020"],
+     "links": ["diag:electron-path"]
+    },
+    {
+     "id": "cQ",
+     "kind": "carrier",
+     "x": 305,
+     "y": 222,
+     "rx": 36,
+     "ry": 18,
+     "color": "#55662B",
+     "name": {
+      "en": "Coenzyme Q",
+      "zh-Hant": "輔酶 Q"
+     },
+     "sub": {
+      "en": "Ubiquinone",
+      "zh-Hant": "泛醌"
+     },
+     "text": {
+      "en": "A mobile electron carrier that moves within the inner membrane. It carries electrons from complexes I and II to complex III.",
+      "zh-Hant": "在內膜內移動的電子載體，把複合體 I 與 II 的電子運到複合體 III。"
+     },
+     "cite": ["fernandez-vizarra-2020"]
+    },
+    {
+     "id": "cIII",
+     "kind": "complex",
+     "x": 375,
+     "y": 165,
+     "w": 90,
+     "h": 110,
+     "color": "#7A4A8C",
+     "name": {
+      "en": "Complex III",
+      "zh-Hant": "複合體 III"
+     },
+     "sub": {
+      "en": "Cytochrome bc1",
+      "zh-Hant": "細胞色素 bc1"
+     },
+     "text": {
+      "en": "Takes electrons from coenzyme Q and passes them to cytochrome c. It also pumps protons into the intermembrane space.",
+      "zh-Hant": "接收輔酶 Q 的電子並傳給細胞色素 c，同時把質子泵入膜間腔。"
+     },
+     "cite": ["fernandez-vizarra-2020"],
+     "links": ["diag:electron-path"]
+    },
+    {
+     "id": "cC",
+     "kind": "carrier",
+     "x": 520,
+     "y": 120,
+     "rx": 42,
+     "ry": 20,
+     "color": "#2F6F6F",
+     "name": {
+      "en": "Cytochrome c",
+      "zh-Hant": "細胞色素 c"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "A small mobile electron carrier in the intermembrane space. It carries electrons from complex III to complex IV.",
+      "zh-Hant": "膜間腔內的小型移動電子載體，把複合體 III 的電子運到複合體 IV。"
+     },
+     "cite": ["fernandez-vizarra-2020"]
+    },
+    {
+     "id": "cIV",
+     "kind": "complex",
+     "x": 560,
+     "y": 165,
+     "w": 90,
+     "h": 110,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "Complex IV",
+      "zh-Hant": "複合體 IV"
+     },
+     "sub": {
+      "en": "Cytochrome c oxidase",
+      "zh-Hant": "細胞色素 c 氧化酶"
+     },
+     "text": {
+      "en": "Passes electrons from cytochrome c to oxygen and reduces the oxygen to water. The electron transfer is coupled to proton translocation across the membrane.",
+      "zh-Hant": "把細胞色素 c 的電子傳給氧，並把氧還原成水。電子傳遞與質子跨膜轉運偶聯。"
+     },
+     "cite": ["michel-1998"],
+     "links": ["diag:electron-path"]
+    },
+    {
+     "id": "cV",
+     "kind": "synthase",
+     "x": 710,
+     "y": 165,
+     "w": 110,
+     "h": 170,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "ATP synthase",
+      "zh-Hant": "ATP 合酶"
+     },
+     "sub": {
+      "en": "Complex V",
+      "zh-Hant": "複合體 V"
+     },
+     "text": {
+      "en": "F1 sits in the matrix and Fo in the inner membrane. Protons flow back through it from the intermembrane space, and the energy of this proton gradient drives the phosphorylation of ADP to ATP.",
+      "zh-Hant": "F1 位於基質，Fo 位於內膜。質子由膜間腔經它流回基質，此質子梯度的能量驅動 ADP 磷酸化成 ATP。"
+     },
+     "cite": ["jonckheere-2012"]
+    }
+   ],
+   "legend": [
+    {
+     "type": "electron",
+     "label": {
+      "en": "Electron flow",
+      "zh-Hant": "電子流向"
+     }
+    },
+    {
+     "type": "proton",
+     "label": {
+      "en": "Proton flow (H⁺)",
+      "zh-Hant": "質子流向（H⁺）"
+     }
+    }
+   ],
+   "group": "energy"
+  },
+  {
+   "id": "nutrient-absorption",
+   "name": {
+    "en": "Digestion and absorption in the small intestine",
+    "zh-Hant": "小腸的消化與吸收"
+   },
+   "summary": {
+    "en": "Carbohydrate, protein and fat are digested in the lumen and at the brush border, taken up by enterocytes, and leave through the basolateral side. Sugars and amino acids enter the blood capillary and go to the liver. Fat leaves as chylomicrons into the lacteal.",
+    "zh-Hant": "碳水化合物、蛋白質與脂肪在腸腔及刷狀緣被消化，由腸細胞吸收，再從基底外側離開。糖與胺基酸進入血液微血管並運往肝臟，脂肪則以乳糜微粒形式進入乳糜管。"
+   },
+   "cite": ["drozdowski-2006", "miner-williams-2014", "iqbal-2009"],
+   "viewBox": [
+    860,
+    520
+   ],
+   "bands": [
+    {
+     "id": "lumen",
+     "y": 0,
+     "h": 152
+    },
+    {
+     "id": "cell",
+     "y": 152,
+     "h": 224
+    },
+    {
+     "id": "lamina",
+     "y": 376,
+     "h": 144
+    }
+   ],
+   "labels": [
+    {
+     "x": 840,
+     "y": 20,
+     "anchor": "end",
+     "text": {
+      "en": "Lumen",
+      "zh-Hant": "腸腔"
+     }
+    },
+    {
+     "x": 840,
+     "y": 148,
+     "anchor": "end",
+     "text": {
+      "en": "Apical membrane",
+      "zh-Hant": "頂端膜"
+     }
+    },
+    {
+     "x": 840,
+     "y": 344,
+     "anchor": "end",
+     "text": {
+      "en": "Basolateral membrane",
+      "zh-Hant": "基底外側膜"
+     }
+    },
+    {
+     "x": 840,
+     "y": 398,
+     "anchor": "end",
+     "text": {
+      "en": "Lamina propria",
+      "zh-Hant": "固有層"
+     }
+    },
+    {
+     "x": 105,
+     "y": 12,
+     "anchor": "middle",
+     "text": {
+      "en": "Starch",
+      "zh-Hant": "澱粉"
+     }
+    },
+    {
+     "x": 385,
+     "y": 12,
+     "anchor": "middle",
+     "text": {
+      "en": "Protein",
+      "zh-Hant": "蛋白質"
+     }
+    },
+    {
+     "x": 635,
+     "y": 12,
+     "anchor": "middle",
+     "text": {
+      "en": "Dietary fat",
+      "zh-Hant": "膳食脂肪"
+     }
+    },
+    {
+     "x": 66,
+     "y": 240,
+     "anchor": "start",
+     "text": {
+      "en": "glucose",
+      "zh-Hant": "葡萄糖"
+     }
+    },
+    {
+     "x": 162,
+     "y": 222,
+     "anchor": "start",
+     "text": {
+      "en": "fructose",
+      "zh-Hant": "果糖"
+     }
+    },
+    {
+     "x": 428,
+     "y": 400,
+     "anchor": "start",
+     "text": {
+      "en": "amino acids",
+      "zh-Hant": "胺基酸"
+     }
+    },
+    {
+     "x": 650,
+     "y": 400,
+     "anchor": "start",
+     "text": {
+      "en": "in lymph",
+      "zh-Hant": "於淋巴中"
+     }
+    }
+   ],
+   "edges": [
+    {
+     "type": "carb",
+     "pts": [
+      [
+       105,
+       26
+      ],
+      [
+       105,
+       36
+      ]
+     ]
+    },
+    {
+     "type": "carb",
+     "pts": [
+      [
+       105,
+       82
+      ],
+      [
+       105,
+       98
+      ]
+     ]
+    },
+    {
+     "type": "carb",
+     "pts": [
+      [
+       60,
+       138
+      ],
+      [
+       60,
+       158
+      ]
+     ]
+    },
+    {
+     "type": "carb",
+     "pts": [
+      [
+       155,
+       138
+      ],
+      [
+       155,
+       158
+      ]
+     ]
+    },
+    {
+     "type": "carb",
+     "pts": [
+      [
+       60,
+       194
+      ],
+      [
+       60,
+       318
+      ]
+     ]
+    },
+    {
+     "type": "carb",
+     "pts": [
+      [
+       155,
+       194
+      ],
+      [
+       155,
+       250
+      ],
+      [
+       100,
+       250
+      ],
+      [
+       100,
+       318
+      ]
+     ]
+    },
+    {
+     "type": "carb",
+     "pts": [
+      [
+       75,
+       354
+      ],
+      [
+       75,
+       420
+      ]
+     ]
+    },
+    {
+     "type": "prot",
+     "pts": [
+      [
+       385,
+       26
+      ],
+      [
+       385,
+       36
+      ]
+     ]
+    },
+    {
+     "type": "prot",
+     "pts": [
+      [
+       385,
+       82
+      ],
+      [
+       385,
+       98
+      ]
+     ]
+    },
+    {
+     "type": "prot",
+     "pts": [
+      [
+       335,
+       138
+      ],
+      [
+       335,
+       158
+      ]
+     ]
+    },
+    {
+     "type": "prot",
+     "pts": [
+      [
+       435,
+       138
+      ],
+      [
+       435,
+       158
+      ]
+     ]
+    },
+    {
+     "type": "prot",
+     "pts": [
+      [
+       340,
+       194
+      ],
+      [
+       340,
+       225
+      ]
+     ]
+    },
+    {
+     "type": "prot",
+     "pts": [
+      [
+       400,
+       265
+      ],
+      [
+       400,
+       318
+      ]
+     ]
+    },
+    {
+     "type": "prot",
+     "pts": [
+      [
+       450,
+       194
+      ],
+      [
+       450,
+       318
+      ]
+     ]
+    },
+    {
+     "type": "prot",
+     "pts": [
+      [
+       420,
+       354
+      ],
+      [
+       420,
+       420
+      ]
+     ]
+    },
+    {
+     "type": "fat",
+     "pts": [
+      [
+       635,
+       26
+      ],
+      [
+       635,
+       36
+      ]
+     ]
+    },
+    {
+     "type": "fat",
+     "pts": [
+      [
+       635,
+       82
+      ],
+      [
+       635,
+       101
+      ]
+     ]
+    },
+    {
+     "type": "fat",
+     "pts": [
+      [
+       635,
+       135
+      ],
+      [
+       635,
+       158
+      ]
+     ]
+    },
+    {
+     "type": "fat",
+     "pts": [
+      [
+       635,
+       194
+      ],
+      [
+       635,
+       215
+      ]
+     ]
+    },
+    {
+     "type": "fat",
+     "pts": [
+      [
+       635,
+       261
+      ],
+      [
+       635,
+       275
+      ]
+     ]
+    },
+    {
+     "type": "fat",
+     "pts": [
+      [
+       635,
+       313
+      ],
+      [
+       635,
+       333
+      ]
+     ]
+    },
+    {
+     "type": "fat",
+     "pts": [
+      [
+       635,
+       363
+      ],
+      [
+       635,
+       420
+      ]
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "type": "carb",
+     "label": {
+      "en": "Carbohydrate",
+      "zh-Hant": "碳水化合物"
+     }
+    },
+    {
+     "type": "prot",
+     "label": {
+      "en": "Protein",
+      "zh-Hant": "蛋白質"
+     }
+    },
+    {
+     "type": "fat",
+     "label": {
+      "en": "Fat",
+      "zh-Hant": "脂肪"
+     }
+    }
+   ],
+   "nodes": [
+    {
+     "id": "enterocyte",
+     "kind": "region",
+     "x": 20,
+     "y": 152,
+     "w": 820,
+     "h": 224,
+     "tx": 205,
+     "ty": 262,
+     "color": "#8C97C4",
+     "name": {
+      "en": "Enterocyte",
+      "zh-Hant": "腸細胞"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "The absorptive epithelial cell of the small intestine. Its apical brush border faces the lumen, and its basolateral membrane faces the lamina propria. Nutrients cross the cell and leave through the basolateral side.",
+      "zh-Hant": "小腸的吸收性上皮細胞。頂端的刷狀緣面向腸腔，基底外側膜面向固有層。養分穿過細胞，由基底外側離開。"
+     },
+     "cite": ["drozdowski-2006"],
+     "link": "cell:enterocyte"
+    },
+    {
+     "id": "amy",
+     "kind": "box",
+     "x": 30,
+     "y": 36,
+     "w": 150,
+     "h": 46,
+     "color": "#A8481A",
+     "name": {
+      "en": "Amylase",
+      "zh-Hant": "澱粉酶"
+     },
+     "sub": {
+      "en": "starch → smaller sugars",
+      "zh-Hant": "澱粉 → 較小的糖"
+     },
+     "text": {
+      "en": "Salivary and pancreatic amylases digest starch in the lumen into smaller sugars.",
+      "zh-Hant": "唾液與胰澱粉酶在腸腔內把澱粉消化成較小的糖。"
+     },
+     "cite": ["drozdowski-2006"]
+    },
+    {
+     "id": "bbcarb",
+     "kind": "box",
+     "x": 30,
+     "y": 98,
+     "w": 150,
+     "h": 40,
+     "color": "#A8481A",
+     "name": {
+      "en": "Disaccharidases",
+      "zh-Hant": "雙糖酶"
+     },
+     "sub": {
+      "en": "maltase, sucrase",
+      "zh-Hant": "麥芽糖酶、蔗糖酶"
+     },
+     "text": {
+      "en": "Enzymes of the brush border membrane split disaccharides such as lactose and sucrose into monosaccharides (glucose, galactose, fructose) right at the cell surface.",
+      "zh-Hant": "刷狀緣膜上的酶在細胞表面把乳糖、蔗糖等雙糖分解成單糖（葡萄糖、半乳糖、果糖）。"
+     },
+     "cite": ["drozdowski-2006"]
+    },
+    {
+     "id": "sglt1",
+     "kind": "box",
+     "x": 30,
+     "y": 158,
+     "w": 80,
+     "h": 36,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "SGLT1",
+      "zh-Hant": "SGLT1"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Sodium-glucose cotransporter in the apical membrane. It takes up glucose and galactose together with sodium, and it accounts for most dietary glucose uptake in the intestine. Mutations cause glucose/galactose malabsorption.",
+      "zh-Hant": "頂端膜上的鈉-葡萄糖共轉運蛋白，與鈉一併攝入葡萄糖與半乳糖，負責腸道大部分膳食葡萄糖吸收。突變會導致葡萄糖／半乳糖吸收不良。"
+     },
+     "cite": ["rieg-2018", "wright-2007"]
+    },
+    {
+     "id": "glut5",
+     "kind": "box",
+     "x": 120,
+     "y": 158,
+     "w": 70,
+     "h": 36,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "GLUT5",
+      "zh-Hant": "GLUT5"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Apical uniporter for fructose. It moves fructose into the cell down its concentration gradient, without sodium.",
+      "zh-Hant": "頂端膜上的果糖單向轉運蛋白，順濃度梯度把果糖運入細胞，不需要鈉。"
+     },
+     "cite": ["drozdowski-2006"]
+    },
+    {
+     "id": "glut2",
+     "kind": "box",
+     "x": 30,
+     "y": 318,
+     "w": 90,
+     "h": 36,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "GLUT2",
+      "zh-Hant": "GLUT2"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Basolateral uniporter that lets glucose, galactose and fructose leave the cell down their gradients. The sugars then enter the capillary.",
+      "zh-Hant": "基底外側的單向轉運蛋白，讓葡萄糖、半乳糖與果糖順梯度離開細胞，再進入微血管。"
+     },
+     "cite": ["drozdowski-2006"]
+    },
+    {
+     "id": "nak",
+     "kind": "box",
+     "x": 190,
+     "y": 318,
+     "w": 100,
+     "h": 36,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "Na⁺/K⁺ ATPase",
+      "zh-Hant": "鈉鉀 ATP 酶"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Basolateral pump that keeps intracellular sodium low. The sodium gradient it maintains drives sodium-coupled uptake by SGLT1.",
+      "zh-Hant": "基底外側的泵，維持細胞內低鈉。它維持的鈉梯度驅動 SGLT1 的鈉偶聯攝取。"
+     },
+     "cite": ["wright-2007"]
+    },
+    {
+     "id": "prot",
+     "kind": "box",
+     "x": 300,
+     "y": 36,
+     "w": 170,
+     "h": 46,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Pepsin, trypsin",
+      "zh-Hant": "胃蛋白酶、胰蛋白酶"
+     },
+     "sub": {
+      "en": "protein → peptides",
+      "zh-Hant": "蛋白質 → 肽"
+     },
+     "text": {
+      "en": "Gastric and pancreatic proteases cut dietary protein into peptides in the lumen.",
+      "zh-Hant": "胃與胰蛋白酶在腸腔內把膳食蛋白質切成肽。"
+     },
+     "cite": ["miner-williams-2014"]
+    },
+    {
+     "id": "bbprot",
+     "kind": "box",
+     "x": 300,
+     "y": 98,
+     "w": 170,
+     "h": 40,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Brush border peptidases",
+      "zh-Hant": "刷狀緣肽酶"
+     },
+     "sub": {
+      "en": "peptides → di/tripeptides",
+      "zh-Hant": "肽 → 二／三肽"
+     },
+     "text": {
+      "en": "Peptidases on the brush border shorten peptides to amino acids and to di- and tripeptides, the forms the enterocyte takes up.",
+      "zh-Hant": "刷狀緣上的肽酶把肽縮短成胺基酸及二肽、三肽，即腸細胞攝取的形式。"
+     },
+     "cite": ["miner-williams-2014"]
+    },
+    {
+     "id": "pept1",
+     "kind": "box",
+     "x": 300,
+     "y": 158,
+     "w": 85,
+     "h": 36,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "PepT1",
+      "zh-Hant": "PepT1"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Proton-coupled symporter for di- and tripeptides. It is the main route for peptide uptake and absorbs the products of dietary protein digestion in the intestine.",
+      "zh-Hant": "二肽與三肽的質子偶聯同向轉運蛋白，是肽攝取的主要途徑，負責吸收腸道內膳食蛋白質的消化產物。"
+     },
+     "cite": ["smith-2013", "miner-williams-2014"]
+    },
+    {
+     "id": "aat",
+     "kind": "box",
+     "x": 395,
+     "y": 158,
+     "w": 85,
+     "h": 36,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "AA carriers",
+      "zh-Hant": "胺基酸載體"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Apical transporters for free amino acids. Amino acids enter the cell this way as well as inside peptides.",
+      "zh-Hant": "頂端膜上的游離胺基酸轉運蛋白。胺基酸可經此進入細胞，亦可以肽的形式進入。"
+     },
+     "cite": ["miner-williams-2014"]
+    },
+    {
+     "id": "pepcyt",
+     "kind": "box",
+     "x": 300,
+     "y": 225,
+     "w": 130,
+     "h": 40,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Cytosolic peptidases",
+      "zh-Hant": "細胞質肽酶"
+     },
+     "sub": {
+      "en": "di/tripeptides → AA",
+      "zh-Hant": "二／三肽 → 胺基酸"
+     },
+     "text": {
+      "en": "Most di- and tripeptides are hydrolysed to amino acids in the cytosol. Some can cross the basolateral membrane intact.",
+      "zh-Hant": "大部分二肽與三肽在細胞質內水解成胺基酸，部分可完整穿過基底外側膜。"
+     },
+     "cite": ["miner-williams-2014"]
+    },
+    {
+     "id": "aatb",
+     "kind": "box",
+     "x": 360,
+     "y": 318,
+     "w": 125,
+     "h": 36,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "Basolateral AA carriers",
+      "zh-Hant": "基底外側胺基酸載體"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Basolateral transporters that release amino acids toward the capillary, which carries them into the hepatic portal system.",
+      "zh-Hant": "基底外側的轉運蛋白，把胺基酸釋向微血管，再經肝門脈系統運走。"
+     },
+     "cite": ["miner-williams-2014"]
+    },
+    {
+     "id": "lip",
+     "kind": "box",
+     "x": 560,
+     "y": 36,
+     "w": 150,
+     "h": 46,
+     "color": "#6B5200",
+     "name": {
+      "en": "Bile salts + lipase",
+      "zh-Hant": "膽鹽 + 脂肪酶"
+     },
+     "sub": {
+      "en": "fat → MG + fatty acids",
+      "zh-Hant": "脂肪 → 單酸甘油酯 + 脂肪酸"
+     },
+     "text": {
+      "en": "Bile emulsifies dietary fat and pancreatic lipase hydrolyses triglyceride into fatty acids and monoglycerides.",
+      "zh-Hant": "膽汁把膳食脂肪乳化，胰脂肪酶把三酸甘油酯水解成脂肪酸與單酸甘油酯。"
+     },
+     "cite": ["iqbal-2009"]
+    },
+    {
+     "id": "micelle",
+     "kind": "carrier",
+     "x": 635,
+     "y": 118,
+     "rx": 46,
+     "ry": 17,
+     "color": "#6B5200",
+     "name": {
+      "en": "Micelle",
+      "zh-Hant": "微胞"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Bile salts gather the hydrolysis products into micelles, which carry the water-insoluble lipids to the brush border.",
+      "zh-Hant": "膽鹽把水解產物聚成微胞，把不溶於水的脂質運到刷狀緣。"
+     },
+     "cite": ["iqbal-2009"]
+    },
+    {
+     "id": "fatup",
+     "kind": "box",
+     "x": 560,
+     "y": 158,
+     "w": 150,
+     "h": 36,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "Fatty acid uptake",
+      "zh-Hant": "脂肪酸攝取"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Fatty acids enter the enterocyte by protein-mediated and protein-independent processes. Fatty acid transporters on the apical membrane dominate.",
+      "zh-Hant": "脂肪酸經由蛋白介導與非蛋白介導的過程進入腸細胞，以頂端膜上的脂肪酸轉運蛋白為主。"
+     },
+     "cite": ["iqbal-2009", "wang-2013"]
+    },
+    {
+     "id": "ser",
+     "kind": "box",
+     "x": 560,
+     "y": 215,
+     "w": 150,
+     "h": 46,
+     "color": "#6B5200",
+     "name": {
+      "en": "Endoplasmic reticulum",
+      "zh-Hant": "內質網"
+     },
+     "sub": {
+      "en": "resynthesis of triglyceride",
+      "zh-Hant": "重新合成三酸甘油酯"
+     },
+     "text": {
+      "en": "Fatty acids and monoglycerides reach the endoplasmic reticulum and are resynthesised into neutral lipids, then used to build lipoproteins with apoB and MTP.",
+      "zh-Hant": "脂肪酸與單酸甘油酯進入內質網，重新合成中性脂質，再與 apoB 及 MTP 組裝成脂蛋白。"
+     },
+     "cite": ["iqbal-2009"]
+    },
+    {
+     "id": "golgi",
+     "kind": "box",
+     "x": 560,
+     "y": 275,
+     "w": 150,
+     "h": 38,
+     "color": "#6B5200",
+     "name": {
+      "en": "Golgi apparatus",
+      "zh-Hant": "高爾基體"
+     },
+     "sub": {
+      "en": "chylomicron packaging",
+      "zh-Hant": "包裝乳糜微粒"
+     },
+     "text": {
+      "en": "Lipoproteins are packaged for secretion from the basolateral side of the enterocyte.",
+      "zh-Hant": "脂蛋白被包裝，由腸細胞的基底外側分泌。"
+     },
+     "cite": ["iqbal-2009"]
+    },
+    {
+     "id": "chylo",
+     "kind": "carrier",
+     "x": 635,
+     "y": 348,
+     "rx": 44,
+     "ry": 15,
+     "color": "#6B5200",
+     "name": {
+      "en": "Chylomicron",
+      "zh-Hant": "乳糜微粒"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Large apoB-containing lipoprotein particle. Enterocytes secrete chylomicrons from the basolateral side, and they export dietary fat into the lymphatic system.",
+      "zh-Hant": "含 apoB 的大型脂蛋白顆粒。腸細胞由基底外側分泌乳糜微粒，把膳食脂肪輸出至淋巴系統。"
+     },
+     "cite": ["iqbal-2009"]
+    },
+    {
+     "id": "cap",
+     "kind": "box",
+     "x": 30,
+     "y": 420,
+     "w": 480,
+     "h": 70,
+     "color": "#F2B8B5",
+     "name": {
+      "en": "Capillary",
+      "zh-Hant": "微血管"
+     },
+     "sub": {
+      "en": "blood vessel, to the hepatic portal vein",
+      "zh-Hant": "血管，通往肝門靜脈"
+     },
+     "text": {
+      "en": "Blood capillary of the lamina propria. It takes up sugars and amino acids from the enterocyte and carries them to the liver by the hepatic portal system.",
+      "zh-Hant": "固有層的血液微血管，從腸細胞吸收糖與胺基酸，經肝門脈系統運往肝臟。"
+     },
+     "cite": ["miner-williams-2014"],
+     "textColor": "#1D232B"
+    },
+    {
+     "id": "lac",
+     "kind": "box",
+     "x": 540,
+     "y": 420,
+     "w": 290,
+     "h": 70,
+     "color": "#E8D9A8",
+     "name": {
+      "en": "Lacteal",
+      "zh-Hant": "乳糜管"
+     },
+     "sub": {
+      "en": "lymphatic capillary",
+      "zh-Hant": "淋巴微管"
+     },
+     "text": {
+      "en": "Lymphatic capillary in the core of the villus. Chylomicrons are too large to enter blood capillaries, so they pass into the lacteal and travel in lymph.",
+      "zh-Hant": "絨毛中央的淋巴微管。乳糜微粒太大，無法進入血液微血管，故進入乳糜管並隨淋巴運行。"
+     },
+     "cite": ["iqbal-2009", "petrova-2018"],
+     "textColor": "#1D232B"
+    }
+   ],
+   "group": "digest"
+  },
+  {
+   "id": "apoptosis",
+   "name": {
+    "en": "Apoptosis: extrinsic and intrinsic pathways",
+    "zh-Hant": "細胞凋亡：外在與內在途徑"
+   },
+   "summary": {
+    "en": "The extrinsic pathway starts at a death receptor, forms the DISC and activates caspase-8. The intrinsic pathway starts with cell stress, is controlled by the BCL-2 family at the mitochondrion, and releases cytochrome c to activate caspase-9. Both pathways meet at the executioner caspases.",
+    "zh-Hant": "外在途徑由死亡受體開始，形成 DISC 並活化 caspase-8。內在途徑由細胞壓力開始，在線粒體受 BCL-2 家族控制，釋出細胞色素 c 以活化 caspase-9。兩條途徑在執行型 caspase 匯合。"
+   },
+   "cite": ["elmore-2007", "scaffidi-1999", "kalkavan-2017"],
+   "viewBox": [
+    860,
+    720
+   ],
+   "bands": [
+    {
+     "id": "lumen",
+     "y": 0,
+     "h": 110
+    },
+    {
+     "id": "mem",
+     "y": 110,
+     "h": 42
+    },
+    {
+     "id": "cell",
+     "y": 152,
+     "h": 568
+    }
+   ],
+   "labels": [
+    {
+     "x": 840,
+     "y": 22,
+     "anchor": "end",
+     "text": {
+      "en": "Extracellular",
+      "zh-Hant": "細胞外"
+     }
+    },
+    {
+     "x": 840,
+     "y": 138,
+     "anchor": "end",
+     "text": {
+      "en": "Plasma membrane",
+      "zh-Hant": "細胞膜"
+     }
+    },
+    {
+     "x": 145,
+     "y": 22,
+     "anchor": "middle",
+     "text": {
+      "en": "Extrinsic pathway",
+      "zh-Hant": "外在途徑"
+     }
+    },
+    {
+     "x": 670,
+     "y": 166,
+     "anchor": "middle",
+     "text": {
+      "en": "Intrinsic pathway",
+      "zh-Hant": "內在途徑"
+     }
+    },
+    {
+     "x": 312,
+     "y": 282,
+     "anchor": "start",
+     "text": {
+      "en": "cleaves BID",
+      "zh-Hant": "切割 BID"
+     }
+    },
+    {
+     "x": 372,
+     "y": 343,
+     "anchor": "start",
+     "text": {
+      "en": "tBID",
+      "zh-Hant": "tBID"
+     }
+    },
+    {
+     "x": 155,
+     "y": 470,
+     "anchor": "start",
+     "text": {
+      "en": "type I cells: direct",
+      "zh-Hant": "I 型細胞：直接"
+     }
+    },
+    {
+     "x": 155,
+     "y": 486,
+     "anchor": "start",
+     "text": {
+      "en": "cleavage of caspase-3",
+      "zh-Hant": "切割 caspase-3"
+     }
+    }
+   ],
+   "edges": [
+    {
+     "type": "ext",
+     "pts": [
+      [
+       145,
+       82
+      ],
+      [
+       145,
+       108
+      ]
+     ]
+    },
+    {
+     "type": "ext",
+     "pts": [
+      [
+       145,
+       152
+      ],
+      [
+       145,
+       190
+      ]
+     ]
+    },
+    {
+     "type": "ext",
+     "pts": [
+      [
+       145,
+       236
+      ],
+      [
+       145,
+       270
+      ]
+     ]
+    },
+    {
+     "type": "ext",
+     "pts": [
+      [
+       145,
+       316
+      ],
+      [
+       145,
+       606
+      ],
+      [
+       300,
+       606
+      ]
+     ]
+    },
+    {
+     "type": "ext",
+     "pts": [
+      [
+       230,
+       293
+      ],
+      [
+       305,
+       293
+      ],
+      [
+       305,
+       330
+      ]
+     ]
+    },
+    {
+     "type": "int",
+     "pts": [
+      [
+       360,
+       349
+      ],
+      [
+       468,
+       349
+      ]
+     ]
+    },
+    {
+     "type": "int",
+     "pts": [
+      [
+       670,
+       214
+      ],
+      [
+       670,
+       236
+      ]
+     ]
+    },
+    {
+     "type": "inhibit",
+     "pts": [
+      [
+       570,
+       274
+      ],
+      [
+       570,
+       314
+      ]
+     ]
+    },
+    {
+     "type": "int",
+     "pts": [
+      [
+       740,
+       274
+      ],
+      [
+       740,
+       314
+      ]
+     ]
+    },
+    {
+     "type": "inhibit",
+     "pts": [
+      [
+       650,
+       334
+      ],
+      [
+       685,
+       334
+      ]
+     ]
+    },
+    {
+     "type": "int",
+     "pts": [
+      [
+       720,
+       354
+      ],
+      [
+       720,
+       386
+      ]
+     ]
+    },
+    {
+     "type": "int",
+     "pts": [
+      [
+       665,
+       426
+      ],
+      [
+       665,
+       470
+      ]
+     ]
+    },
+    {
+     "type": "int",
+     "pts": [
+      [
+       655,
+       506
+      ],
+      [
+       655,
+       526
+      ]
+     ]
+    },
+    {
+     "type": "int",
+     "pts": [
+      [
+       655,
+       566
+      ],
+      [
+       655,
+       586
+      ]
+     ]
+    },
+    {
+     "type": "int",
+     "pts": [
+      [
+       560,
+       606
+      ],
+      [
+       460,
+       606
+      ]
+     ]
+    },
+    {
+     "type": "int",
+     "pts": [
+      [
+       380,
+       626
+      ],
+      [
+       380,
+       660
+      ]
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "type": "ext",
+     "label": {
+      "en": "Extrinsic pathway",
+      "zh-Hant": "外在途徑"
+     }
+    },
+    {
+     "type": "int",
+     "label": {
+      "en": "Intrinsic pathway",
+      "zh-Hant": "內在途徑"
+     }
+    },
+    {
+     "type": "inhibit",
+     "label": {
+      "en": "Inhibition",
+      "zh-Hant": "抑制"
+     }
+    }
+   ],
+   "nodes": [
+    {
+     "id": "mito",
+     "kind": "region",
+     "x": 470,
+     "y": 294,
+     "w": 370,
+     "h": 160,
+     "tx": 480,
+     "ty": 446,
+     "color": "#B0563A",
+     "name": {
+      "en": "Mitochondrion",
+      "zh-Hant": "線粒體"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "The BCL-2 family controls the outer membrane of the mitochondrion. When it is permeabilised (MOMP), proteins from the intermembrane space such as cytochrome c and SMAC are released into the cytosol.",
+      "zh-Hant": "BCL-2 家族控制線粒體外膜。外膜通透化（MOMP）後，膜間腔的蛋白質如細胞色素 c 與 SMAC 會釋入細胞質。"
+     },
+     "cite": ["kalkavan-2017"]
+    },
+    {
+     "id": "ligand",
+     "kind": "box",
+     "x": 60,
+     "y": 40,
+     "w": 170,
+     "h": 42,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "Death ligand",
+      "zh-Hant": "死亡配體"
+     },
+     "sub": {
+      "en": "FasL, TNF, TRAIL",
+      "zh-Hant": "FasL、TNF、TRAIL"
+     },
+     "text": {
+      "en": "An extracellular signal that starts the extrinsic pathway. Death ligands such as FasL bind their receptors on the target cell.",
+      "zh-Hant": "啟動外在途徑的細胞外訊號。FasL 等死亡配體與目標細胞上的受體結合。"
+     },
+     "cite": ["micheau-2002"]
+    },
+    {
+     "id": "receptor",
+     "kind": "box",
+     "x": 60,
+     "y": 108,
+     "w": 170,
+     "h": 44,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "Death receptor",
+      "zh-Hant": "死亡受體"
+     },
+     "sub": {
+      "en": "Fas (CD95), DR4, DR5",
+      "zh-Hant": "Fas（CD95）、DR4、DR5"
+     },
+     "text": {
+      "en": "A member of the death receptor family in the plasma membrane. When the ligand binds, it recruits the adaptor FADD.",
+      "zh-Hant": "位於細胞膜的死亡受體家族成員。配體結合後，它招募接合蛋白 FADD。"
+     },
+     "cite": ["micheau-2002"]
+    },
+    {
+     "id": "fadd",
+     "kind": "box",
+     "x": 60,
+     "y": 190,
+     "w": 170,
+     "h": 46,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "FADD + procaspase-8",
+      "zh-Hant": "FADD + 前 caspase-8"
+     },
+     "sub": {
+      "en": "forms the DISC",
+      "zh-Hant": "形成 DISC"
+     },
+     "text": {
+      "en": "The adaptor FADD and initiator procaspase-8 are recruited to the receptor and form the death-inducing signaling complex (DISC). Procaspase-8 is activated there by cleavage.",
+      "zh-Hant": "接合蛋白 FADD 與啟動型前 caspase-8 被招募到受體，形成死亡誘導訊號複合體（DISC），前 caspase-8 在此經切割而活化。"
+     },
+     "cite": ["micheau-2002", "scaffidi-1999"]
+    },
+    {
+     "id": "casp8",
+     "kind": "box",
+     "x": 60,
+     "y": 270,
+     "w": 170,
+     "h": 46,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "Caspase-8",
+      "zh-Hant": "Caspase-8"
+     },
+     "sub": {
+      "en": "initiator caspase",
+      "zh-Hant": "啟動型 caspase"
+     },
+     "text": {
+      "en": "Active caspase-8 is released from the DISC. In type I cells it cleaves caspase-3 directly. In type II cells it cleaves BID and so engages the mitochondrial branch.",
+      "zh-Hant": "活性 caspase-8 由 DISC 釋出。在 I 型細胞中它直接切割 caspase-3；在 II 型細胞中它切割 BID，從而啟動線粒體分支。"
+     },
+     "cite": ["scaffidi-1999"]
+    },
+    {
+     "id": "bid",
+     "kind": "box",
+     "x": 250,
+     "y": 330,
+     "w": 110,
+     "h": 38,
+     "color": "#A8481A",
+     "name": {
+      "en": "BID → tBID",
+      "zh-Hant": "BID → tBID"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Caspase-8 cleaves BID to tBID, a BH3-only protein. This links the extrinsic pathway to the mitochondria in type II cells, and Bcl-2 or Bcl-xL can block it.",
+      "zh-Hant": "Caspase-8 把 BID 切割成 tBID（僅含 BH3 的蛋白），在 II 型細胞中把外在途徑連到線粒體，而 Bcl-2 或 Bcl-xL 可阻斷。"
+     },
+     "cite": ["scaffidi-1999", "chipuk-2008"]
+    },
+    {
+     "id": "stress",
+     "kind": "box",
+     "x": 560,
+     "y": 176,
+     "w": 220,
+     "h": 38,
+     "color": "#A8481A",
+     "name": {
+      "en": "Intracellular stress",
+      "zh-Hant": "細胞內壓力"
+     },
+     "sub": {
+      "en": "DNA damage, growth factor loss",
+      "zh-Hant": "DNA 損傷、缺乏生長因子"
+     },
+     "text": {
+      "en": "Signals from inside the cell, such as DNA damage or loss of growth factors, start the intrinsic (mitochondrial) pathway.",
+      "zh-Hant": "細胞內部的訊號，例如 DNA 損傷或缺乏生長因子，啟動內在（線粒體）途徑。"
+     },
+     "cite": ["kalkavan-2017"]
+    },
+    {
+     "id": "bh3",
+     "kind": "box",
+     "x": 560,
+     "y": 236,
+     "w": 220,
+     "h": 38,
+     "color": "#A8481A",
+     "name": {
+      "en": "BH3-only proteins",
+      "zh-Hant": "僅含 BH3 的蛋白"
+     },
+     "sub": {
+      "en": "BIM, tBID, BIK",
+      "zh-Hant": "BIM、tBID、BIK"
+     },
+     "text": {
+      "en": "Sensors of stress in the BCL-2 family. They engage BAX and BAK and neutralise anti-apoptotic BCL-2 proteins, and both actions help trigger MOMP.",
+      "zh-Hant": "BCL-2 家族中感應壓力的蛋白，啟動 BAX 與 BAK 並中和抗凋亡的 BCL-2 蛋白，兩者都有助觸發 MOMP。"
+     },
+     "cite": ["chipuk-2008"]
+    },
+    {
+     "id": "bcl2",
+     "kind": "box",
+     "x": 490,
+     "y": 314,
+     "w": 160,
+     "h": 40,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "BCL-2, BCL-XL, MCL-1",
+      "zh-Hant": "BCL-2、BCL-XL、MCL-1"
+     },
+     "sub": {
+      "en": "anti-apoptotic",
+      "zh-Hant": "抗凋亡"
+     },
+     "text": {
+      "en": "Anti-apoptotic members of the BCL-2 family. They hold back BAX and BAK and are neutralised by BH3-only proteins. Structures in the atlas: BCL-2 (1G5M), BCL-XL (1MAZ) and MCL-1 with a Bim BH3 peptide (2PQK).",
+      "zh-Hant": "BCL-2 家族的抗凋亡成員，抑制 BAX 與 BAK，並被僅含 BH3 的蛋白中和。圖譜內的結構：BCL-2（1G5M）、BCL-XL（1MAZ）及與 Bim BH3 肽結合的 MCL-1（2PQK）。"
+     },
+     "cite": ["chipuk-2008"],
+     "links": ["pdb:1G5M", "pdb:1MAZ", "pdb:2PQK"]
+    },
+    {
+     "id": "baxbak",
+     "kind": "box",
+     "x": 685,
+     "y": 314,
+     "w": 140,
+     "h": 40,
+     "color": "#A02A2A",
+     "name": {
+      "en": "BAX, BAK",
+      "zh-Hant": "BAX、BAK"
+     },
+     "sub": {
+      "en": "pore formers",
+      "zh-Hant": "成孔蛋白"
+     },
+     "text": {
+      "en": "Pro-apoptotic effectors that permeabilise the outer mitochondrial membrane. Structures in the atlas: BAX (1F16) and BAK (2IMS).",
+      "zh-Hant": "使線粒體外膜通透化的促凋亡效應蛋白。圖譜內的結構：BAX（1F16）及 BAK（2IMS）。"
+     },
+     "cite": ["chipuk-2008"],
+     "links": ["pdb:1F16", "pdb:2IMS"]
+    },
+    {
+     "id": "momp",
+     "kind": "box",
+     "x": 570,
+     "y": 386,
+     "w": 170,
+     "h": 40,
+     "color": "#A02A2A",
+     "name": {
+      "en": "MOMP",
+      "zh-Hant": "MOMP"
+     },
+     "sub": {
+      "en": "outer membrane permeabilised",
+      "zh-Hant": "外膜通透化"
+     },
+     "text": {
+      "en": "Mitochondrial outer membrane permeabilization, the point of no return of the intrinsic pathway. It releases cytochrome c and other intermembrane space proteins.",
+      "zh-Hant": "線粒體外膜通透化，是內在途徑的不歸點，釋出細胞色素 c 及其他膜間腔蛋白。"
+     },
+     "cite": ["kalkavan-2017", "chipuk-2008"]
+    },
+    {
+     "id": "cytc",
+     "kind": "carrier",
+     "x": 655,
+     "y": 488,
+     "rx": 60,
+     "ry": 18,
+     "color": "#A8481A",
+     "name": {
+      "en": "Cytochrome c",
+      "zh-Hant": "細胞色素 c"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "In healthy cells it shuttles electrons in the respiratory chain. Released into the cytosol, it activates Apaf-1.",
+      "zh-Hant": "在健康細胞中它在呼吸鏈中傳遞電子；釋入細胞質後，它活化 Apaf-1。"
+     },
+     "cite": ["garrido-2006"]
+    },
+    {
+     "id": "apopto",
+     "kind": "box",
+     "x": 560,
+     "y": 526,
+     "w": 190,
+     "h": 40,
+     "color": "#A8481A",
+     "name": {
+      "en": "Apoptosome",
+      "zh-Hant": "凋亡體"
+     },
+     "sub": {
+      "en": "Apaf-1 + cytochrome c",
+      "zh-Hant": "Apaf-1 + 細胞色素 c"
+     },
+     "text": {
+      "en": "The Apaf-1 apoptosome is the adaptor complex that activates the initiator caspase-9.",
+      "zh-Hant": "Apaf-1 凋亡體是活化啟動型 caspase-9 的接合蛋白複合體。"
+     },
+     "cite": ["bao-2007", "garrido-2006"]
+    },
+    {
+     "id": "casp9",
+     "kind": "box",
+     "x": 560,
+     "y": 586,
+     "w": 190,
+     "h": 40,
+     "color": "#A8481A",
+     "name": {
+      "en": "Caspase-9",
+      "zh-Hant": "Caspase-9"
+     },
+     "sub": {
+      "en": "initiator caspase",
+      "zh-Hant": "啟動型 caspase"
+     },
+     "text": {
+      "en": "Initiator caspase of the intrinsic pathway. Once activated on the apoptosome it matures caspase-3.",
+      "zh-Hant": "內在途徑的啟動型 caspase，在凋亡體上活化後使 caspase-3 成熟。"
+     },
+     "cite": ["bao-2007", "garrido-2006"]
+    },
+    {
+     "id": "exec",
+     "kind": "box",
+     "x": 300,
+     "y": 586,
+     "w": 160,
+     "h": 40,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Caspase-3, -6, -7",
+      "zh-Hant": "Caspase-3、-6、-7"
+     },
+     "sub": {
+      "en": "executioner caspases",
+      "zh-Hant": "執行型 caspase"
+     },
+     "text": {
+      "en": "Both pathways meet here. Executioner caspases are cleaved and activated by initiator caspases, and they cleave hundreds of cell proteins.",
+      "zh-Hant": "兩條途徑在此匯合。執行型 caspase 被啟動型 caspase 切割而活化，並切割數以百計的細胞蛋白。"
+     },
+     "cite": ["scaffidi-1999", "garrido-2006"]
+    },
+    {
+     "id": "death",
+     "kind": "box",
+     "x": 240,
+     "y": 660,
+     "w": 280,
+     "h": 44,
+     "color": "#555B66",
+     "name": {
+      "en": "Cell dismantled",
+      "zh-Hant": "細胞被拆解"
+     },
+     "sub": {
+      "en": "blebbing, DNA fragmentation, apoptotic bodies",
+      "zh-Hant": "起泡、DNA 斷裂、凋亡小體"
+     },
+     "text": {
+      "en": "Apoptosis ends with characteristic morphological changes and energy-dependent biochemical events. The cell is cleared with little damage to its surroundings.",
+      "zh-Hant": "細胞凋亡以特徵性的形態改變及耗能的生化事件完結，細胞被清除，對周圍組織損害極小。"
+     },
+     "cite": ["elmore-2007", "garrido-2006"]
+    }
+   ],
+   "group": "cell"
+  },
+  {
+   "id": "respiration",
+   "name": {
+    "en": "Cellular respiration: glycolysis and the TCA cycle",
+    "zh-Hant": "細胞呼吸：糖解與 TCA 循環"
+   },
+   "summary": {
+    "en": "Glycolysis in the cytosol turns one glucose into two pyruvate, with a net 2 ATP and 2 NADH. Pyruvate enters the mitochondrial matrix, where the pyruvate dehydrogenase complex makes acetyl-CoA and the TCA cycle oxidises it. The NADH and FADH₂ made on the way go to the electron transport chain.",
+    "zh-Hant": "細胞質內的糖解把一個葡萄糖變成兩個丙酮酸，淨得 2 個 ATP 與 2 個 NADH。丙酮酸進入線粒體基質，由丙酮酸脫氫酶複合體製成乙醯輔酶 A，再由 TCA 循環氧化。過程中產生的 NADH 與 FADH₂ 送往電子傳遞鏈。"
+   },
+   "cite": ["pajak-2019", "gray-2013", "anderson-2018"],
+   "viewBox": [
+    1000,
+    660
+   ],
+   "bands": [
+    {
+     "id": "cell",
+     "y": 0,
+     "h": 660
+    }
+   ],
+   "labels": [
+    {
+     "x": 230,
+     "y": 492,
+     "anchor": "start",
+     "text": {
+      "en": "enters the matrix",
+      "zh-Hant": "進入基質"
+     }
+    },
+    {
+     "x": 40,
+     "y": 560,
+     "anchor": "start",
+     "text": {
+      "en": "net: 2 ATP + 2 NADH",
+      "zh-Hant": "淨得：2 ATP + 2 NADH"
+     }
+    },
+    {
+     "x": 40,
+     "y": 578,
+     "anchor": "start",
+     "text": {
+      "en": "per glucose",
+      "zh-Hant": "每個葡萄糖"
+     }
+    },
+    {
+     "x": 760,
+     "y": 395,
+     "anchor": "middle",
+     "text": {
+      "en": "TCA cycle",
+      "zh-Hant": "TCA 循環"
+     }
+    },
+    {
+     "x": 578,
+     "y": 466,
+     "anchor": "end",
+     "text": {
+      "en": "CO₂, NADH",
+      "zh-Hant": "CO₂、NADH"
+     }
+    },
+    {
+     "x": 566,
+     "y": 392,
+     "anchor": "end",
+     "text": {
+      "en": "CO₂, NADH",
+      "zh-Hant": "CO₂、NADH"
+     }
+    },
+    {
+     "x": 652,
+     "y": 322,
+     "anchor": "end",
+     "text": {
+      "en": "GTP / ATP",
+      "zh-Hant": "GTP / ATP"
+     }
+    },
+    {
+     "x": 852,
+     "y": 326,
+     "anchor": "start",
+     "text": {
+      "en": "FADH₂",
+      "zh-Hant": "FADH₂"
+     }
+    },
+    {
+     "x": 962,
+     "y": 474,
+     "anchor": "end",
+     "text": {
+      "en": "NADH",
+      "zh-Hant": "NADH"
+     }
+    }
+   ],
+   "edges": [
+    {
+     "type": "gly",
+     "pts": [
+      [
+       125,
+       90
+      ],
+      [
+       125,
+       190
+      ]
+     ]
+    },
+    {
+     "type": "gly",
+     "pts": [
+      [
+       125,
+       230
+      ],
+      [
+       125,
+       330
+      ]
+     ]
+    },
+    {
+     "type": "gly",
+     "pts": [
+      [
+       125,
+       370
+      ],
+      [
+       125,
+       480
+      ]
+     ]
+    },
+    {
+     "type": "gly",
+     "pts": [
+      [
+       210,
+       500
+      ],
+      [
+       395,
+       500
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       487,
+       522
+      ],
+      [
+       487,
+       590
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       610,
+       607
+      ],
+      [
+       735,
+       607
+      ],
+      [
+       735,
+       558
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       707,
+       526
+      ],
+      [
+       693,
+       522
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       628,
+       489
+      ],
+      [
+       602,
+       449
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       602,
+       411
+      ],
+      [
+       628,
+       371
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       693,
+       338
+      ],
+      [
+       707,
+       334
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       813,
+       334
+      ],
+      [
+       827,
+       338
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       892,
+       371
+      ],
+      [
+       918,
+       411
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       918,
+       449
+      ],
+      [
+       892,
+       489
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       827,
+       522
+      ],
+      [
+       813,
+       526
+      ]
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "type": "gly",
+     "label": {
+      "en": "Glycolysis and pyruvate transport",
+      "zh-Hant": "糖解與丙酮酸運輸"
+     }
+    },
+    {
+     "type": "tca",
+     "label": {
+      "en": "Acetyl-CoA and the TCA cycle",
+      "zh-Hant": "乙醯輔酶 A 與 TCA 循環"
+     }
+    }
+   ],
+   "nodes": [
+    {
+     "id": "cytosol",
+     "kind": "region",
+     "x": 20,
+     "y": 20,
+     "w": 340,
+     "h": 620,
+     "tx": 35,
+     "ty": 628,
+     "color": "#C39A2E",
+     "name": {
+      "en": "Cytosol",
+      "zh-Hant": "細胞質"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Glycolysis takes place in the cytosol and does not need oxygen. It turns one glucose into two pyruvate.",
+      "zh-Hant": "糖解在細胞質進行，不需要氧氣，把一個葡萄糖變成兩個丙酮酸。"
+     },
+     "cite": ["pajak-2019"]
+    },
+    {
+     "id": "matrix",
+     "kind": "region",
+     "x": 380,
+     "y": 270,
+     "w": 620,
+     "h": 380,
+     "tx": 395,
+     "ty": 292,
+     "color": "#B0563A",
+     "name": {
+      "en": "Mitochondrial matrix",
+      "zh-Hant": "線粒體基質"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Pyruvate oxidation and the TCA cycle take place in the matrix. Pyruvate is transported into the mitochondrion before it is oxidised.",
+      "zh-Hant": "丙酮酸氧化與 TCA 循環在基質進行。丙酮酸先運入線粒體，才被氧化。"
+     },
+     "cite": ["gray-2013", "spinelli-2018"]
+    },
+    {
+     "id": "glc",
+     "kind": "box",
+     "x": 40,
+     "y": 50,
+     "w": 170,
+     "h": 40,
+     "color": "#A8481A",
+     "name": {
+      "en": "Glucose",
+      "zh-Hant": "葡萄糖"
+     },
+     "sub": {
+      "en": "6 carbons",
+      "zh-Hant": "6 個碳"
+     },
+     "text": {
+      "en": "The fuel of glycolysis. Glucose enters the cell and is trapped there by phosphorylation, which is the first step of glycolysis.",
+      "zh-Hant": "糖解的燃料。葡萄糖進入細胞後經磷酸化被困在細胞內，這是糖解的第一步。"
+     },
+     "cite": ["pajak-2019"]
+    },
+    {
+     "id": "hkpfk",
+     "kind": "box",
+     "x": 235,
+     "y": 118,
+     "w": 115,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Hexokinase, PFK-1",
+      "zh-Hant": "己糖激酶、PFK-1"
+     },
+     "sub": {
+      "en": "use 2 ATP",
+      "zh-Hant": "消耗 2 ATP"
+     },
+     "text": {
+      "en": "Hexokinase and phosphofructokinase-1 each add a phosphate from ATP, so the investment phase uses 2 ATP. 2-deoxyglucose blocks hexokinase.",
+      "zh-Hant": "己糖激酶與磷酸果糖激酶-1 各自從 ATP 取得一個磷酸，因此投入期消耗 2 個 ATP。2-脫氧葡萄糖會阻斷己糖激酶。"
+     },
+     "cite": ["pajak-2019"]
+    },
+    {
+     "id": "f16",
+     "kind": "box",
+     "x": 40,
+     "y": 190,
+     "w": 170,
+     "h": 40,
+     "color": "#A8481A",
+     "name": {
+      "en": "Fructose 1,6-bisphosphate",
+      "zh-Hant": "果糖 1,6-二磷酸"
+     },
+     "sub": {
+      "en": "6 carbons",
+      "zh-Hant": "6 個碳"
+     },
+     "text": {
+      "en": "A six-carbon sugar with two phosphates. It is the product of the investment phase.",
+      "zh-Hant": "帶兩個磷酸的六碳糖，是投入期的產物。"
+     },
+     "cite": ["pajak-2019"]
+    },
+    {
+     "id": "ald",
+     "kind": "box",
+     "x": 235,
+     "y": 248,
+     "w": 115,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Aldolase",
+      "zh-Hant": "醛縮酶"
+     },
+     "sub": {
+      "en": "splits into 2 × 3C",
+      "zh-Hant": "分成 2 個三碳"
+     },
+     "text": {
+      "en": "Aldolase splits the six-carbon sugar into two three-carbon sugars, so everything after this step happens twice per glucose.",
+      "zh-Hant": "醛縮酶把六碳糖分成兩個三碳糖，因此之後每一步每個葡萄糖都發生兩次。"
+     },
+     "cite": ["pajak-2019"]
+    },
+    {
+     "id": "g3p",
+     "kind": "box",
+     "x": 40,
+     "y": 330,
+     "w": 170,
+     "h": 40,
+     "color": "#A8481A",
+     "name": {
+      "en": "Glyceraldehyde 3-phosphate",
+      "zh-Hant": "甘油醛 3-磷酸"
+     },
+     "sub": {
+      "en": "2 molecules, 3 carbons",
+      "zh-Hant": "2 個分子，各 3 個碳"
+     },
+     "text": {
+      "en": "The three-carbon sugar that enters the payoff phase. Two molecules form from each glucose.",
+      "zh-Hant": "進入回報期的三碳糖，每個葡萄糖產生兩個分子。"
+     },
+     "cite": ["pajak-2019"]
+    },
+    {
+     "id": "gapdh",
+     "kind": "box",
+     "x": 235,
+     "y": 376,
+     "w": 115,
+     "h": 36,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "GAPDH",
+      "zh-Hant": "GAPDH"
+     },
+     "sub": {
+      "en": "makes 2 NADH",
+      "zh-Hant": "產生 2 NADH"
+     },
+     "text": {
+      "en": "Glyceraldehyde 3-phosphate dehydrogenase reduces NAD⁺ to NADH. Two NADH form per glucose. Several steps between this one and pyruvate kinase are not drawn.",
+      "zh-Hant": "甘油醛 3-磷酸脫氫酶把 NAD⁺ 還原成 NADH，每個葡萄糖產生 2 個 NADH。此步與丙酮酸激酶之間的數步沒有畫出。"
+     },
+     "cite": ["pajak-2019"]
+    },
+    {
+     "id": "pk",
+     "kind": "box",
+     "x": 235,
+     "y": 426,
+     "w": 115,
+     "h": 36,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Pyruvate kinase",
+      "zh-Hant": "丙酮酸激酶"
+     },
+     "sub": {
+      "en": "makes 4 ATP",
+      "zh-Hant": "產生 4 ATP"
+     },
+     "text": {
+      "en": "The payoff phase makes 4 ATP per glucose. Subtracting the 2 ATP spent earlier, glycolysis nets 2 ATP.",
+      "zh-Hant": "回報期每個葡萄糖產生 4 個 ATP，減去先前消耗的 2 個，糖解淨得 2 個 ATP。"
+     },
+     "cite": ["pajak-2019"]
+    },
+    {
+     "id": "pyr",
+     "kind": "box",
+     "x": 40,
+     "y": 480,
+     "w": 170,
+     "h": 40,
+     "color": "#A8481A",
+     "name": {
+      "en": "Pyruvate",
+      "zh-Hant": "丙酮酸"
+     },
+     "sub": {
+      "en": "2 molecules, 3 carbons",
+      "zh-Hant": "2 個分子，各 3 個碳"
+     },
+     "text": {
+      "en": "The end product of glycolysis. It is transported into mitochondria through the mitochondrial pyruvate carrier as the fuel input of the citric acid cycle. Without oxygen it is reduced to lactate instead.",
+      "zh-Hant": "糖解的終產物，經線粒體丙酮酸載體運入線粒體，作為檸檬酸循環的燃料。缺氧時它會改為還原成乳酸。"
+     },
+     "cite": ["gray-2013", "pajak-2019"]
+    },
+    {
+     "id": "pdh",
+     "kind": "box",
+     "x": 395,
+     "y": 478,
+     "w": 185,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Pyruvate dehydrogenase",
+      "zh-Hant": "丙酮酸脫氫酶"
+     },
+     "sub": {
+      "en": "pyruvate → acetyl-CoA + CO₂ + NADH",
+      "zh-Hant": "丙酮酸 → 乙醯輔酶 A + CO₂ + NADH"
+     },
+     "text": {
+      "en": "The pyruvate dehydrogenase complex links glycolysis to the Krebs cycle. It decarboxylates pyruvate into acetyl-CoA irreversibly, and is regulated by phosphorylation (PDK and PDP).",
+      "zh-Hant": "丙酮酸脫氫酶複合體連接糖解與克雷布斯循環，把丙酮酸不可逆地脫羧成乙醯輔酶 A，並受磷酸化（PDK 與 PDP）調控。"
+     },
+     "cite": ["saunier-2015", "gray-2013"]
+    },
+    {
+     "id": "acoa",
+     "kind": "box",
+     "x": 480,
+     "y": 590,
+     "w": 130,
+     "h": 34,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Acetyl-CoA",
+      "zh-Hant": "乙醯輔酶 A"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "The two-carbon fuel of the TCA cycle. It joins oxaloacetate to make citrate.",
+      "zh-Hant": "TCA 循環的二碳燃料，與草醯乙酸結合成檸檬酸。"
+     },
+     "cite": ["pajak-2019", "saunier-2015"]
+    },
+    {
+     "id": "cit",
+     "kind": "box",
+     "x": 710,
+     "y": 524,
+     "w": 100,
+     "h": 32,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Citrate",
+      "zh-Hant": "檸檬酸"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Formed from acetyl-CoA and oxaloacetate. The first step of the TCA cycle.",
+      "zh-Hant": "由乙醯輔酶 A 與草醯乙酸生成，是 TCA 循環的第一步。"
+     },
+     "cite": ["anderson-2018"]
+    },
+    {
+     "id": "iso",
+     "kind": "box",
+     "x": 590,
+     "y": 492,
+     "w": 100,
+     "h": 32,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Isocitrate",
+      "zh-Hant": "異檸檬酸"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "An isomer of citrate. The cycle then removes carbon from it.",
+      "zh-Hant": "檸檬酸的異構物，循環其後從它移走碳。"
+     },
+     "cite": ["anderson-2018"]
+    },
+    {
+     "id": "akg",
+     "kind": "box",
+     "x": 540,
+     "y": 414,
+     "w": 100,
+     "h": 32,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "α-Ketoglutarate",
+      "zh-Hant": "α-酮戊二酸"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Five-carbon intermediate. Its formation from isocitrate releases CO₂ and makes NADH.",
+      "zh-Hant": "五碳中間物，由異檸檬酸生成時釋出 CO₂ 並產生 NADH。"
+     },
+     "cite": ["anderson-2018"]
+    },
+    {
+     "id": "scoa",
+     "kind": "box",
+     "x": 590,
+     "y": 336,
+     "w": 100,
+     "h": 32,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Succinyl-CoA",
+      "zh-Hant": "琥珀醯輔酶 A"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Four-carbon intermediate. Its formation from α-ketoglutarate releases a second CO₂ and makes NADH.",
+      "zh-Hant": "四碳中間物，由 α-酮戊二酸生成時釋出第二個 CO₂ 並產生 NADH。"
+     },
+     "cite": ["anderson-2018"]
+    },
+    {
+     "id": "suc",
+     "kind": "box",
+     "x": 710,
+     "y": 304,
+     "w": 100,
+     "h": 32,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Succinate",
+      "zh-Hant": "琥珀酸"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Formed from succinyl-CoA with the release of GTP or ATP.",
+      "zh-Hant": "由琥珀醯輔酶 A 生成，並釋出 GTP 或 ATP。"
+     },
+     "cite": ["anderson-2018"]
+    },
+    {
+     "id": "fum",
+     "kind": "box",
+     "x": 830,
+     "y": 336,
+     "w": 100,
+     "h": 32,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Fumarate",
+      "zh-Hant": "延胡索酸"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Formed from succinate. This step makes FADH₂.",
+      "zh-Hant": "由琥珀酸生成，此步產生 FADH₂。"
+     },
+     "cite": ["anderson-2018"]
+    },
+    {
+     "id": "mal",
+     "kind": "box",
+     "x": 880,
+     "y": 414,
+     "w": 100,
+     "h": 32,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Malate",
+      "zh-Hant": "蘋果酸"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Formed from fumarate by adding water.",
+      "zh-Hant": "由延胡索酸加水生成。"
+     },
+     "cite": ["anderson-2018"]
+    },
+    {
+     "id": "oaa",
+     "kind": "box",
+     "x": 830,
+     "y": 492,
+     "w": 100,
+     "h": 32,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Oxaloacetate",
+      "zh-Hant": "草醯乙酸"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Made from malate with NADH. It condenses with acetyl-CoA to start the next turn, so the cycle regenerates its own starting molecule.",
+      "zh-Hant": "由蘋果酸生成並產生 NADH。它與乙醯輔酶 A 縮合，開始下一圈，因此循環會重新生成起始分子。"
+     },
+     "cite": ["anderson-2018"]
+    },
+    {
+     "id": "carry",
+     "kind": "box",
+     "x": 665,
+     "y": 408,
+     "w": 190,
+     "h": 44,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "NADH + FADH₂",
+      "zh-Hant": "NADH + FADH₂"
+     },
+     "sub": {
+      "en": "to the electron transport chain",
+      "zh-Hant": "送往電子傳遞鏈"
+     },
+     "text": {
+      "en": "Glycolysis, pyruvate oxidation and the TCA cycle load electron carriers with electrons. The respiratory chain reoxidises them and makes ATP. See the electron transport chain diagram.",
+      "zh-Hant": "糖解、丙酮酸氧化與 TCA 循環把電子載入電子載體，呼吸鏈再把它們氧化並製造 ATP。見電子傳遞鏈圖解。"
+     },
+     "cite": ["pajak-2019", "anderson-2018"],
+     "links": ["diag:etc-pathway"]
+    }
+   ],
+   "group": "energy"
+  },
+  {
+   "id": "protein-synthesis",
+   "name": {
+    "en": "Protein synthesis: transcription and translation",
+    "zh-Hant": "蛋白質合成：轉錄與轉譯"
+   },
+   "summary": {
+    "en": "In the nucleus RNA polymerase II copies a gene into pre-mRNA, which is cleaved at the poly(A) signal, capped, spliced and tailed to make a mature mRNA. The mRNA leaves through a nuclear pore, and in the cytosol the ribosome reads it in three stages: initiation, elongation and termination.",
+    "zh-Hant": "在細胞核中，RNA 聚合酶 II 把基因複製成前 mRNA，前 mRNA 在 poly(A) 訊號處被切開，再經加帽、剪接與加尾成為成熟 mRNA。mRNA 經核孔離開，在細胞質中由核糖體分起始、延伸與終止三個階段讀取。"
+   },
+   "cite": ["hsin-2012", "proudfoot-2016", "jackson-2010"],
+   "viewBox": [
+    1060,
+    640
+   ],
+   "bands": [
+    {
+     "id": "cell",
+     "y": 0,
+     "h": 640
+    }
+   ],
+   "labels": [
+    {
+     "x": 262,
+     "y": 540,
+     "anchor": "start",
+     "text": {
+      "en": "export through the nuclear pore",
+      "zh-Hant": "經核孔輸出"
+     }
+    },
+    {
+     "x": 1020,
+     "y": 36,
+     "anchor": "end",
+     "text": {
+      "en": "Translation",
+      "zh-Hant": "轉譯"
+     }
+    },
+    {
+     "x": 470,
+     "y": 36,
+     "anchor": "end",
+     "text": {
+      "en": "Transcription",
+      "zh-Hant": "轉錄"
+     }
+    }
+   ],
+   "edges": [
+    {
+     "type": "tx",
+     "pts": [
+      [
+       140,
+       94
+      ],
+      [
+       140,
+       140
+      ]
+     ]
+    },
+    {
+     "type": "tx",
+     "pts": [
+      [
+       140,
+       184
+      ],
+      [
+       140,
+       230
+      ]
+     ]
+    },
+    {
+     "type": "tx",
+     "pts": [
+      [
+       140,
+       274
+      ],
+      [
+       140,
+       320
+      ]
+     ]
+    },
+    {
+     "type": "tx",
+     "pts": [
+      [
+       140,
+       364
+      ],
+      [
+       140,
+       410
+      ]
+     ]
+    },
+    {
+     "type": "tx",
+     "pts": [
+      [
+       140,
+       454
+      ],
+      [
+       140,
+       500
+      ]
+     ]
+    },
+    {
+     "type": "exp",
+     "pts": [
+      [
+       240,
+       522
+      ],
+      [
+       520,
+       522
+      ],
+      [
+       520,
+       72
+      ],
+      [
+       558,
+       72
+      ]
+     ]
+    },
+    {
+     "type": "tl",
+     "pts": [
+      [
+       690,
+       94
+      ],
+      [
+       690,
+       140
+      ]
+     ]
+    },
+    {
+     "type": "tl",
+     "pts": [
+      [
+       690,
+       184
+      ],
+      [
+       690,
+       230
+      ]
+     ]
+    },
+    {
+     "type": "tl",
+     "pts": [
+      [
+       690,
+       274
+      ],
+      [
+       690,
+       320
+      ]
+     ]
+    },
+    {
+     "type": "tl",
+     "pts": [
+      [
+       690,
+       364
+      ],
+      [
+       690,
+       410
+      ]
+     ]
+    },
+    {
+     "type": "tl",
+     "pts": [
+      [
+       690,
+       454
+      ],
+      [
+       690,
+       500
+      ]
+     ]
+    },
+    {
+     "type": "side",
+     "pts": [
+      [
+       850,
+       122
+      ],
+      [
+       820,
+       122
+      ]
+     ]
+    },
+    {
+     "type": "side",
+     "pts": [
+      [
+       850,
+       342
+      ],
+      [
+       820,
+       342
+      ]
+     ]
+    },
+    {
+     "type": "side",
+     "pts": [
+      [
+       850,
+       432
+      ],
+      [
+       820,
+       432
+      ]
+     ]
+    },
+    {
+     "type": "side",
+     "pts": [
+      [
+       270,
+       202
+      ],
+      [
+       240,
+       202
+      ]
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "type": "tx",
+     "label": {
+      "en": "Transcription and RNA processing",
+      "zh-Hant": "轉錄與 RNA 加工"
+     }
+    },
+    {
+     "type": "exp",
+     "label": {
+      "en": "mRNA export",
+      "zh-Hant": "mRNA 輸出"
+     }
+    },
+    {
+     "type": "tl",
+     "label": {
+      "en": "Translation",
+      "zh-Hant": "轉譯"
+     }
+    }
+   ],
+   "nodes": [
+    {
+     "id": "nucleus",
+     "kind": "region",
+     "x": 20,
+     "y": 20,
+     "w": 470,
+     "h": 600,
+     "tx": 35,
+     "ty": 608,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "Nucleus",
+      "zh-Hant": "細胞核"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Transcription and RNA processing take place in the nucleus. The product is a mature mRNA.",
+      "zh-Hant": "轉錄與 RNA 加工在細胞核進行，產物是成熟的 mRNA。"
+     },
+     "cite": ["proudfoot-2016"]
+    },
+    {
+     "id": "cytosol",
+     "kind": "region",
+     "x": 500,
+     "y": 20,
+     "w": 540,
+     "h": 600,
+     "tx": 515,
+     "ty": 608,
+     "color": "#C39A2E",
+     "name": {
+      "en": "Cytosol",
+      "zh-Hant": "細胞質"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Translation takes place on ribosomes in the cytosol (and on the rough endoplasmic reticulum for secreted and membrane proteins).",
+      "zh-Hant": "轉譯在細胞質的核糖體進行（分泌蛋白與膜蛋白則在粗面內質網上）。"
+     },
+     "cite": ["jackson-2010"]
+    },
+    {
+     "id": "dna",
+     "kind": "box",
+     "x": 40,
+     "y": 50,
+     "w": 200,
+     "h": 44,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "DNA (gene)",
+      "zh-Hant": "DNA（基因）"
+     },
+     "sub": {
+      "en": "template strand",
+      "zh-Hant": "模板股"
+     },
+     "text": {
+      "en": "A gene is a stretch of DNA from the promoter to the terminator. RNA polymerase reads the template strand and makes an RNA copy.",
+      "zh-Hant": "基因是由啟動子至終止子的一段 DNA。RNA 聚合酶讀取模板股並製成 RNA 副本。"
+     },
+     "cite": ["hsin-2012", "proudfoot-2016"]
+    },
+    {
+     "id": "init",
+     "kind": "box",
+     "x": 40,
+     "y": 140,
+     "w": 200,
+     "h": 44,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "Initiation",
+      "zh-Hant": "起始"
+     },
+     "sub": {
+      "en": "Pol II + factors at the promoter",
+      "zh-Hant": "Pol II 與因子結合啟動子"
+     },
+     "text": {
+      "en": "RNA polymerase II and general transcription factors assemble at the promoter and start RNA synthesis. After initiation, Pol II pauses near the promoter until it receives a signal to continue.",
+      "zh-Hant": "RNA 聚合酶 II 與一般轉錄因子在啟動子組裝並開始合成 RNA。起始後 Pol II 在啟動子附近暫停，直至收到繼續的訊號。"
+     },
+     "cite": ["zhou-2012", "hsin-2012"]
+    },
+    {
+     "id": "elong",
+     "kind": "box",
+     "x": 40,
+     "y": 230,
+     "w": 200,
+     "h": 44,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "Elongation",
+      "zh-Hant": "延伸"
+     },
+     "sub": {
+      "en": "pre-mRNA made 5′ → 3′",
+      "zh-Hant": "前 mRNA 由 5′ 向 3′ 合成"
+     },
+     "text": {
+      "en": "P-TEFb releases paused Pol II into productive elongation. The polymerase adds nucleotides along the template and makes a full-length pre-mRNA that is processed as it is made.",
+      "zh-Hant": "P-TEFb 令暫停的 Pol II 進入有效延伸。聚合酶沿模板加入核苷酸，產生完整的前 mRNA，並邊合成邊加工。"
+     },
+     "cite": ["zhou-2012"]
+    },
+    {
+     "id": "term",
+     "kind": "box",
+     "x": 40,
+     "y": 320,
+     "w": 200,
+     "h": 44,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "Termination",
+      "zh-Hant": "終止"
+     },
+     "sub": {
+      "en": "cleavage at the poly(A) signal",
+      "zh-Hant": "在 poly(A) 訊號處切開"
+     },
+     "text": {
+      "en": "At the end of the gene the transcript is cleaved at the poly(A) signal, which releases the messenger RNA. The remaining RNA is degraded, and this triggers Pol II to stop.",
+      "zh-Hant": "在基因末端，轉錄本於 poly(A) 訊號處被切開，釋出信使 RNA。其餘 RNA 被降解，並促使 Pol II 停止。"
+     },
+     "cite": ["proudfoot-2016"]
+    },
+    {
+     "id": "proc",
+     "kind": "box",
+     "x": 40,
+     "y": 410,
+     "w": 200,
+     "h": 44,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "RNA processing",
+      "zh-Hant": "RNA 加工"
+     },
+     "sub": {
+      "en": "5′ cap, splicing, poly(A) tail",
+      "zh-Hant": "5′ 帽、剪接、poly(A) 尾"
+     },
+     "text": {
+      "en": "The pre-mRNA gets a 5′ cap, introns are spliced out, and a poly(A) tail is added. Splicing can be alternative, so one gene can give several mRNAs. Processing is coupled to transcription through the Pol II CTD.",
+      "zh-Hant": "前 mRNA 加上 5′ 帽，內含子被剪除，並加上 poly(A) 尾。剪接可以是選擇性的，因此一個基因可產生多種 mRNA。加工透過 Pol II 的 CTD 與轉錄偶聯。"
+     },
+     "cite": ["proudfoot-2016", "kornblihtt-2013", "hsin-2012"]
+    },
+    {
+     "id": "mrna",
+     "kind": "box",
+     "x": 40,
+     "y": 500,
+     "w": 200,
+     "h": 44,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "Mature mRNA",
+      "zh-Hant": "成熟 mRNA"
+     },
+     "sub": {
+      "en": "exported through a nuclear pore",
+      "zh-Hant": "經核孔輸出"
+     },
+     "text": {
+      "en": "A mature eukaryotic mRNA is monocistronic: a 5′ cap, a 5′ untranslated region, one coding region and a longer 3′ untranslated region. It leaves the nucleus through a nuclear pore.",
+      "zh-Hant": "成熟的真核 mRNA 為單順反子：5′ 帽、5′ 非轉譯區、一個編碼區及較長的 3′ 非轉譯區，經核孔離開細胞核。"
+     },
+     "cite": ["proudfoot-2016"]
+    },
+    {
+     "id": "pol2",
+     "kind": "box",
+     "x": 270,
+     "y": 180,
+     "w": 190,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "RNA polymerase II",
+      "zh-Hant": "RNA 聚合酶 II"
+     },
+     "sub": {
+      "en": "12 subunits, Rpb1 CTD",
+      "zh-Hant": "12 個次單位，Rpb1 CTD"
+     },
+     "text": {
+      "en": "The polymerase that makes all mRNA. It has 12 polypeptides, and the largest, Rpb1, carries the C-terminal domain (CTD), whose phosphorylation state coordinates transcription and RNA processing.",
+      "zh-Hant": "製造所有 mRNA 的聚合酶，有 12 個多肽，最大的 Rpb1 帶有 C 端結構域（CTD），其磷酸化狀態協調轉錄與 RNA 加工。"
+     },
+     "cite": ["hsin-2012"]
+    },
+    {
+     "id": "c1",
+     "kind": "box",
+     "x": 560,
+     "y": 50,
+     "w": 260,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "43S complex binds mRNA",
+      "zh-Hant": "43S 複合體結合 mRNA"
+     },
+     "sub": {
+      "en": "40S + eIF2·Met-tRNAi + eIF3, at the cap",
+      "zh-Hant": "40S + eIF2·Met-tRNAi + eIF3，於帽處"
+     },
+     "text": {
+      "en": "The cap-binding complex eIF4F recognises the 5′ cap. The 43S complex (40S subunit, eIF2·GTP·Met-tRNAi and eIF3) then binds the mRNA at its 5′ end.",
+      "zh-Hant": "帽結合複合體 eIF4F 辨認 5′ 帽，43S 複合體（40S 次單位、eIF2·GTP·Met-tRNAi 與 eIF3）隨後結合 mRNA 的 5′ 端。"
+     },
+     "cite": ["pestova-2001", "jackson-2010"]
+    },
+    {
+     "id": "c2",
+     "kind": "box",
+     "x": 560,
+     "y": 140,
+     "w": 260,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "Scanning to the start codon",
+      "zh-Hant": "掃描至起始密碼子"
+     },
+     "sub": {
+      "en": "48S complex at AUG",
+      "zh-Hant": "AUG 處的 48S 複合體"
+     },
+     "text": {
+      "en": "The bound complex scans along the 5′ untranslated region to the initiation codon, where the codon pairs with the anticodon of the initiator tRNA. This is the 48S initiation complex.",
+      "zh-Hant": "結合的複合體沿 5′ 非轉譯區掃描至起始密碼子，密碼子與起始 tRNA 的反密碼子配對，形成 48S 起始複合體。"
+     },
+     "cite": ["pestova-2001"]
+    },
+    {
+     "id": "c3",
+     "kind": "box",
+     "x": 560,
+     "y": 230,
+     "w": 260,
+     "h": 44,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "80S ribosome assembles",
+      "zh-Hant": "組裝 80S 核糖體"
+     },
+     "sub": {
+      "en": "60S joins (eIF5B)",
+      "zh-Hant": "60S 加入（eIF5B）"
+     },
+     "text": {
+      "en": "The 60S subunit joins with the help of eIF5B and forms the 80S ribosome, with Met-tRNAi in the P site at the start codon. The atlas has a structure of the human 80S ribosome (4UG0).",
+      "zh-Hant": "60S 次單位在 eIF5B 協助下加入，形成 80S 核糖體，Met-tRNAi 位於起始密碼子的 P 位。圖譜內有人類 80S 核糖體的結構（4UG0）。"
+     },
+     "cite": ["pestova-2001", "cate-2012"],
+     "links": ["pdb:4UG0"]
+    },
+    {
+     "id": "c4",
+     "kind": "box",
+     "x": 560,
+     "y": 320,
+     "w": 260,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "Elongation",
+      "zh-Hant": "延伸"
+     },
+     "sub": {
+      "en": "tRNA enters, peptide bond, translocation",
+      "zh-Hant": "tRNA 進入、形成肽鍵、移位"
+     },
+     "text": {
+      "en": "Aminoacyl-tRNAs that match the codon enter the ribosome, the ribosome forms a peptide bond, and the ribosome moves one codon along the mRNA. The cycle repeats and the polypeptide grows.",
+      "zh-Hant": "與密碼子配對的氨酰 tRNA 進入核糖體，核糖體形成肽鍵並沿 mRNA 移動一個密碼子。這個循環重複，多肽鏈便延長。"
+     },
+     "cite": ["dever-2012"]
+    },
+    {
+     "id": "c5",
+     "kind": "box",
+     "x": 560,
+     "y": 410,
+     "w": 260,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "Termination",
+      "zh-Hant": "終止"
+     },
+     "sub": {
+      "en": "stop codon, release factors",
+      "zh-Hant": "終止密碼子、釋放因子"
+     },
+     "text": {
+      "en": "When a stop codon reaches the ribosome, release factors release the finished polypeptide. The ribosome is then recycled.",
+      "zh-Hant": "終止密碼子到達核糖體時，釋放因子把完成的多肽鏈釋出，核糖體隨後被回收。"
+     },
+     "cite": ["dever-2012"]
+    },
+    {
+     "id": "c6",
+     "kind": "box",
+     "x": 560,
+     "y": 500,
+     "w": 260,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "Polypeptide → protein",
+      "zh-Hant": "多肽 → 蛋白質"
+     },
+     "sub": {
+      "en": "folds, may be modified",
+      "zh-Hant": "摺疊，可能被修飾"
+     },
+     "text": {
+      "en": "The polypeptide folds into its three-dimensional structure and may be modified, then goes to its place in the cell.",
+      "zh-Hant": "多肽摺疊成三維結構，可能被修飾，然後前往它在細胞內的位置。"
+     },
+     "cite": ["dever-2012"]
+    },
+    {
+     "id": "eif",
+     "kind": "box",
+     "x": 850,
+     "y": 100,
+     "w": 170,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Initiation factors",
+      "zh-Hant": "起始因子"
+     },
+     "sub": {
+      "en": "at least 12 eIFs",
+      "zh-Hant": "至少 12 個 eIF"
+     },
+     "text": {
+      "en": "Translation initiation needs at least 12 initiation factors. Protein synthesis is mainly regulated at initiation, so these factors and the pathways that control them are central targets of regulation.",
+      "zh-Hant": "轉譯起始需要至少 12 個起始因子。蛋白質合成主要在起始階段受調控，因此這些因子及控制它們的途徑是主要的調控目標。"
+     },
+     "cite": ["hinnebusch-2012", "jackson-2010"]
+    },
+    {
+     "id": "trna",
+     "kind": "box",
+     "x": 850,
+     "y": 320,
+     "w": 170,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Aminoacyl-tRNAs",
+      "zh-Hant": "氨酰 tRNA"
+     },
+     "sub": {
+      "en": "decode the codons",
+      "zh-Hant": "解讀密碼子"
+     },
+     "text": {
+      "en": "Each tRNA carries an amino acid and reads one mRNA codon with its anticodon. This is how the nucleotide sequence is translated into an amino acid sequence.",
+      "zh-Hant": "每個 tRNA 攜帶一個胺基酸，以反密碼子讀取 mRNA 的一個密碼子，核苷酸序列因此被轉譯成胺基酸序列。"
+     },
+     "cite": ["dever-2012"]
+    },
+    {
+     "id": "rf",
+     "kind": "box",
+     "x": 850,
+     "y": 410,
+     "w": 170,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Release factors",
+      "zh-Hant": "釋放因子"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Release factors recognise the stop codon and release the polypeptide from the last tRNA.",
+      "zh-Hant": "釋放因子辨認終止密碼子，把多肽鏈從最後的 tRNA 釋出。"
+     },
+     "cite": ["dever-2012"]
+    }
+   ],
+   "group": "gene"
+  },
+  {
+   "id": "adrenergic",
+   "name": {
+    "en": "Adrenergic receptor signalling",
+    "zh-Hant": "腎上腺素受體訊號傳遞"
+   },
+   "summary": {
+    "en": "Norepinephrine and epinephrine bind three classes of adrenergic receptor. α1 couples to Gq/11 and raises Ca²⁺ and PKC, α2 couples to Gi/o and lowers cAMP, and β couples to Gs and raises cAMP and PKA. After activation, GRK and β-arrestin end the G protein signal and start internalisation and G protein-independent signalling.",
+    "zh-Hant": "去甲腎上腺素與腎上腺素結合三類腎上腺素受體。α1 偶聯 Gq/11，使 Ca²⁺ 與 PKC 上升；α2 偶聯 Gi/o，使 cAMP 下降；β 偶聯 Gs，使 cAMP 與 PKA 上升。受體活化後，GRK 與 β-arrestin 終止 G 蛋白訊號，並啟動內吞及不依賴 G 蛋白的訊號。"
+   },
+   "cite": ["bylund-2021", "hoffman-2004", "shenoy-2011"],
+   "viewBox": [
+    1040,
+    540
+   ],
+   "bands": [
+    {
+     "id": "lumen",
+     "y": 0,
+     "h": 110
+    },
+    {
+     "id": "mem",
+     "y": 110,
+     "h": 42
+    },
+    {
+     "id": "cell",
+     "y": 152,
+     "h": 388
+    }
+   ],
+   "labels": [
+    {
+     "x": 20,
+     "y": 22,
+     "anchor": "start",
+     "text": {
+      "en": "Extracellular",
+      "zh-Hant": "細胞外"
+     }
+    },
+    {
+     "x": 310,
+     "y": 136,
+     "anchor": "middle",
+     "text": {
+      "en": "Membrane",
+      "zh-Hant": "細胞膜"
+     }
+    }
+   ],
+   "edges": [
+    {
+     "type": "lig",
+     "pts": [
+      [
+       400,
+       80
+      ],
+      [
+       400,
+       94
+      ],
+      [
+       160,
+       94
+      ],
+      [
+       160,
+       108
+      ]
+     ]
+    },
+    {
+     "type": "lig",
+     "pts": [
+      [
+       460,
+       80
+      ],
+      [
+       460,
+       108
+      ]
+     ]
+    },
+    {
+     "type": "lig",
+     "pts": [
+      [
+       640,
+       80
+      ],
+      [
+       640,
+       94
+      ],
+      [
+       760,
+       94
+      ],
+      [
+       760,
+       108
+      ]
+     ]
+    },
+    {
+     "type": "a1",
+     "pts": [
+      [
+       160,
+       152
+      ],
+      [
+       160,
+       190
+      ]
+     ]
+    },
+    {
+     "type": "a1",
+     "pts": [
+      [
+       160,
+       230
+      ],
+      [
+       160,
+       260
+      ]
+     ]
+    },
+    {
+     "type": "a1",
+     "pts": [
+      [
+       160,
+       300
+      ],
+      [
+       160,
+       330
+      ]
+     ]
+    },
+    {
+     "type": "a1",
+     "pts": [
+      [
+       160,
+       370
+      ],
+      [
+       160,
+       400
+      ]
+     ]
+    },
+    {
+     "type": "a2",
+     "pts": [
+      [
+       460,
+       152
+      ],
+      [
+       460,
+       190
+      ]
+     ]
+    },
+    {
+     "type": "inhibit",
+     "pts": [
+      [
+       460,
+       230
+      ],
+      [
+       460,
+       260
+      ]
+     ]
+    },
+    {
+     "type": "a2",
+     "pts": [
+      [
+       460,
+       300
+      ],
+      [
+       460,
+       330
+      ]
+     ]
+    },
+    {
+     "type": "a2",
+     "pts": [
+      [
+       560,
+       210
+      ],
+      [
+       585,
+       210
+      ],
+      [
+       585,
+       422
+      ],
+      [
+       562,
+       422
+      ]
+     ]
+    },
+    {
+     "type": "b",
+     "pts": [
+      [
+       760,
+       152
+      ],
+      [
+       760,
+       190
+      ]
+     ]
+    },
+    {
+     "type": "b",
+     "pts": [
+      [
+       760,
+       230
+      ],
+      [
+       760,
+       260
+      ]
+     ]
+    },
+    {
+     "type": "b",
+     "pts": [
+      [
+       760,
+       300
+      ],
+      [
+       760,
+       330
+      ]
+     ]
+    },
+    {
+     "type": "b",
+     "pts": [
+      [
+       760,
+       370
+      ],
+      [
+       760,
+       400
+      ]
+     ]
+    },
+    {
+     "type": "b",
+     "pts": [
+      [
+       760,
+       444
+      ],
+      [
+       760,
+       470
+      ]
+     ]
+    },
+    {
+     "type": "arr",
+     "pts": [
+      [
+       860,
+       130
+      ],
+      [
+       960,
+       130
+      ],
+      [
+       960,
+       190
+      ]
+     ]
+    },
+    {
+     "type": "arr",
+     "pts": [
+      [
+       960,
+       230
+      ],
+      [
+       960,
+       270
+      ]
+     ]
+    },
+    {
+     "type": "arr",
+     "pts": [
+      [
+       1030,
+       210
+      ],
+      [
+       1038,
+       210
+      ],
+      [
+       1038,
+       372
+      ],
+      [
+       1032,
+       372
+      ]
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "type": "a1",
+     "label": {
+      "en": "α1 (Gq/11)",
+      "zh-Hant": "α1（Gq/11）"
+     }
+    },
+    {
+     "type": "a2",
+     "label": {
+      "en": "α2 (Gi/o)",
+      "zh-Hant": "α2（Gi/o）"
+     }
+    },
+    {
+     "type": "b",
+     "label": {
+      "en": "β (Gs)",
+      "zh-Hant": "β（Gs）"
+     }
+    },
+    {
+     "type": "arr",
+     "label": {
+      "en": "β-arrestin",
+      "zh-Hant": "β-arrestin"
+     }
+    },
+    {
+     "type": "inhibit",
+     "label": {
+      "en": "Inhibition",
+      "zh-Hant": "抑制"
+     }
+    }
+   ],
+   "nodes": [
+    {
+     "id": "lig",
+     "kind": "box",
+     "x": 380,
+     "y": 36,
+     "w": 280,
+     "h": 44,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "Norepinephrine, epinephrine",
+      "zh-Hant": "去甲腎上腺素、腎上腺素"
+     },
+     "sub": {
+      "en": "catecholamines",
+      "zh-Hant": "兒茶酚胺"
+     },
+     "text": {
+      "en": "The sympathetic signals. Both catecholamines bind adrenergic receptors on the surface of target cells, and the receptor subtype decides which pathway the cell uses.",
+      "zh-Hant": "交感神經的訊號。兩種兒茶酚胺都結合目標細胞表面的腎上腺素受體，受體亞型決定細胞使用哪條途徑。"
+     },
+     "cite": ["bylund-2021", "hoffman-2004"]
+    },
+    {
+     "id": "ra1",
+     "kind": "box",
+     "x": 60,
+     "y": 108,
+     "w": 200,
+     "h": 44,
+     "color": "#2F6F6F",
+     "name": {
+      "en": "α1 receptor",
+      "zh-Hant": "α1 受體"
+     },
+     "sub": {
+      "en": "3 subtypes, Gq/11",
+      "zh-Hant": "3 個亞型，Gq/11"
+     },
+     "text": {
+      "en": "The α1 class of adrenergic receptors has three subtypes. It is a G protein-coupled receptor that couples to Gq/11.",
+      "zh-Hant": "腎上腺素受體的 α1 類有三個亞型，是偶聯 Gq/11 的 G 蛋白偶聯受體。"
+     },
+     "cite": ["bylund-2021", "hoffman-2004"]
+    },
+    {
+     "id": "ra2",
+     "kind": "box",
+     "x": 360,
+     "y": 108,
+     "w": 200,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "α2 receptor",
+      "zh-Hant": "α2 受體"
+     },
+     "sub": {
+      "en": "3 subtypes, Gi/o",
+      "zh-Hant": "3 個亞型，Gi/o"
+     },
+     "text": {
+      "en": "The α2 class has three subtypes and couples to Gi/o. It lowers cAMP, and its effects include blood pressure control and sedation.",
+      "zh-Hant": "α2 類有三個亞型，偶聯 Gi/o，使 cAMP 下降，作用包括調節血壓與鎮靜。"
+     },
+     "cite": ["bylund-2021", "hoffman-2004"]
+    },
+    {
+     "id": "rb",
+     "kind": "box",
+     "x": 660,
+     "y": 108,
+     "w": 200,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "β receptor",
+      "zh-Hant": "β 受體"
+     },
+     "sub": {
+      "en": "3 subtypes, Gs",
+      "zh-Hant": "3 個亞型，Gs"
+     },
+     "text": {
+      "en": "The β class has three subtypes (β1, β2, β3) and couples to Gs. In the heart β1 is mainly responsible for positive chronotropic and inotropic effects. The β2 receptor is the model for GPCR activation, and its structure with Gs is in the atlas (3SN6).",
+      "zh-Hant": "β 類有三個亞型（β1、β2、β3），偶聯 Gs。在心臟，β1 主要負責正性變時與變力作用。β2 受體是 GPCR 活化的模型，圖譜內有其與 Gs 的複合體結構（3SN6）。"
+     },
+     "cite": ["lohse-2003", "rasmussen-2011", "bylund-2021"],
+     "links": ["pdb:3SN6"]
+    },
+    {
+     "id": "gq",
+     "kind": "box",
+     "x": 60,
+     "y": 190,
+     "w": 200,
+     "h": 40,
+     "color": "#2F6F6F",
+     "name": {
+      "en": "Gq/11",
+      "zh-Hant": "Gq/11"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "The G protein of α1 receptors. It activates phospholipase C.",
+      "zh-Hant": "α1 受體的 G 蛋白，活化磷脂酶 C。"
+     },
+     "cite": ["bylund-2021", "hoffman-2004"]
+    },
+    {
+     "id": "plc",
+     "kind": "box",
+     "x": 60,
+     "y": 260,
+     "w": 200,
+     "h": 40,
+     "color": "#2F6F6F",
+     "name": {
+      "en": "Phospholipase C",
+      "zh-Hant": "磷脂酶 C"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Cleaves a membrane phospholipid into IP₃ and DAG.",
+      "zh-Hant": "把膜磷脂切成 IP₃ 與 DAG。"
+     },
+     "cite": ["hoffman-2004"]
+    },
+    {
+     "id": "ipdag",
+     "kind": "box",
+     "x": 60,
+     "y": 330,
+     "w": 200,
+     "h": 40,
+     "color": "#2F6F6F",
+     "name": {
+      "en": "IP₃ + DAG",
+      "zh-Hant": "IP₃ + DAG"
+     },
+     "sub": {
+      "en": "second messengers",
+      "zh-Hant": "第二信使"
+     },
+     "text": {
+      "en": "IP₃ releases Ca²⁺ from internal stores, and DAG activates protein kinase C.",
+      "zh-Hant": "IP₃ 使內部貯存的 Ca²⁺ 釋出，DAG 則活化蛋白激酶 C。"
+     },
+     "cite": ["hoffman-2004"]
+    },
+    {
+     "id": "ca",
+     "kind": "box",
+     "x": 60,
+     "y": 400,
+     "w": 200,
+     "h": 44,
+     "color": "#2F6F6F",
+     "name": {
+      "en": "↑ Ca²⁺ and PKC",
+      "zh-Hant": "↑ Ca²⁺ 與 PKC"
+     },
+     "sub": {
+      "en": "also MAPK, PLD, PI3K/Ras",
+      "zh-Hant": "亦涉及 MAPK、PLD、PI3K/Ras"
+     },
+     "text": {
+      "en": "Raised intracellular Ca²⁺ and PKC are the main α1 outputs. α1 receptors are also linked to MAPK, phospholipase D, arachidonic acid release and, in some cells, PI3K and Ras.",
+      "zh-Hant": "細胞內 Ca²⁺ 上升與 PKC 是 α1 的主要輸出。α1 受體亦與 MAPK、磷脂酶 D、花生四烯酸釋出相關，在某些細胞還涉及 PI3K 與 Ras。"
+     },
+     "cite": ["hoffman-2004", "bylund-2021"]
+    },
+    {
+     "id": "gi",
+     "kind": "box",
+     "x": 360,
+     "y": 190,
+     "w": 200,
+     "h": 40,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Gi/o",
+      "zh-Hant": "Gi/o"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "The G protein of α2 receptors. Its α subunit inhibits adenylyl cyclase, and its βγ subunits act on ion channels.",
+      "zh-Hant": "α2 受體的 G 蛋白，α 次單位抑制腺苷酸環化酶，βγ 次單位作用於離子通道。"
+     },
+     "cite": ["bylund-2021", "hoffman-2004"]
+    },
+    {
+     "id": "ac2",
+     "kind": "box",
+     "x": 360,
+     "y": 260,
+     "w": 200,
+     "h": 40,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Adenylyl cyclase",
+      "zh-Hant": "腺苷酸環化酶"
+     },
+     "sub": {
+      "en": "inhibited",
+      "zh-Hant": "被抑制"
+     },
+     "text": {
+      "en": "The enzyme that makes cAMP from ATP. Gi/o inhibits it.",
+      "zh-Hant": "由 ATP 製造 cAMP 的酶，Gi/o 抑制它。"
+     },
+     "cite": ["hoffman-2004"]
+    },
+    {
+     "id": "camp2",
+     "kind": "box",
+     "x": 360,
+     "y": 330,
+     "w": 200,
+     "h": 40,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "↓ cAMP",
+      "zh-Hant": "↓ cAMP"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Less adenylyl cyclase activity lowers cAMP, which opposes β receptor signalling in the same cell.",
+      "zh-Hant": "腺苷酸環化酶活性下降使 cAMP 減少，與同一細胞的 β 受體訊號相反。"
+     },
+     "cite": ["hoffman-2004"]
+    },
+    {
+     "id": "gbg",
+     "kind": "box",
+     "x": 360,
+     "y": 400,
+     "w": 200,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Gβγ",
+      "zh-Hant": "Gβγ"
+     },
+     "sub": {
+      "en": "K⁺ channels open, Ca²⁺ channels close",
+      "zh-Hant": "K⁺ 通道開啟、Ca²⁺ 通道關閉"
+     },
+     "text": {
+      "en": "The βγ subunits released from Gi/o activate K⁺ channels and inhibit Ca²⁺ channels. In some cells they also activate PLCβ and MAPK.",
+      "zh-Hant": "由 Gi/o 釋出的 βγ 次單位活化 K⁺ 通道並抑制 Ca²⁺ 通道，在某些細胞還活化 PLCβ 與 MAPK。"
+     },
+     "cite": ["hoffman-2004", "bylund-2021"]
+    },
+    {
+     "id": "gs",
+     "kind": "box",
+     "x": 660,
+     "y": 190,
+     "w": 200,
+     "h": 40,
+     "color": "#A8481A",
+     "name": {
+      "en": "Gs",
+      "zh-Hant": "Gs"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "The stimulatory G protein of β receptors. It activates adenylyl cyclase.",
+      "zh-Hant": "β 受體的刺激型 G 蛋白，活化腺苷酸環化酶。"
+     },
+     "cite": ["rasmussen-2011", "bylund-2021"],
+     "links": ["pdb:3SN6"]
+    },
+    {
+     "id": "ac3",
+     "kind": "box",
+     "x": 660,
+     "y": 260,
+     "w": 200,
+     "h": 40,
+     "color": "#A8481A",
+     "name": {
+      "en": "Adenylyl cyclase",
+      "zh-Hant": "腺苷酸環化酶"
+     },
+     "sub": {
+      "en": "activated",
+      "zh-Hant": "被活化"
+     },
+     "text": {
+      "en": "Gs stimulates adenylyl cyclase to make cAMP from ATP.",
+      "zh-Hant": "Gs 刺激腺苷酸環化酶，由 ATP 製造 cAMP。"
+     },
+     "cite": ["rasmussen-2011"]
+    },
+    {
+     "id": "camp3",
+     "kind": "box",
+     "x": 660,
+     "y": 330,
+     "w": 200,
+     "h": 40,
+     "color": "#A8481A",
+     "name": {
+      "en": "↑ cAMP",
+      "zh-Hant": "↑ cAMP"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Raised cAMP is the main β second messenger.",
+      "zh-Hant": "cAMP 上升是 β 受體的主要第二信使。"
+     },
+     "cite": ["hoffman-2004"]
+    },
+    {
+     "id": "pka",
+     "kind": "box",
+     "x": 660,
+     "y": 400,
+     "w": 200,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "PKA / EPAC",
+      "zh-Hant": "PKA / EPAC"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "cAMP activates protein kinase A and EPAC. PKA can also phosphorylate the β2 receptor itself and switch its coupling from Gs to Gi, which sends signals to MAP kinase through Gβγ, Src and Ras.",
+      "zh-Hant": "cAMP 活化蛋白激酶 A 與 EPAC。PKA 也可磷酸化 β2 受體本身，使其由偶聯 Gs 轉為偶聯 Gi，經 Gβγ、Src 與 Ras 把訊號送往 MAP 激酶。"
+     },
+     "cite": ["hoffman-2004", "daaka-1997"]
+    },
+    {
+     "id": "down",
+     "kind": "box",
+     "x": 660,
+     "y": 470,
+     "w": 200,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "CREB, Ca²⁺ handling",
+      "zh-Hant": "CREB、Ca²⁺ 處理"
+     },
+     "sub": {
+      "en": "ERK/MAPK, AKT in some cells",
+      "zh-Hant": "某些細胞有 ERK/MAPK、AKT"
+     },
+     "text": {
+      "en": "Downstream effects include gene transcription through CREB and changes in Ca²⁺ handling. In some contexts ERK/MAPK and AKT are also engaged.",
+      "zh-Hant": "下游作用包括經 CREB 的基因轉錄及 Ca²⁺ 處理的改變，在某些情況下亦涉及 ERK/MAPK 與 AKT。"
+     },
+     "cite": ["hoffman-2004", "lohse-2003"]
+    },
+    {
+     "id": "grk",
+     "kind": "box",
+     "x": 890,
+     "y": 190,
+     "w": 140,
+     "h": 40,
+     "color": "#555B66",
+     "name": {
+      "en": "GRK + β-arrestin",
+      "zh-Hant": "GRK + β-arrestin"
+     },
+     "sub": {
+      "en": "after activation",
+      "zh-Hant": "活化後"
+     },
+     "text": {
+      "en": "After activation the receptor is phosphorylated by a G protein-coupled receptor kinase, and β-arrestin binds it. β-arrestin blocks further G protein signalling.",
+      "zh-Hant": "受體活化後被 G 蛋白偶聯受體激酶磷酸化，β-arrestin 隨即結合，並阻斷進一步的 G 蛋白訊號。"
+     },
+     "cite": ["goodman-1996", "shenoy-2011"]
+    },
+    {
+     "id": "endo",
+     "kind": "box",
+     "x": 890,
+     "y": 270,
+     "w": 140,
+     "h": 44,
+     "color": "#555B66",
+     "name": {
+      "en": "Internalisation",
+      "zh-Hant": "內吞"
+     },
+     "sub": {
+      "en": "clathrin adaptor",
+      "zh-Hant": "網格蛋白接合蛋白"
+     },
+     "text": {
+      "en": "β-arrestin binds clathrin and acts as an adaptor in endocytosis of the β2 receptor, which ends the surface signal (desensitisation).",
+      "zh-Hant": "β-arrestin 結合網格蛋白，作為 β2 受體內吞的接合蛋白，使表面訊號終止（脫敏）。"
+     },
+     "cite": ["goodman-1996"]
+    },
+    {
+     "id": "erk",
+     "kind": "box",
+     "x": 890,
+     "y": 350,
+     "w": 140,
+     "h": 44,
+     "color": "#555B66",
+     "name": {
+      "en": "ERK / MAPK",
+      "zh-Hant": "ERK / MAPK"
+     },
+     "sub": {
+      "en": "β-arrestin signalling",
+      "zh-Hant": "β-arrestin 訊號"
+     },
+     "text": {
+      "en": "β-arrestins are not only brakes. They also promote alternate downstream signalling, such as MAPK, that does not depend on G proteins.",
+      "zh-Hant": "β-arrestin 不只是煞車，它也促進不依賴 G 蛋白的其他下游訊號，例如 MAPK。"
+     },
+     "cite": ["shenoy-2011"]
+    }
+   ],
+   "group": "cell"
+  },
+  {
+   "id": "electron-path",
+   "name": {
+    "en": "Electron flow through the respiratory chain, centre by centre",
+    "zh-Hant": "呼吸鏈中電子逐個中心的流動"
+   },
+   "summary": {
+    "en": "Electrons move through the respiratory complexes along a fixed chain of redox centres: flavin, iron-sulfur clusters, quinone, hemes and copper. In complex I the chain runs FMN, N3, N1b, N4, N5, N6a, N6b and N2, and the distances between neighbouring cofactors measured in PDB 5XTD are 6.7 to 14.8 Å, close to the 14 Å over which electrons tunnel between redox centres. Complexes II, III and IV are drawn by centre order only.",
+    "zh-Hant": "電子沿著由氧化還原中心組成的固定鏈穿過各呼吸複合體：黃素、鐵硫簇、醌、血基質與銅。在複合體 I，電子鏈依次為 FMN、N3、N1b、N4、N5、N6a、N6b 與 N2，PDB 5XTD 中相鄰輔因子的距離為 6.7 至 14.8 Å，接近電子在氧化還原中心之間穿隧的 14 Å 範圍。複合體 II、III、IV 只畫出中心的次序。"
+   },
+   "cite": ["bender-2003", "page-1999", "guo-2017"],
+   "viewBox": [
+    1160,
+    720
+   ],
+   "bands": [
+    {
+     "id": "cell",
+     "y": 0,
+     "h": 720
+    }
+   ],
+   "labels": [
+    {
+     "x": 28,
+     "y": 40,
+     "anchor": "start",
+     "text": {
+      "en": "Complex I: NADH to ubiquinone. Edge to edge distances between cofactors, measured in PDB 5XTD",
+      "zh-Hant": "複合體 I：NADH 到泛醌。輔因子之間邊到邊的距離，取自 PDB 5XTD"
+     }
+    },
+    {
+     "x": 28,
+     "y": 244,
+     "anchor": "start",
+     "text": {
+      "en": "Complex II: succinate to ubiquinone",
+      "zh-Hant": "複合體 II：琥珀酸到泛醌"
+     }
+    },
+    {
+     "x": 28,
+     "y": 408,
+     "anchor": "start",
+     "text": {
+      "en": "Complex III: ubiquinol to cytochrome c (Q cycle)",
+      "zh-Hant": "複合體 III：泛醇到細胞色素 c（Q 循環）"
+     }
+    },
+    {
+     "x": 700,
+     "y": 624,
+     "anchor": "start",
+     "text": {
+      "en": "Complex IV: cytochrome c to oxygen",
+      "zh-Hant": "複合體 IV：細胞色素 c 到氧"
+     }
+    },
+    {
+     "x": 306,
+     "y": 190,
+     "anchor": "start",
+     "text": {
+      "en": "12.2 Å, off the main path",
+      "zh-Hant": "12.2 Å，不在主路徑上"
+     }
+    },
+    {
+     "x": 252,
+     "y": 566,
+     "anchor": "start",
+     "text": {
+      "en": "low-potential branch",
+      "zh-Hant": "低電位分支"
+     }
+    },
+    {
+     "x": 244,
+     "y": 62,
+     "anchor": "middle",
+     "text": {
+      "en": "6.7 Å",
+      "zh-Hant": "6.7 Å"
+     }
+    },
+    {
+     "x": 356,
+     "y": 62,
+     "anchor": "middle",
+     "text": {
+      "en": "11.4 Å",
+      "zh-Hant": "11.4 Å"
+     }
+    },
+    {
+     "x": 468,
+     "y": 62,
+     "anchor": "middle",
+     "text": {
+      "en": "11.4 Å",
+      "zh-Hant": "11.4 Å"
+     }
+    },
+    {
+     "x": 580,
+     "y": 62,
+     "anchor": "middle",
+     "text": {
+      "en": "8.4 Å",
+      "zh-Hant": "8.4 Å"
+     }
+    },
+    {
+     "x": 692,
+     "y": 62,
+     "anchor": "middle",
+     "text": {
+      "en": "14.8 Å",
+      "zh-Hant": "14.8 Å"
+     }
+    },
+    {
+     "x": 804,
+     "y": 62,
+     "anchor": "middle",
+     "text": {
+      "en": "8.4 Å",
+      "zh-Hant": "8.4 Å"
+     }
+    },
+    {
+     "x": 916,
+     "y": 62,
+     "anchor": "middle",
+     "text": {
+      "en": "10.3 Å",
+      "zh-Hant": "10.3 Å"
+     }
+    }
+   ],
+   "edges": [
+    {
+     "type": "electron",
+     "pts": [
+      [
+       124,
+       92
+      ],
+      [
+       140,
+       92
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       236,
+       92
+      ],
+      [
+       252,
+       92
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       348,
+       92
+      ],
+      [
+       364,
+       92
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       460,
+       92
+      ],
+      [
+       476,
+       92
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       572,
+       92
+      ],
+      [
+       588,
+       92
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       684,
+       92
+      ],
+      [
+       700,
+       92
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       796,
+       92
+      ],
+      [
+       812,
+       92
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       908,
+       92
+      ],
+      [
+       924,
+       92
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       1020,
+       92
+      ],
+      [
+       1036,
+       92
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       208,
+       114
+      ],
+      [
+       238,
+       160
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       124,
+       292
+      ],
+      [
+       140,
+       292
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       236,
+       292
+      ],
+      [
+       252,
+       292
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       348,
+       292
+      ],
+      [
+       364,
+       292
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       460,
+       292
+      ],
+      [
+       476,
+       292
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       572,
+       292
+      ],
+      [
+       588,
+       292
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       124,
+       480
+      ],
+      [
+       250,
+       455
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       124,
+       500
+      ],
+      [
+       250,
+       522
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       348,
+       452
+      ],
+      [
+       364,
+       452
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       460,
+       452
+      ],
+      [
+       588,
+       452
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       348,
+       522
+      ],
+      [
+       364,
+       522
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       460,
+       522
+      ],
+      [
+       476,
+       522
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       636,
+       474
+      ],
+      [
+       636,
+       650
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       684,
+       672
+      ],
+      [
+       700,
+       672
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       796,
+       672
+      ],
+      [
+       812,
+       672
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       908,
+       672
+      ],
+      [
+       924,
+       672
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       1020,
+       672
+      ],
+      [
+       1036,
+       672
+      ]
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "type": "electron",
+     "label": {
+      "en": "Electron path between redox centres",
+      "zh-Hant": "氧化還原中心之間的電子路徑"
+     }
+    }
+   ],
+   "nodes": [
+    {
+     "id": "nadh",
+     "kind": "box",
+     "x": 28,
+     "y": 70,
+     "w": 96,
+     "h": 44,
+     "color": "#555B66",
+     "name": {
+      "en": "NADH",
+      "zh-Hant": "NADH"
+     },
+     "sub": {
+      "en": "2 e⁻ + H⁺",
+      "zh-Hant": "2 e⁻ + H⁺"
+     },
+     "text": {
+      "en": "The electron donor of complex I. NAD is a hydrogen carrier that gives up two electrons together with a proton (a hydride) in one step. The NADH site is not resolved in PDB 5XTD, so no distance to the flavin is given.",
+      "zh-Hant": "複合體 I 的電子供體。NAD 是氫載體，一步放出兩個電子連同一個質子（氫負離子）。PDB 5XTD 沒有解出 NADH 位點，因此不給出它與黃素的距離。"
+     },
+     "cite": ["bender-2003", "guo-2017"],
+     "links": ["diag:etc-pathway", "diag:respiration"]
+    },
+    {
+     "id": "fmn",
+     "kind": "box",
+     "x": 140,
+     "y": 70,
+     "w": 96,
+     "h": 44,
+     "color": "#8A6A12",
+     "name": {
+      "en": "FMN",
+      "zh-Hant": "FMN"
+     },
+     "sub": {
+      "en": "flavin",
+      "zh-Hant": "黃素"
+     },
+     "text": {
+      "en": "Flavin mononucleotide takes the two electrons from NADH and passes them on one at a time. Flavins can be reduced in two single-electron steps through a semiquinone radical, which lets the two-electron donor feed a one-electron iron-sulfur chain. In 5XTD it is 6.7 Å (edge to edge) from the first cluster, N3.",
+      "zh-Hant": "黃素單核苷酸接收 NADH 的兩個電子，再一次傳出一個。黃素可經半醌自由基分兩個單電子步驟還原，使雙電子供體得以供應單電子的鐵硫鏈。在 5XTD 中，它與第一個鐵硫簇 N3 相距 6.7 Å（邊到邊）。"
+     },
+     "cite": ["guo-2017", "page-1999", "sazanov-2007", "bender-2003"],
+     "links": ["pdb:5XTD#fmn"]
+    },
+    {
+     "id": "n3",
+     "kind": "box",
+     "x": 252,
+     "y": 70,
+     "w": 96,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "N3",
+      "zh-Hant": "N3"
+     },
+     "sub": {
+      "en": "4Fe–4S",
+      "zh-Hant": "4Fe–4S"
+     },
+     "text": {
+      "en": "First iron-sulfur cluster of the chain (NDUFV1). Edge to edge it is 6.7 Å from FMN and 11.4 Å from N1b (centre to centre 13.4 and 14.6 Å, measured in 5XTD). In an iron-sulfur protein the iron is bound to the protein through the sulfur of cysteine, and the cluster carries one electron at a time.",
+      "zh-Hant": "鏈中第一個鐵硫簇（NDUFV1）。在 5XTD 中，它與 FMN 相距 6.7 Å，與 N1b 相距 11.4 Å（邊到邊；中心到中心為 13.4 與 14.6 Å）。鐵硫蛋白的鐵經半胱胺酸的硫與蛋白結合，簇一次傳遞一個電子。"
+     },
+     "cite": ["guo-2017", "page-1999", "sazanov-2007", "bender-2003"],
+     "links": ["pdb:5XTD#fes-n3"]
+    },
+    {
+     "id": "n1b",
+     "kind": "box",
+     "x": 364,
+     "y": 70,
+     "w": 96,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "N1b",
+      "zh-Hant": "N1b"
+     },
+     "sub": {
+      "en": "2Fe–2S",
+      "zh-Hant": "2Fe–2S"
+     },
+     "text": {
+      "en": "A 2Fe–2S cluster (NDUFS1) on the main path. It is 11.4 Å (edge to edge) from N3 and 11.4 Å from N4 in 5XTD.",
+      "zh-Hant": "主路徑上的 2Fe–2S 簇（NDUFS1）。在 5XTD 中，它與 N3 及 N4 都相距 11.4 Å（邊到邊）。"
+     },
+     "cite": ["guo-2017", "page-1999", "sazanov-2007"],
+     "links": ["pdb:5XTD#fes-n1b"]
+    },
+    {
+     "id": "n4",
+     "kind": "box",
+     "x": 476,
+     "y": 70,
+     "w": 96,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "N4",
+      "zh-Hant": "N4"
+     },
+     "sub": {
+      "en": "4Fe–4S",
+      "zh-Hant": "4Fe–4S"
+     },
+     "text": {
+      "en": "A 4Fe–4S cluster (NDUFS1). It is 11.4 Å from N1b and 8.4 Å from N5 in 5XTD (edge to edge).",
+      "zh-Hant": "4Fe–4S 簇（NDUFS1）。在 5XTD 中，它與 N1b 相距 11.4 Å，與 N5 相距 8.4 Å（邊到邊）。"
+     },
+     "cite": ["guo-2017", "page-1999", "sazanov-2007"],
+     "links": ["pdb:5XTD#fes-n4"]
+    },
+    {
+     "id": "n5",
+     "kind": "box",
+     "x": 588,
+     "y": 70,
+     "w": 96,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "N5",
+      "zh-Hant": "N5"
+     },
+     "sub": {
+      "en": "4Fe–4S",
+      "zh-Hant": "4Fe–4S"
+     },
+     "text": {
+      "en": "A 4Fe–4S cluster (NDUFS1). The next cluster, N6a, is 14.8 Å away (edge to edge), the longest gap on the path and slightly above the 14 Å limit seen in most redox proteins. The model is a 3.7 Å cryo-EM map, so the figure has an error of a few tenths of an ångström.",
+      "zh-Hant": "4Fe–4S 簇（NDUFS1）。下一個簇 N6a 相距 14.8 Å（邊到邊），是路徑上最長的間隔，略高於多數氧化還原蛋白的 14 Å 上限。此模型來自 3.7 Å 冷凍電鏡圖，數值有零點幾埃的誤差。"
+     },
+     "cite": ["guo-2017", "page-1999", "sazanov-2007"],
+     "links": ["pdb:5XTD#fes-n5"]
+    },
+    {
+     "id": "n6a",
+     "kind": "box",
+     "x": 700,
+     "y": 70,
+     "w": 96,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "N6a",
+      "zh-Hant": "N6a"
+     },
+     "sub": {
+      "en": "4Fe–4S",
+      "zh-Hant": "4Fe–4S"
+     },
+     "text": {
+      "en": "A 4Fe–4S cluster (NDUFS8), the one nearer to N5. It is named N6a here by its position in the chain, because the deposited model does not label which of its two clusters is N6a. It is 8.4 Å from N6b.",
+      "zh-Hant": "4Fe–4S 簇（NDUFS8），較接近 N5 的一個。由於存檔模型沒有標明兩個簇何者為 N6a，此處按其在鏈中的位置命名。它與 N6b 相距 8.4 Å。"
+     },
+     "cite": ["guo-2017", "page-1999", "sazanov-2007"],
+     "links": ["pdb:5XTD#fes-n6a"]
+    },
+    {
+     "id": "n6b",
+     "kind": "box",
+     "x": 812,
+     "y": 70,
+     "w": 96,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "N6b",
+      "zh-Hant": "N6b"
+     },
+     "sub": {
+      "en": "4Fe–4S",
+      "zh-Hant": "4Fe–4S"
+     },
+     "text": {
+      "en": "The second 4Fe–4S cluster of NDUFS8, named by position. It is 8.4 Å from N6a and 10.3 Å from N2.",
+      "zh-Hant": "NDUFS8 的第二個 4Fe–4S 簇，按位置命名。它與 N6a 相距 8.4 Å，與 N2 相距 10.3 Å。"
+     },
+     "cite": ["guo-2017", "page-1999", "sazanov-2007"],
+     "links": ["pdb:5XTD#fes-n6b"]
+    },
+    {
+     "id": "n2",
+     "kind": "box",
+     "x": 924,
+     "y": 70,
+     "w": 96,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "N2",
+      "zh-Hant": "N2"
+     },
+     "sub": {
+      "en": "4Fe–4S",
+      "zh-Hant": "4Fe–4S"
+     },
+     "text": {
+      "en": "The last cluster before ubiquinone (NDUFS7 holds it, and the Q-site is formed with NDUFS2). Fe–S centre N2 is the one that hands electrons to ubiquinone.",
+      "zh-Hant": "鏈上最後一個鐵硫簇，位於泛醌之前（由 NDUFS7 持有，Q 位點與 NDUFS2 共同構成）。鐵硫中心 N2 把電子交給泛醌。"
+     },
+     "cite": ["guo-2017", "page-1999", "sazanov-2007", "read-2021"],
+     "links": ["pdb:5XTD#fes-n2"]
+    },
+    {
+     "id": "q1",
+     "kind": "box",
+     "x": 1036,
+     "y": 70,
+     "w": 96,
+     "h": 44,
+     "color": "#55662B",
+     "name": {
+      "en": "Ubiquinone",
+      "zh-Hant": "泛醌"
+     },
+     "sub": {
+      "en": "Q → QH₂",
+      "zh-Hant": "Q → QH₂"
+     },
+     "text": {
+      "en": "Ubiquinone is a hydrogen carrier: it takes two electrons in two single-electron steps through a semiquinone, and two protons, to become ubiquinol. Ubiquinol then moves in the membrane. PDB 5XTD holds no quinone, so no distance from N2 is given.",
+      "zh-Hant": "泛醌是氫載體：它分兩個單電子步驟經半醌接收兩個電子與兩個質子，變成泛醇，再在膜內移動。PDB 5XTD 沒有泛醌，因此不給出它與 N2 的距離。"
+     },
+     "cite": ["bender-2003"]
+    },
+    {
+     "id": "n1a",
+     "kind": "box",
+     "x": 200,
+     "y": 160,
+     "w": 96,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "N1a",
+      "zh-Hant": "N1a"
+     },
+     "sub": {
+      "en": "2Fe–2S, side branch",
+      "zh-Hant": "2Fe–2S，旁支"
+     },
+     "text": {
+      "en": "A 2Fe–2S cluster (NDUFV2) beside FMN, 12.2 Å away (edge to edge) in 5XTD. It lies off the main path from FMN to N2.",
+      "zh-Hant": "FMN 旁的 2Fe–2S 簇（NDUFV2），在 5XTD 中相距 12.2 Å（邊到邊），不在 FMN 到 N2 的主路徑上。"
+     },
+     "cite": ["guo-2017", "page-1999", "sazanov-2007"],
+     "links": ["pdb:5XTD#fes-n1a"]
+    },
+    {
+     "id": "succ",
+     "kind": "box",
+     "x": 28,
+     "y": 270,
+     "w": 96,
+     "h": 44,
+     "color": "#555B66",
+     "name": {
+      "en": "Succinate",
+      "zh-Hant": "琥珀酸"
+     },
+     "sub": {
+      "en": "→ fumarate",
+      "zh-Hant": "→ 延胡索酸"
+     },
+     "text": {
+      "en": "The substrate of complex II. This is the same step as in the TCA cycle, so complex II is part of both the cycle and the respiratory chain.",
+      "zh-Hant": "複合體 II 的底物。這一步與 TCA 循環相同，因此複合體 II 同屬 TCA 循環與呼吸鏈。"
+     },
+     "cite": ["sun-2005", "bender-2003"],
+     "links": ["diag:respiration"]
+    },
+    {
+     "id": "fad",
+     "kind": "box",
+     "x": 140,
+     "y": 270,
+     "w": 96,
+     "h": 44,
+     "color": "#8A6A12",
+     "name": {
+      "en": "FAD",
+      "zh-Hant": "FAD"
+     },
+     "sub": {
+      "en": "flavin",
+      "zh-Hant": "黃素"
+     },
+     "text": {
+      "en": "The flavin of the flavoprotein subunit takes electrons from succinate. A flavoprotein reduced this way gives electrons on to the iron-sulfur protein.",
+      "zh-Hant": "黃素蛋白次單位的黃素從琥珀酸接收電子，再傳給鐵硫蛋白。"
+     },
+     "cite": ["sun-2005", "bender-2003"]
+    },
+    {
+     "id": "s1",
+     "kind": "box",
+     "x": 252,
+     "y": 270,
+     "w": 96,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "[2Fe–2S]",
+      "zh-Hant": "[2Fe–2S]"
+     },
+     "sub": {
+      "en": "iron-sulfur",
+      "zh-Hant": "鐵硫"
+     },
+     "text": {
+      "en": "First cluster of the iron-sulfur protein subunit. Complex II has three iron-sulfur clusters in a row.",
+      "zh-Hant": "鐵硫蛋白次單位的第一個簇。複合體 II 有三個依次排列的鐵硫簇。"
+     },
+     "cite": ["sun-2005", "read-2021"]
+    },
+    {
+     "id": "s2",
+     "kind": "box",
+     "x": 364,
+     "y": 270,
+     "w": 96,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "[4Fe–4S]",
+      "zh-Hant": "[4Fe–4S]"
+     },
+     "sub": {
+      "en": "iron-sulfur",
+      "zh-Hant": "鐵硫"
+     },
+     "text": {
+      "en": "Second cluster of the row.",
+      "zh-Hant": "三個簇中的第二個。"
+     },
+     "cite": ["sun-2005", "read-2021"]
+    },
+    {
+     "id": "s3",
+     "kind": "box",
+     "x": 476,
+     "y": 270,
+     "w": 96,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "[3Fe–4S]",
+      "zh-Hant": "[3Fe–4S]"
+     },
+     "sub": {
+      "en": "iron-sulfur",
+      "zh-Hant": "鐵硫"
+     },
+     "text": {
+      "en": "Third cluster, next to the quinone site in the membrane subunits.",
+      "zh-Hant": "第三個簇，靠近膜內次單位的泛醌位點。"
+     },
+     "cite": ["sun-2005", "read-2021"]
+    },
+    {
+     "id": "q2",
+     "kind": "box",
+     "x": 588,
+     "y": 270,
+     "w": 96,
+     "h": 44,
+     "color": "#55662B",
+     "name": {
+      "en": "Ubiquinone",
+      "zh-Hant": "泛醌"
+     },
+     "sub": {
+      "en": "Q → QH₂",
+      "zh-Hant": "Q → QH₂"
+     },
+     "text": {
+      "en": "Complex II reduces ubiquinone, as complex I does. Complex II does not pump protons.",
+      "zh-Hant": "複合體 II 與複合體 I 一樣還原泛醌。複合體 II 不泵質子。"
+     },
+     "cite": ["sun-2005", "bender-2003"]
+    },
+    {
+     "id": "qh2",
+     "kind": "box",
+     "x": 28,
+     "y": 465,
+     "w": 96,
+     "h": 44,
+     "color": "#55662B",
+     "name": {
+      "en": "Ubiquinol",
+      "zh-Hant": "泛醇"
+     },
+     "sub": {
+      "en": "QH₂ from the pool",
+      "zh-Hant": "來自泛醌池"
+     },
+     "text": {
+      "en": "Ubiquinol made by complexes I and II is oxidised by complex III. The bc1 complex oxidises ubihydroquinone and reduces cytochrome c through a Q cycle.",
+      "zh-Hant": "複合體 I 與 II 生成的泛醇由複合體 III 氧化。bc1 複合體氧化泛醇並經 Q 循環還原細胞色素 c。"
+     },
+     "cite": ["crofts-2004", "bender-2003"]
+    },
+    {
+     "id": "risk",
+     "kind": "box",
+     "x": 252,
+     "y": 430,
+     "w": 96,
+     "h": 44,
+     "color": "#A8481A",
+     "name": {
+      "en": "Rieske 2Fe–2S",
+      "zh-Hant": "Rieske 2Fe–2S"
+     },
+     "sub": {
+      "en": "high-potential branch",
+      "zh-Hant": "高電位分支"
+     },
+     "text": {
+      "en": "The 2Fe–2S iron-sulfur protein of complex III. It takes the first electron from ubiquinol and passes it to cytochrome c1.",
+      "zh-Hant": "複合體 III 的 2Fe–2S 鐵硫蛋白。它從泛醇接收第一個電子並傳給細胞色素 c1。"
+     },
+     "cite": ["trumpower-1990", "crofts-2004", "bender-2003"]
+    },
+    {
+     "id": "c1",
+     "kind": "box",
+     "x": 364,
+     "y": 430,
+     "w": 96,
+     "h": 44,
+     "color": "#A02A2A",
+     "name": {
+      "en": "Heme c1",
+      "zh-Hant": "血基質 c1"
+     },
+     "sub": {
+      "en": "cytochrome c1",
+      "zh-Hant": "細胞色素 c1"
+     },
+     "text": {
+      "en": "The covalently bound c-type heme of cytochrome c1. It passes the electron on to soluble cytochrome c.",
+      "zh-Hant": "細胞色素 c1 以共價結合的 c 型血基質，把電子傳給可溶的細胞色素 c。"
+     },
+     "cite": ["trumpower-1990", "bender-2003"]
+    },
+    {
+     "id": "cytc1",
+     "kind": "box",
+     "x": 588,
+     "y": 430,
+     "w": 96,
+     "h": 44,
+     "color": "#A02A2A",
+     "name": {
+      "en": "Cytochrome c",
+      "zh-Hant": "細胞色素 c"
+     },
+     "sub": {
+      "en": "mobile, heme c",
+      "zh-Hant": "可移動，血基質 c"
+     },
+     "text": {
+      "en": "A small soluble protein in the intermembrane space. Its heme iron cycles between Fe³⁺ and Fe²⁺, and it carries one electron at a time from complex III to complex IV.",
+      "zh-Hant": "膜間腔內的小型可溶蛋白，血基質的鐵在 Fe³⁺ 與 Fe²⁺ 之間轉換，一次把一個電子由複合體 III 帶到複合體 IV。"
+     },
+     "cite": ["bender-2003", "trumpower-1990"],
+     "links": ["diag:etc-pathway"]
+    },
+    {
+     "id": "bl",
+     "kind": "box",
+     "x": 252,
+     "y": 500,
+     "w": 96,
+     "h": 44,
+     "color": "#A02A2A",
+     "name": {
+      "en": "Heme bL",
+      "zh-Hant": "血基質 bL"
+     },
+     "sub": {
+      "en": "low-potential branch",
+      "zh-Hant": "低電位分支"
+     },
+     "text": {
+      "en": "Cytochrome b holds two b hemes that differ in their optical and thermodynamic properties. Heme bL takes the second electron from ubiquinol.",
+      "zh-Hant": "細胞色素 b 含兩個 b 血基質，光學與熱力學性質各異。血基質 bL 從泛醇接收第二個電子。"
+     },
+     "cite": ["trumpower-1990", "crofts-2004"]
+    },
+    {
+     "id": "bh",
+     "kind": "box",
+     "x": 364,
+     "y": 500,
+     "w": 96,
+     "h": 44,
+     "color": "#A02A2A",
+     "name": {
+      "en": "Heme bH",
+      "zh-Hant": "血基質 bH"
+     },
+     "sub": {
+      "en": "cytochrome b",
+      "zh-Hant": "細胞色素 b"
+     },
+     "text": {
+      "en": "The second b heme passes the electron to a ubiquinone at the other quinone site, which is how the Q cycle recycles quinone and builds up the proton gradient.",
+      "zh-Hant": "第二個 b 血基質把電子傳給另一個泛醌位點的泛醌，Q 循環因此回收泛醌並建立質子梯度。"
+     },
+     "cite": ["trumpower-1990", "crofts-2004"]
+    },
+    {
+     "id": "q3",
+     "kind": "box",
+     "x": 476,
+     "y": 500,
+     "w": 96,
+     "h": 44,
+     "color": "#55662B",
+     "name": {
+      "en": "Ubiquinone",
+      "zh-Hant": "泛醌"
+     },
+     "sub": {
+      "en": "Q cycle",
+      "zh-Hant": "Q 循環"
+     },
+     "text": {
+      "en": "Ubiquinone reduced at this site returns to the pool.",
+      "zh-Hant": "在此位點還原的泛醌回到泛醌池。"
+     },
+     "cite": ["crofts-2004", "trumpower-1990"]
+    },
+    {
+     "id": "cytc2",
+     "kind": "box",
+     "x": 588,
+     "y": 650,
+     "w": 96,
+     "h": 44,
+     "color": "#A02A2A",
+     "name": {
+      "en": "Cytochrome c",
+      "zh-Hant": "細胞色素 c"
+     },
+     "sub": {
+      "en": "from complex III",
+      "zh-Hant": "來自複合體 III"
+     },
+     "text": {
+      "en": "Reduced cytochrome c docks on complex IV and gives it one electron at a time.",
+      "zh-Hant": "還原型細胞色素 c 停靠在複合體 IV 上，一次交出一個電子。"
+     },
+     "cite": ["shoubridge-2001", "bender-2003"]
+    },
+    {
+     "id": "cua",
+     "kind": "box",
+     "x": 700,
+     "y": 650,
+     "w": 96,
+     "h": 44,
+     "color": "#2F6F6F",
+     "name": {
+      "en": "CuA",
+      "zh-Hant": "CuA"
+     },
+     "sub": {
+      "en": "copper centre",
+      "zh-Hant": "銅中心"
+     },
+     "text": {
+      "en": "The first acceptor in complex IV, a dinuclear copper centre. Copper, as well as iron, is a redox metal in cytochrome oxidase.",
+      "zh-Hant": "複合體 IV 的第一個電子受體，是雙核銅中心。在細胞色素氧化酶中，銅與鐵都是氧化還原金屬。"
+     },
+     "cite": ["michel-1998", "bender-2003"]
+    },
+    {
+     "id": "hema",
+     "kind": "box",
+     "x": 812,
+     "y": 650,
+     "w": 96,
+     "h": 44,
+     "color": "#A02A2A",
+     "name": {
+      "en": "Heme a",
+      "zh-Hant": "血基質 a"
+     },
+     "sub": {
+      "en": "cytochrome a",
+      "zh-Hant": "細胞色素 a"
+     },
+     "text": {
+      "en": "Heme A is anchored in the membrane by its hydrophobic side chain, in cytochromes a and a3, which together form cytochrome oxidase.",
+      "zh-Hant": "血基質 A 以其疏水側鏈錨定在膜內，存在於細胞色素 a 與 a3，兩者合起來構成細胞色素氧化酶。"
+     },
+     "cite": ["bender-2003", "michel-1998"]
+    },
+    {
+     "id": "hema3",
+     "kind": "box",
+     "x": 924,
+     "y": 650,
+     "w": 96,
+     "h": 44,
+     "color": "#A02A2A",
+     "name": {
+      "en": "Heme a3–CuB",
+      "zh-Hant": "血基質 a3–CuB"
+     },
+     "sub": {
+      "en": "oxygen site",
+      "zh-Hant": "氧位點"
+     },
+     "text": {
+      "en": "The binuclear site where oxygen binds. Electron transfer here is coupled to proton translocation across the membrane.",
+      "zh-Hant": "氧結合的雙核位點。這裡的電子傳遞與質子跨膜轉運偶聯。"
+     },
+     "cite": ["michel-1998", "bender-2003"]
+    },
+    {
+     "id": "o2",
+     "kind": "box",
+     "x": 1036,
+     "y": 650,
+     "w": 96,
+     "h": 44,
+     "color": "#555B66",
+     "name": {
+      "en": "O₂",
+      "zh-Hant": "O₂"
+     },
+     "sub": {
+      "en": "→ 2 H₂O",
+      "zh-Hant": "→ 2 H₂O"
+     },
+     "text": {
+      "en": "The final electron acceptor. Cytochrome oxidase reduces oxygen to water using four electrons.",
+      "zh-Hant": "最終電子受體。細胞色素氧化酶用四個電子把氧還原成水。"
+     },
+     "cite": ["shoubridge-2001", "bender-2003"],
+     "links": ["diag:etc-pathway"]
+    }
+   ],
+   "group": "energy"
+  },
+  {
+   "id": "photosynthesis-light",
+   "group": "photo",
+   "name": {
+    "en": "Photosynthesis: the light reactions",
+    "zh-Hant": "光合作用：光反應"
+   },
+   "summary": {
+    "en": "In the thylakoid membrane, light energises photosystem II (680 nm) and photosystem I (700 nm). Electrons from water pass through plastoquinone, cytochrome b6f and plastocyanin to PSI, then to ferredoxin and NADPH. Protons pumped into the lumen drive ATP synthase. Ferredoxin can also return electrons to plastoquinone (cyclic flow).",
+    "zh-Hant": "在類囊體膜上，光激發光系統 II（680 nm）與光系統 I（700 nm）。來自水的電子經質體醌、細胞色素 b6f 與質體藍素到達 PSI，再傳給鐵氧還蛋白與 NADPH。泵入腔內的質子驅動 ATP 合酶。鐵氧還蛋白亦可把電子送回質體醌（循環電子流）。"
+   },
+   "cite": ["chan-2003", "nelson-2006", "hanke-2013"],
+   "viewBox": [
+    1100,
+    560
+   ],
+   "bands": [
+    {
+     "id": "lumen",
+     "y": 0,
+     "h": 180
+    },
+    {
+     "id": "mem",
+     "y": 180,
+     "h": 120
+    },
+    {
+     "id": "cell",
+     "y": 300,
+     "h": 260
+    }
+   ],
+   "labels": [
+    {
+     "x": 40,
+     "y": 24,
+     "anchor": "start",
+     "text": {
+      "en": "Lumen",
+      "zh-Hant": "類囊體腔"
+     }
+    },
+    {
+     "x": 20,
+     "y": 326,
+     "anchor": "start",
+     "text": {
+      "en": "Stroma",
+      "zh-Hant": "基質"
+     }
+    },
+    {
+     "x": 640,
+     "y": 368,
+     "anchor": "middle",
+     "text": {
+      "en": "ADP + Pi → ATP",
+      "zh-Hant": "ADP + Pi → ATP"
+     }
+    },
+    {
+     "x": 560,
+     "y": 346,
+     "anchor": "middle",
+     "text": {
+      "en": "cyclic flow",
+      "zh-Hant": "循環電子流"
+     }
+    }
+   ],
+   "edges": [
+    {
+     "type": "electron",
+     "pts": [
+      [
+       135,
+       84
+      ],
+      [
+       135,
+       180
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       210,
+       240
+      ],
+      [
+       270,
+       240
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       380,
+       240
+      ],
+      [
+       430,
+       240
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       505,
+       180
+      ],
+      [
+       505,
+       95
+      ],
+      [
+       740,
+       95
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       860,
+       95
+      ],
+      [
+       875,
+       95
+      ],
+      [
+       875,
+       180
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       950,
+       260
+      ],
+      [
+       1030,
+       260
+      ],
+      [
+       1030,
+       330
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       1030,
+       380
+      ],
+      [
+       1030,
+       420
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       1030,
+       470
+      ],
+      [
+       1030,
+       500
+      ]
+     ]
+    },
+    {
+     "type": "cyc",
+     "pts": [
+      [
+       980,
+       355
+      ],
+      [
+       325,
+       355
+      ],
+      [
+       325,
+       265
+      ]
+     ]
+    },
+    {
+     "type": "proton",
+     "pts": [
+      [
+       470,
+       400
+      ],
+      [
+       470,
+       130
+      ]
+     ]
+    },
+    {
+     "type": "proton",
+     "pts": [
+      [
+       665,
+       130
+      ],
+      [
+       665,
+       180
+      ]
+     ]
+    },
+    {
+     "type": "flow",
+     "pts": [
+      [
+       665,
+       300
+      ],
+      [
+       665,
+       345
+      ]
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "type": "electron",
+     "label": {
+      "en": "Electron flow",
+      "zh-Hant": "電子流向"
+     }
+    },
+    {
+     "type": "cyc",
+     "label": {
+      "en": "Cyclic electron flow",
+      "zh-Hant": "循環電子流"
+     }
+    },
+    {
+     "type": "proton",
+     "label": {
+      "en": "Proton flow (H⁺)",
+      "zh-Hant": "質子流向（H⁺）"
+     }
+    }
+   ],
+   "nodes": [
+    {
+     "id": "h2o",
+     "kind": "box",
+     "x": 60,
+     "y": 40,
+     "w": 150,
+     "h": 44,
+     "color": "#555B66",
+     "name": {
+      "en": "2 H₂O",
+      "zh-Hant": "2 H₂O"
+     },
+     "sub": {
+      "en": "→ O₂ + 4 H⁺ + 4 e⁻",
+      "zh-Hant": "→ O₂ + 4 H⁺ + 4 e⁻"
+     },
+     "text": {
+      "en": "Water is the electron donor of oxygenic photosynthesis. Photosystem II oxidises it (photolysis of water), which replaces the electrons PSII loses and releases oxygen into the air. Cyanobacteria, algae and green plants make almost all the oxygen in the atmosphere.",
+      "zh-Hant": "水是放氧光合作用的電子供體。光系統 II 把它氧化（水的光解），補充 PSII 失去的電子並釋出氧氣。藍綠菌、藻類與綠色植物製造了大氣中幾乎所有的氧。"
+     },
+     "cite": ["chan-2003", "nelson-2006"]
+    },
+    {
+     "id": "ps2",
+     "kind": "box",
+     "x": 60,
+     "y": 180,
+     "w": 150,
+     "h": 120,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Photosystem II",
+      "zh-Hant": "光系統 II"
+     },
+     "sub": {
+      "en": "P680, light at 680 nm",
+      "zh-Hant": "P680，680 nm 光"
+     },
+     "text": {
+      "en": "The reaction centre holds chlorophyll a that absorbs light at 680 nm. When it is energised, the electron goes to pheophytin (a Mg-deficient chlorophyll) and then to plastoquinone. PSII makes an oxidant strong enough to oxidise water.",
+      "zh-Hant": "反應中心含吸收 680 nm 光的葉綠素 a。受激發後，電子傳給脫鎂葉綠素（缺鎂的葉綠素），再傳給質體醌。PSII 產生足以氧化水的氧化劑。"
+     },
+     "cite": ["chan-2003", "nelson-2006"]
+    },
+    {
+     "id": "pq",
+     "kind": "box",
+     "x": 270,
+     "y": 215,
+     "w": 110,
+     "h": 50,
+     "color": "#55662B",
+     "name": {
+      "en": "Plastoquinone",
+      "zh-Hant": "質體醌"
+     },
+     "sub": {
+      "en": "PQ → PQH₂",
+      "zh-Hant": "PQ → PQH₂"
+     },
+     "text": {
+      "en": "A mobile quinone in the thylakoid membrane. It takes electrons from PSII and passes them to the cytochrome b6f complex.",
+      "zh-Hant": "類囊體膜內可移動的醌，從 PSII 接收電子並傳給細胞色素 b6f 複合體。"
+     },
+     "cite": ["chan-2003"]
+    },
+    {
+     "id": "b6f",
+     "kind": "box",
+     "x": 430,
+     "y": 180,
+     "w": 150,
+     "h": 120,
+     "color": "#A02A2A",
+     "name": {
+      "en": "Cytochrome b6f",
+      "zh-Hant": "細胞色素 b6f"
+     },
+     "sub": {
+      "en": "pumps H⁺ into the lumen",
+      "zh-Hant": "把 H⁺ 泵入類囊體腔"
+     },
+     "text": {
+      "en": "The cytochrome b6f complex takes electrons from plastoquinone and passes them to plastocyanin. The transfer is coupled to a proton gradient across the thylakoid membrane, which is the proton motive force that drives ATP synthesis.",
+      "zh-Hant": "細胞色素 b6f 複合體從質體醌接收電子並傳給質體藍素。這一步與跨類囊體膜的質子梯度偶聯，此質子梯度即驅動 ATP 合成的質子動力。"
+     },
+     "cite": ["chan-2003", "nelson-2006"]
+    },
+    {
+     "id": "pc",
+     "kind": "box",
+     "x": 740,
+     "y": 70,
+     "w": 120,
+     "h": 50,
+     "color": "#2F6F6F",
+     "name": {
+      "en": "Plastocyanin",
+      "zh-Hant": "質體藍素"
+     },
+     "sub": {
+      "en": "mobile, in the lumen",
+      "zh-Hant": "可移動，在腔內"
+     },
+     "text": {
+      "en": "A small copper protein in the lumen. It carries an electron from cytochrome b6f to the electron-deficient chlorophyll a of photosystem I.",
+      "zh-Hant": "腔內的小型銅蛋白，把電子由細胞色素 b6f 帶到光系統 I 中缺電子的葉綠素 a。"
+     },
+     "cite": ["chan-2003"]
+    },
+    {
+     "id": "atps",
+     "kind": "box",
+     "x": 600,
+     "y": 180,
+     "w": 130,
+     "h": 120,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "ATP synthase",
+      "zh-Hant": "ATP 合酶"
+     },
+     "sub": {
+      "en": "H⁺ flows back",
+      "zh-Hant": "H⁺ 流回"
+     },
+     "text": {
+      "en": "Protons flow back from the lumen to the stroma through ATP synthase, and the energy of this proton motive force makes ATP from ADP and phosphate.",
+      "zh-Hant": "質子經 ATP 合酶由類囊體腔流回基質，此質子動力的能量使 ADP 與磷酸合成 ATP。"
+     },
+     "cite": ["chan-2003", "nelson-2006"],
+     "links": ["diag:etc-pathway"]
+    },
+    {
+     "id": "ps1",
+     "kind": "box",
+     "x": 800,
+     "y": 180,
+     "w": 150,
+     "h": 120,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Photosystem I",
+      "zh-Hant": "光系統 I"
+     },
+     "sub": {
+      "en": "P700, light at 700 nm",
+      "zh-Hant": "P700，700 nm 光"
+     },
+     "text": {
+      "en": "The reaction centre holds chlorophyll a that absorbs light at 700 nm. The energised chlorophyll is oxidised by phylloquinone, which passes the electron to Fe–S proteins and then to ferredoxin. PSI makes the most negative redox potential in nature.",
+      "zh-Hant": "反應中心含吸收 700 nm 光的葉綠素 a。受激發的葉綠素被葉醌氧化，電子再傳給鐵硫蛋白，然後傳給鐵氧還蛋白。PSI 產生自然界最負的氧化還原電位。"
+     },
+     "cite": ["chan-2003", "nelson-2006"]
+    },
+    {
+     "id": "fd",
+     "kind": "box",
+     "x": 980,
+     "y": 330,
+     "w": 100,
+     "h": 50,
+     "color": "#A8481A",
+     "name": {
+      "en": "Ferredoxin",
+      "zh-Hant": "鐵氧還蛋白"
+     },
+     "sub": {
+      "en": "[2Fe–2S]",
+      "zh-Hant": "[2Fe–2S]"
+     },
+     "text": {
+      "en": "A small [2Fe–2S] protein, the first soluble acceptor of electrons on the stromal side. Its main electron sink is NADPH production for CO2 fixation. It can also pass the electron back to plastoquinone (cyclic flow) to make more proton motive force and no NADPH.",
+      "zh-Hant": "小型 [2Fe–2S] 蛋白，是基質側第一個可溶電子受體，主要去向是產生 NADPH 以固定 CO2。它也可把電子傳回質體醌（循環電子流），產生更多質子動力而不產生 NADPH。"
+     },
+     "cite": ["hanke-2013", "chan-2003"]
+    },
+    {
+     "id": "fnr",
+     "kind": "box",
+     "x": 980,
+     "y": 420,
+     "w": 100,
+     "h": 50,
+     "color": "#8A6A12",
+     "name": {
+      "en": "NADP⁺ reductase",
+      "zh-Hant": "NADP⁺ 還原酶"
+     },
+     "sub": {
+      "en": "flavoprotein",
+      "zh-Hant": "黃素蛋白"
+     },
+     "text": {
+      "en": "The ferredoxin reduces NADP⁺ to NADPH, in a step that involves a flavoprotein.",
+      "zh-Hant": "鐵氧還蛋白把 NADP⁺ 還原成 NADPH，這一步涉及黃素蛋白。"
+     },
+     "cite": ["chan-2003", "hanke-2013"]
+    },
+    {
+     "id": "nadph",
+     "kind": "box",
+     "x": 980,
+     "y": 500,
+     "w": 100,
+     "h": 40,
+     "color": "#555B66",
+     "name": {
+      "en": "NADPH",
+      "zh-Hant": "NADPH"
+     },
+     "sub": {
+      "en": "to the Calvin cycle",
+      "zh-Hant": "送往卡爾文循環"
+     },
+     "text": {
+      "en": "The reducing power that the Calvin cycle uses to reduce 3-phosphoglycerate. Together with ATP it carries the energy of light into sugar.",
+      "zh-Hant": "卡爾文循環用以還原 3-磷酸甘油酸的還原力，與 ATP 一起把光能帶進糖中。"
+     },
+     "cite": ["chan-2003"],
+     "links": ["diag:calvin-c3"]
+    }
+   ]
+  },
+  {
+   "id": "calvin-c3",
+   "group": "photo",
+   "name": {
+    "en": "Photosynthesis: C3 plants and the Calvin cycle",
+    "zh-Hant": "光合作用：C3 植物與卡爾文循環"
+   },
+   "summary": {
+    "en": "In a C3 plant, Rubisco adds CO2 to the five-carbon RuBP to make two molecules of three-carbon 3-PGA, which ATP and NADPH reduce to G3P. Most G3P rebuilds RuBP, and one in six leaves as sugar. Rubisco also reacts with O2, which starts photorespiration and loses carbon.",
+    "zh-Hant": "在 C3 植物中，Rubisco 把 CO2 加到五碳的 RuBP，生成兩分子三碳的 3-PGA，再由 ATP 與 NADPH 還原成 G3P。大部分 G3P 重建 RuBP，每六個中有一個離開成為糖。Rubisco 也會與 O2 反應，引發光呼吸並損失碳。"
+   },
+   "cite": ["chan-2003", "busch-2020", "sage-2004"],
+   "viewBox": [
+    960,
+    600
+   ],
+   "bands": [
+    {
+     "id": "cell",
+     "y": 0,
+     "h": 600
+    }
+   ],
+   "labels": [
+    {
+     "x": 940,
+     "y": 40,
+     "anchor": "end",
+     "text": {
+      "en": "6 CO₂ + 18 ATP + 12 NADPH → 1 glucose",
+      "zh-Hant": "6 CO₂ + 18 ATP + 12 NADPH → 1 個葡萄糖"
+     }
+    },
+    {
+     "x": 40,
+     "y": 40,
+     "anchor": "start",
+     "text": {
+      "en": "Calvin cycle in a C3 plant: all steps in one cell type",
+      "zh-Hant": "C3 植物的卡爾文循環：所有步驟在同一種細胞中"
+     }
+    },
+    {
+     "x": 448,
+     "y": 412,
+     "anchor": "start",
+     "text": {
+      "en": "O₂ instead of CO₂",
+      "zh-Hant": "以 O₂ 取代 CO₂"
+     }
+    }
+   ],
+   "edges": [
+    {
+     "type": "tca",
+     "pts": [
+      [
+       210,
+       353
+      ],
+      [
+       250,
+       353
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       430,
+       353
+      ],
+      [
+       470,
+       353
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       640,
+       353
+      ],
+      [
+       680,
+       353
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       290,
+       290
+      ],
+      [
+       290,
+       330
+      ]
+     ]
+    },
+    {
+     "type": "ox",
+     "pts": [
+      [
+       390,
+       290
+      ],
+      [
+       390,
+       330
+      ]
+     ]
+    },
+    {
+     "type": "ox",
+     "pts": [
+      [
+       340,
+       376
+      ],
+      [
+       340,
+       430
+      ]
+     ]
+    },
+    {
+     "type": "lig",
+     "pts": [
+      [
+       655,
+       256
+      ],
+      [
+       655,
+       350
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       765,
+       330
+      ],
+      [
+       765,
+       186
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       765,
+       376
+      ],
+      [
+       765,
+       522
+      ],
+      [
+       600,
+       522
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       250,
+       522
+      ],
+      [
+       125,
+       522
+      ],
+      [
+       125,
+       376
+      ]
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "type": "tca",
+     "label": {
+      "en": "Carbon through the cycle",
+      "zh-Hant": "碳在循環中的流向"
+     }
+    },
+    {
+     "type": "ox",
+     "label": {
+      "en": "Oxygenase side reaction",
+      "zh-Hant": "加氧酶副反應"
+     }
+    },
+    {
+     "type": "lig",
+     "label": {
+      "en": "ATP and NADPH from the light reactions",
+      "zh-Hant": "來自光反應的 ATP 與 NADPH"
+     }
+    }
+   ],
+   "nodes": [
+    {
+     "id": "stroma",
+     "kind": "region",
+     "x": 20,
+     "y": 120,
+     "w": 920,
+     "h": 470,
+     "tx": 35,
+     "ty": 578,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Chloroplast stroma of a mesophyll cell",
+      "zh-Hant": "葉肉細胞的葉綠體基質"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "In a C3 plant the whole Calvin cycle runs in the chloroplasts of ordinary mesophyll cells. CO2 is fixed straight into a three-carbon compound, which is why the plant is called C3.",
+      "zh-Hant": "在 C3 植物中，整個卡爾文循環在一般葉肉細胞的葉綠體中進行。CO2 直接被固定成三碳化合物，因此稱為 C3 植物。"
+     },
+     "cite": ["chan-2003", "langdale-2011"]
+    },
+    {
+     "id": "rubp",
+     "kind": "box",
+     "x": 40,
+     "y": 330,
+     "w": 170,
+     "h": 46,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "RuBP",
+      "zh-Hant": "RuBP"
+     },
+     "sub": {
+      "en": "ribulose 1,5-bisphosphate, 5C",
+      "zh-Hant": "核酮糖 1,5-二磷酸，5C"
+     },
+     "text": {
+      "en": "The five-carbon acceptor of CO2. In the first reaction of the Calvin cycle, CO2 is added to it.",
+      "zh-Hant": "CO2 的五碳受體。在卡爾文循環的第一步，CO2 加到它上面。"
+     },
+     "cite": ["chan-2003"]
+    },
+    {
+     "id": "co2",
+     "kind": "box",
+     "x": 250,
+     "y": 250,
+     "w": 80,
+     "h": 40,
+     "color": "#555B66",
+     "name": {
+      "en": "CO₂",
+      "zh-Hant": "CO₂"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "The carbon source. The plant takes it from the air through the stomata.",
+      "zh-Hant": "碳的來源。植物經氣孔從空氣中吸取。"
+     },
+     "cite": ["chan-2003"]
+    },
+    {
+     "id": "o2",
+     "kind": "box",
+     "x": 350,
+     "y": 250,
+     "w": 80,
+     "h": 40,
+     "color": "#555B66",
+     "name": {
+      "en": "O₂",
+      "zh-Hant": "O₂"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Oxygen also reacts with Rubisco. In a C3 plant this competition is a major cost when it is hot, dry or when CO2 is low.",
+      "zh-Hant": "氧氣也會與 Rubisco 反應。在 C3 植物中，當天氣炎熱乾燥或 CO2 偏低時，這種競爭是主要的損耗。"
+     },
+     "cite": ["sage-2004", "busch-2020"]
+    },
+    {
+     "id": "rubisco",
+     "kind": "box",
+     "x": 250,
+     "y": 330,
+     "w": 180,
+     "h": 46,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "RuBisCO",
+      "zh-Hant": "RuBisCO"
+     },
+     "sub": {
+      "en": "carboxylase and oxygenase",
+      "zh-Hant": "羧化酶與加氧酶"
+     },
+     "text": {
+      "en": "Ribulose bisphosphate carboxylase/oxygenase adds CO2 to RuBP and makes two molecules of 3-phosphoglycerate. Each turn of the cycle fixes one CO2, so the cycle runs six times to make one glucose.",
+      "zh-Hant": "核酮糖二磷酸羧化酶／加氧酶把 CO2 加到 RuBP，生成兩分子 3-磷酸甘油酸。每轉一圈固定一個 CO2，因此循環要轉六圈才生成一個葡萄糖。"
+     },
+     "cite": ["chan-2003", "shively-1998"]
+    },
+    {
+     "id": "pga",
+     "kind": "box",
+     "x": 470,
+     "y": 330,
+     "w": 170,
+     "h": 46,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "3-PGA ×2",
+      "zh-Hant": "3-PGA ×2"
+     },
+     "sub": {
+      "en": "3-phosphoglycerate, 3C",
+      "zh-Hant": "3-磷酸甘油酸，3C"
+     },
+     "text": {
+      "en": "The first stable product of fixation, a three-carbon acid.",
+      "zh-Hant": "固定後第一個穩定的產物，是三碳的酸。"
+     },
+     "cite": ["chan-2003"]
+    },
+    {
+     "id": "light",
+     "kind": "box",
+     "x": 560,
+     "y": 210,
+     "w": 190,
+     "h": 46,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "ATP + NADPH",
+      "zh-Hant": "ATP + NADPH"
+     },
+     "sub": {
+      "en": "from the light reactions",
+      "zh-Hant": "來自光反應"
+     },
+     "text": {
+      "en": "NADPH, aided by the energy of ATP, provides electrons to reduce phosphoglycerate. For one glucose the cycle uses 18 ATP and 12 NADPH.",
+      "zh-Hant": "NADPH 在 ATP 的能量協助下提供電子，還原磷酸甘油酸。生成一個葡萄糖，循環共使用 18 個 ATP 與 12 個 NADPH。"
+     },
+     "cite": ["chan-2003"],
+     "links": ["diag:photosynthesis-light"]
+    },
+    {
+     "id": "g3p",
+     "kind": "box",
+     "x": 680,
+     "y": 330,
+     "w": 170,
+     "h": 46,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "G3P",
+      "zh-Hant": "G3P"
+     },
+     "sub": {
+      "en": "glyceraldehyde 3-phosphate, 3C",
+      "zh-Hant": "甘油醛 3-磷酸，3C"
+     },
+     "text": {
+      "en": "The reduced three-carbon sugar. Most of it is used to rebuild RuBP, and the rest leaves the cycle.",
+      "zh-Hant": "還原後的三碳糖，大部分用來重建 RuBP，其餘離開循環。"
+     },
+     "cite": ["chan-2003"]
+    },
+    {
+     "id": "exp",
+     "kind": "box",
+     "x": 680,
+     "y": 140,
+     "w": 170,
+     "h": 46,
+     "color": "#555B66",
+     "name": {
+      "en": "To sugars and starch",
+      "zh-Hant": "製成糖與澱粉"
+     },
+     "sub": {
+      "en": "the net gain",
+      "zh-Hant": "淨收益"
+     },
+     "text": {
+      "en": "All the organic compounds the cell needs are made from phosphoglycerate and glyceraldehyde 3-phosphate. Six turns give the carbons of one glucose.",
+      "zh-Hant": "細胞所需的全部有機化合物，都由磷酸甘油酸與甘油醛 3-磷酸製成。轉六圈得到一個葡萄糖的碳。"
+     },
+     "cite": ["chan-2003"]
+    },
+    {
+     "id": "pr",
+     "kind": "box",
+     "x": 250,
+     "y": 430,
+     "w": 180,
+     "h": 44,
+     "color": "#A02A2A",
+     "name": {
+      "en": "Photorespiration",
+      "zh-Hant": "光呼吸"
+     },
+     "sub": {
+      "en": "2-phosphoglycolate, carbon lost",
+      "zh-Hant": "2-磷酸乙醇酸，損失碳"
+     },
+     "text": {
+      "en": "When Rubisco reacts with O2 instead of CO2, it makes 2-phosphoglycolate. The photorespiratory pathway recovers part of this carbon, but previously fixed carbon is lost as CO2, and ATP is spent. C4 plants avoid this by concentrating CO2 around Rubisco.",
+      "zh-Hant": "當 Rubisco 與 O2 而非 CO2 反應時，生成 2-磷酸乙醇酸。光呼吸途徑回收部分碳，但先前固定的碳以 CO2 形式損失，並消耗 ATP。C4 植物以把 CO2 集中在 Rubisco 周圍來避免這種損耗。"
+     },
+     "cite": ["busch-2020", "sage-2004"],
+     "links": ["diag:c4-pathway"]
+    },
+    {
+     "id": "regen",
+     "kind": "box",
+     "x": 250,
+     "y": 500,
+     "w": 350,
+     "h": 44,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Regeneration of RuBP",
+      "zh-Hant": "RuBP 的再生"
+     },
+     "sub": {
+      "en": "uses ATP",
+      "zh-Hant": "消耗 ATP"
+     },
+     "text": {
+      "en": "Five of every six G3P molecules are rearranged, using ATP, into RuBP, so the cycle can take up more CO2.",
+      "zh-Hant": "每六個 G3P 分子中有五個經重組（消耗 ATP）變回 RuBP，使循環得以吸收更多 CO2。"
+     },
+     "cite": ["chan-2003"]
+    }
+   ]
+  },
+  {
+   "id": "c4-pathway",
+   "group": "photo",
+   "name": {
+    "en": "Photosynthesis: C4 plants and the CO₂ pump",
+    "zh-Hant": "光合作用：C4 植物與 CO₂ 泵"
+   },
+   "summary": {
+    "en": "A C4 plant splits the work between two cell types. In the mesophyll, PEP carboxylase fixes bicarbonate into four-carbon oxaloacetate, which becomes malate. Malate moves to the bundle sheath, where NADP-malic enzyme releases CO2 around Rubisco. The Calvin cycle then runs as in a C3 plant, and the pyruvate returns to make PEP again.",
+    "zh-Hant": "C4 植物把工作分給兩種細胞。在葉肉中，PEP 羧化酶把碳酸氫根固定成四碳的草醯乙酸，再變成蘋果酸。蘋果酸移到維管束鞘，由 NADP-蘋果酸酶在 Rubisco 周圍釋出 CO2。卡爾文循環隨後如 C3 植物般進行，丙酮酸則返回再造成 PEP。"
+   },
+   "cite": ["sage-2004", "langdale-2011", "caemmerer-2016", "ermakova-2020"],
+   "viewBox": [
+    1000,
+    620
+   ],
+   "bands": [
+    {
+     "id": "cell",
+     "y": 0,
+     "h": 620
+    }
+   ],
+   "labels": [
+    {
+     "x": 500,
+     "y": 466,
+     "anchor": "middle",
+     "text": {
+      "en": "plasmodesmata",
+      "zh-Hant": "胞間連絲"
+     }
+    },
+    {
+     "x": 40,
+     "y": 40,
+     "anchor": "start",
+     "text": {
+      "en": "C4 photosynthesis: two cell types share the work",
+      "zh-Hant": "C4 光合作用：兩種細胞分工合作"
+     }
+    },
+    {
+     "x": 640,
+     "y": 540,
+     "anchor": "middle",
+     "text": {
+      "en": "pyruvate returns",
+      "zh-Hant": "丙酮酸返回"
+     }
+    }
+   ],
+   "edges": [
+    {
+     "type": "a1",
+     "pts": [
+      [
+       145,
+       140
+      ],
+      [
+       145,
+       170
+      ]
+     ]
+    },
+    {
+     "type": "a1",
+     "pts": [
+      [
+       145,
+       214
+      ],
+      [
+       145,
+       244
+      ]
+     ]
+    },
+    {
+     "type": "a1",
+     "pts": [
+      [
+       145,
+       288
+      ],
+      [
+       145,
+       318
+      ]
+     ]
+    },
+    {
+     "type": "a1",
+     "pts": [
+      [
+       145,
+       358
+      ],
+      [
+       145,
+       388
+      ]
+     ]
+    },
+    {
+     "type": "a1",
+     "pts": [
+      [
+       145,
+       432
+      ],
+      [
+       145,
+       462
+      ]
+     ]
+    },
+    {
+     "type": "a1",
+     "pts": [
+      [
+       270,
+       340
+      ],
+      [
+       245,
+       340
+      ],
+      [
+       245,
+       266
+      ],
+      [
+       230,
+       266
+      ]
+     ]
+    },
+    {
+     "type": "exp",
+     "pts": [
+      [
+       230,
+       482
+      ],
+      [
+       580,
+       482
+      ]
+     ]
+    },
+    {
+     "type": "b",
+     "pts": [
+      [
+       675,
+       462
+      ],
+      [
+       675,
+       432
+      ]
+     ]
+    },
+    {
+     "type": "b",
+     "pts": [
+      [
+       675,
+       388
+      ],
+      [
+       675,
+       352
+      ]
+     ]
+    },
+    {
+     "type": "b",
+     "pts": [
+      [
+       675,
+       308
+      ],
+      [
+       675,
+       272
+      ]
+     ]
+    },
+    {
+     "type": "b",
+     "pts": [
+      [
+       675,
+       228
+      ],
+      [
+       675,
+       192
+      ]
+     ]
+    },
+    {
+     "type": "b",
+     "pts": [
+      [
+       770,
+       410
+      ],
+      [
+       800,
+       410
+      ]
+     ]
+    },
+    {
+     "type": "exp",
+     "pts": [
+      [
+       875,
+       432
+      ],
+      [
+       875,
+       548
+      ],
+      [
+       355,
+       548
+      ],
+      [
+       355,
+       362
+      ]
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "type": "a1",
+     "label": {
+      "en": "Steps in the mesophyll cell",
+      "zh-Hant": "葉肉細胞內的步驟"
+     }
+    },
+    {
+     "type": "b",
+     "label": {
+      "en": "Steps in the bundle sheath cell",
+      "zh-Hant": "維管束鞘細胞內的步驟"
+     }
+    },
+    {
+     "type": "exp",
+     "label": {
+      "en": "Carbon moved between the cells",
+      "zh-Hant": "在兩種細胞之間運送的碳"
+     }
+    }
+   ],
+   "nodes": [
+    {
+     "id": "meso",
+     "kind": "region",
+     "x": 20,
+     "y": 70,
+     "w": 440,
+     "h": 520,
+     "tx": 35,
+     "ty": 578,
+     "color": "#2F6F6F",
+     "name": {
+      "en": "Mesophyll cell",
+      "zh-Hant": "葉肉細胞"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "The outer cell type of a C4 leaf, next to the air spaces. It makes the first fixation of CO2 into a four-carbon acid and has no Rubisco-based Calvin cycle in this scheme.",
+      "zh-Hant": "C4 葉片的外層細胞，靠近氣室。它首先把 CO2 固定成四碳酸，在此圖解中沒有以 Rubisco 為主的卡爾文循環。"
+     },
+     "cite": ["langdale-2011", "caemmerer-2016"]
+    },
+    {
+     "id": "bsheath",
+     "kind": "region",
+     "x": 540,
+     "y": 70,
+     "w": 440,
+     "h": 520,
+     "tx": 555,
+     "ty": 578,
+     "color": "#A8481A",
+     "name": {
+      "en": "Bundle sheath cell",
+      "zh-Hant": "維管束鞘細胞"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "The inner cell type, around the vein. It holds Rubisco and the Calvin cycle, and the leaf anatomy keeps CO2 concentrated here.",
+      "zh-Hant": "內層細胞，圍繞葉脈。它含有 Rubisco 與卡爾文循環，葉的解剖結構使 CO2 在此保持高濃度。"
+     },
+     "cite": ["langdale-2011", "schluter-2020"]
+    },
+    {
+     "id": "m1",
+     "kind": "box",
+     "x": 60,
+     "y": 100,
+     "w": 170,
+     "h": 40,
+     "color": "#555B66",
+     "name": {
+      "en": "CO₂",
+      "zh-Hant": "CO₂"
+     },
+     "sub": {
+      "en": "from the air",
+      "zh-Hant": "來自空氣"
+     },
+     "text": {
+      "en": "Carbon dioxide enters the mesophyll cell from the air space.",
+      "zh-Hant": "二氧化碳由氣室進入葉肉細胞。"
+     },
+     "cite": ["caemmerer-2016"]
+    },
+    {
+     "id": "ca",
+     "kind": "box",
+     "x": 60,
+     "y": 170,
+     "w": 170,
+     "h": 44,
+     "color": "#2F6F6F",
+     "name": {
+      "en": "Carbonic anhydrase",
+      "zh-Hant": "碳酸酐酶"
+     },
+     "sub": {
+      "en": "CO₂ → HCO₃⁻",
+      "zh-Hant": "CO₂ → HCO₃⁻"
+     },
+     "text": {
+      "en": "Carbonic anhydrase in the mesophyll turns CO2 into bicarbonate, the form that PEP carboxylase uses.",
+      "zh-Hant": "葉肉中的碳酸酐酶把 CO2 變成碳酸氫根，即 PEP 羧化酶使用的形式。"
+     },
+     "cite": ["caemmerer-2016", "ermakova-2020"]
+    },
+    {
+     "id": "pepc",
+     "kind": "box",
+     "x": 60,
+     "y": 244,
+     "w": 170,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "PEP carboxylase",
+      "zh-Hant": "PEP 羧化酶"
+     },
+     "sub": {
+      "en": "PEP + HCO₃⁻ → OAA",
+      "zh-Hant": "PEP + HCO₃⁻ → OAA"
+     },
+     "text": {
+      "en": "PEP carboxylase makes the first fixation: it adds bicarbonate to phosphoenolpyruvate (PEP, 3C) and makes oxaloacetate, a four-carbon acid. This is why the plant is called C4. PEP carboxylase does not use O2, so photorespiration does not start here.",
+      "zh-Hant": "PEP 羧化酶進行第一次固定：把碳酸氫根加到磷酸烯醇丙酮酸（PEP，3C），生成四碳酸草醯乙酸，因此稱為 C4 植物。PEP 羧化酶不使用 O2，所以光呼吸不在此開始。"
+     },
+     "cite": ["caemmerer-2016", "langdale-2011"]
+    },
+    {
+     "id": "oaa",
+     "kind": "box",
+     "x": 60,
+     "y": 318,
+     "w": 170,
+     "h": 40,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Oxaloacetate",
+      "zh-Hant": "草醯乙酸"
+     },
+     "sub": {
+      "en": "4C",
+      "zh-Hant": "4C"
+     },
+     "text": {
+      "en": "The first product of fixation in a C4 plant, a four-carbon acid.",
+      "zh-Hant": "C4 植物固定的第一個產物，是四碳酸。"
+     },
+     "cite": ["langdale-2011"]
+    },
+    {
+     "id": "mdh",
+     "kind": "box",
+     "x": 60,
+     "y": 388,
+     "w": 170,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "NADP-malate dehydrogenase",
+      "zh-Hant": "NADP-蘋果酸脫氫酶"
+     },
+     "sub": {
+      "en": "OAA → malate",
+      "zh-Hant": "OAA → 蘋果酸"
+     },
+     "text": {
+      "en": "Reduces oxaloacetate to malate in this NADP-malic enzyme type of C4 plant. Other C4 types move aspartate instead and use other decarboxylating enzymes.",
+      "zh-Hant": "在此 NADP-蘋果酸酶型 C4 植物中把草醯乙酸還原成蘋果酸。其他 C4 類型改為運送天冬胺酸，並使用其他脫羧酶。"
+     },
+     "cite": ["ermakova-2020", "caemmerer-2016"]
+    },
+    {
+     "id": "mal1",
+     "kind": "box",
+     "x": 60,
+     "y": 462,
+     "w": 170,
+     "h": 40,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Malate",
+      "zh-Hant": "蘋果酸"
+     },
+     "sub": {
+      "en": "4C, to the bundle sheath",
+      "zh-Hant": "4C，送往維管束鞘"
+     },
+     "text": {
+      "en": "The four-carbon acid that carries the fixed carbon to the bundle sheath through plasmodesmata.",
+      "zh-Hant": "把已固定的碳經胞間連絲運到維管束鞘的四碳酸。"
+     },
+     "cite": ["ermakova-2020", "langdale-2011"]
+    },
+    {
+     "id": "ppdk",
+     "kind": "box",
+     "x": 270,
+     "y": 318,
+     "w": 170,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "PPDK",
+      "zh-Hant": "PPDK"
+     },
+     "sub": {
+      "en": "pyruvate → PEP, uses ATP",
+      "zh-Hant": "丙酮酸 → PEP，耗 ATP"
+     },
+     "text": {
+      "en": "Pyruvate orthophosphate dikinase rebuilds PEP from the pyruvate that comes back from the bundle sheath. It uses ATP, which is part of the energy cost of the C4 pump.",
+      "zh-Hant": "丙酮酸磷酸雙激酶把從維管束鞘返回的丙酮酸再造成 PEP。它消耗 ATP，這是 C4 泵能量成本的一部分。"
+     },
+     "cite": ["ermakova-2020", "caemmerer-2016"]
+    },
+    {
+     "id": "mal2",
+     "kind": "box",
+     "x": 580,
+     "y": 462,
+     "w": 170,
+     "h": 40,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Malate",
+      "zh-Hant": "蘋果酸"
+     },
+     "sub": {
+      "en": "arrives from the mesophyll",
+      "zh-Hant": "由葉肉送來"
+     },
+     "text": {
+      "en": "Malate arrives in the bundle sheath cell through plasmodesmata.",
+      "zh-Hant": "蘋果酸經胞間連絲抵達維管束鞘細胞。"
+     },
+     "cite": ["langdale-2011"]
+    },
+    {
+     "id": "nadpme",
+     "kind": "box",
+     "x": 580,
+     "y": 388,
+     "w": 190,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "NADP-malic enzyme",
+      "zh-Hant": "NADP-蘋果酸酶"
+     },
+     "sub": {
+      "en": "malate → pyruvate + CO₂",
+      "zh-Hant": "蘋果酸 → 丙酮酸 + CO₂"
+     },
+     "text": {
+      "en": "Decarboxylates malate. It releases CO2 inside the bundle sheath cell, makes NADPH and leaves pyruvate (3C).",
+      "zh-Hant": "使蘋果酸脫羧，在維管束鞘細胞內釋出 CO2，產生 NADPH 並留下丙酮酸（3C）。"
+     },
+     "cite": ["ermakova-2020", "caemmerer-2016"]
+    },
+    {
+     "id": "pyr",
+     "kind": "box",
+     "x": 800,
+     "y": 388,
+     "w": 150,
+     "h": 44,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Pyruvate",
+      "zh-Hant": "丙酮酸"
+     },
+     "sub": {
+      "en": "3C, back to the mesophyll",
+      "zh-Hant": "3C，返回葉肉"
+     },
+     "text": {
+      "en": "The three-carbon product goes back to the mesophyll cell to be turned into PEP again.",
+      "zh-Hant": "三碳的產物返回葉肉細胞，再次變成 PEP。"
+     },
+     "cite": ["ermakova-2020"]
+    },
+    {
+     "id": "conc",
+     "kind": "box",
+     "x": 580,
+     "y": 308,
+     "w": 190,
+     "h": 44,
+     "color": "#555B66",
+     "name": {
+      "en": "High CO₂ around Rubisco",
+      "zh-Hant": "Rubisco 周圍 CO₂ 濃度高"
+     },
+     "sub": {
+      "en": "CO₂ concentrating mechanism",
+      "zh-Hant": "CO₂ 濃縮機制"
+     },
+     "text": {
+      "en": "C4 photosynthesis concentrates CO2 around Rubisco. Rubisco then meets much less O2 relative to CO2, so photorespiration falls and the plant is more efficient in hot, dry conditions that promote photorespiration.",
+      "zh-Hant": "C4 光合作用把 CO2 集中在 Rubisco 周圍。Rubisco 因而遇到相對少得多的 O2，光呼吸下降，使植物在易引致光呼吸的炎熱乾燥條件下更有效率。"
+     },
+     "cite": ["sage-2004", "caemmerer-2016"]
+    },
+    {
+     "id": "calvin",
+     "kind": "box",
+     "x": 580,
+     "y": 228,
+     "w": 190,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Rubisco + Calvin cycle",
+      "zh-Hant": "Rubisco + 卡爾文循環"
+     },
+     "sub": {
+      "en": "same cycle as in C3",
+      "zh-Hant": "與 C3 相同的循環"
+     },
+     "text": {
+      "en": "The bundle sheath runs the same Calvin cycle as a C3 plant. The cell shares chloroplast electron transport with the mesophyll for ATP and NADPH.",
+      "zh-Hant": "維管束鞘進行與 C3 植物相同的卡爾文循環。ATP 與 NADPH 所需的葉綠體電子傳遞由它與葉肉分擔。"
+     },
+     "cite": ["caemmerer-2016", "chan-2003"],
+     "links": ["diag:calvin-c3"]
+    },
+    {
+     "id": "sug",
+     "kind": "box",
+     "x": 580,
+     "y": 148,
+     "w": 190,
+     "h": 44,
+     "color": "#555B66",
+     "name": {
+      "en": "Sugars",
+      "zh-Hant": "糖"
+     },
+     "sub": {
+      "en": "triose phosphate to the vein",
+      "zh-Hant": "磷酸丙糖送往葉脈"
+     },
+     "text": {
+      "en": "The sugars made in the bundle sheath pass to the vein next to it, which is why the bundle sheath sits around the vein.",
+      "zh-Hant": "維管束鞘製成的糖傳到鄰近的葉脈，這就是維管束鞘圍繞葉脈的原因。"
+     },
+     "cite": ["langdale-2011"]
+    }
+   ]
+  },
+  {
+   "id": "chemo-sulfide",
+   "group": "chemo",
+   "name": {
+    "en": "Chemosynthesis: hydrogen sulfide",
+    "zh-Hant": "化能合成：硫化氫"
+   },
+   "summary": {
+    "en": "A sulfur-oxidising bacterium gets energy by oxidising H2S through S0 and thiosulfate to sulfate. The electrons go through a quinone pool and an electron transport chain to O2, which builds a proton motive force for ATP. Reverse electron flow makes NAD(P)H. ATP and NAD(P)H then drive CO2 fixation by the Calvin–Benson–Bassham cycle, the same carbon fixation chain as in photosynthesis but powered by chemistry, not light.",
+    "zh-Hant": "氧化硫的細菌把 H2S 經 S0 與硫代硫酸鹽氧化成硫酸鹽以獲取能量。電子經醌池與電子傳遞鏈流向 O2，建立驅動 ATP 合成的質子動力，反向電子流則製造 NAD(P)H。ATP 與 NAD(P)H 再驅動卡爾文-本森-巴沙姆循環固定 CO2，碳固定的過程與光合作用相同，只是動力來自化學反應而非光。"
+   },
+   "cite": ["friedrich-2001", "ghosh-2009", "shively-1998", "nakagawa-2008"],
+   "viewBox": [
+    1060,
+    600
+   ],
+   "bands": [
+    {
+     "id": "cell",
+     "y": 0,
+     "h": 600
+    }
+   ],
+   "labels": [
+    {
+     "x": 40,
+     "y": 40,
+     "anchor": "start",
+     "text": {
+      "en": "Chemosynthesis with hydrogen sulfide",
+      "zh-Hant": "以硫化氫進行的化能合成"
+     }
+    },
+    {
+     "x": 1000,
+     "y": 40,
+     "anchor": "end",
+     "text": {
+      "en": "energy from chemistry, carbon from CO₂",
+      "zh-Hant": "能量來自化學反應，碳來自 CO₂"
+     }
+    }
+   ],
+   "edges": [
+    {
+     "type": "gly",
+     "pts": [
+      [
+       170,
+       92
+      ],
+      [
+       230,
+       92
+      ]
+     ]
+    },
+    {
+     "type": "gly",
+     "pts": [
+      [
+       360,
+       92
+      ],
+      [
+       420,
+       92
+      ]
+     ]
+    },
+    {
+     "type": "gly",
+     "pts": [
+      [
+       570,
+       92
+      ],
+      [
+       630,
+       92
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       185,
+       194
+      ],
+      [
+       185,
+       260
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       475,
+       194
+      ],
+      [
+       475,
+       225
+      ],
+      [
+       425,
+       225
+      ],
+      [
+       425,
+       260
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       270,
+       282
+      ],
+      [
+       330,
+       282
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       520,
+       282
+      ],
+      [
+       570,
+       282
+      ]
+     ]
+    },
+    {
+     "type": "proton",
+     "pts": [
+      [
+       425,
+       304
+      ],
+      [
+       425,
+       340
+      ]
+     ]
+    },
+    {
+     "type": "proton",
+     "pts": [
+      [
+       425,
+       384
+      ],
+      [
+       425,
+       420
+      ]
+     ]
+    },
+    {
+     "type": "flow",
+     "pts": [
+      [
+       520,
+       442
+      ],
+      [
+       545,
+       442
+      ],
+      [
+       545,
+       420
+      ],
+      [
+       570,
+       420
+      ]
+     ]
+    },
+    {
+     "type": "rev",
+     "pts": [
+      [
+       520,
+       362
+      ],
+      [
+       545,
+       362
+      ],
+      [
+       545,
+       480
+      ],
+      [
+       570,
+       480
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       740,
+       420
+      ],
+      [
+       765,
+       420
+      ],
+      [
+       765,
+       352
+      ],
+      [
+       800,
+       352
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       740,
+       480
+      ],
+      [
+       780,
+       480
+      ],
+      [
+       780,
+       378
+      ],
+      [
+       800,
+       378
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       895,
+       310
+      ],
+      [
+       895,
+       340
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       895,
+       390
+      ],
+      [
+       895,
+       440
+      ]
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "type": "gly",
+     "label": {
+      "en": "Sulfur oxidation",
+      "zh-Hant": "硫的氧化"
+     }
+    },
+    {
+     "type": "electron",
+     "label": {
+      "en": "Electron flow",
+      "zh-Hant": "電子流向"
+     }
+    },
+    {
+     "type": "proton",
+     "label": {
+      "en": "Proton motive force",
+      "zh-Hant": "質子動力"
+     }
+    },
+    {
+     "type": "rev",
+     "label": {
+      "en": "Reverse electron flow",
+      "zh-Hant": "反向電子流"
+     }
+    },
+    {
+     "type": "tca",
+     "label": {
+      "en": "Carbon fixation",
+      "zh-Hant": "碳固定"
+     }
+    }
+   ],
+   "nodes": [
+    {
+     "id": "cell",
+     "kind": "region",
+     "x": 20,
+     "y": 20,
+     "w": 1020,
+     "h": 570,
+     "tx": 35,
+     "ty": 578,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Sulfur-oxidising bacterium",
+      "zh-Hant": "氧化硫的細菌"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "A free-living bacterium or a symbiont inside a vent animal such as a tube worm. In animals, sulfur oxidation is done by lithoautotrophic bacterial endosymbionts. The energy comes from oxidising sulfide, not from light, and the carbon comes from CO2.",
+      "zh-Hant": "自由生活的細菌，或住在熱泉動物（如管蟲）體內的共生菌。在動物中，硫的氧化由化能自養的細菌內共生體完成。能量來自氧化硫化物而非光，碳則來自 CO2。"
+     },
+     "cite": ["friedrich-2001", "nakagawa-2008"]
+    },
+    {
+     "id": "h2s",
+     "kind": "box",
+     "x": 40,
+     "y": 70,
+     "w": 130,
+     "h": 44,
+     "color": "#555B66",
+     "name": {
+      "en": "H₂S",
+      "zh-Hant": "H₂S"
+     },
+     "sub": {
+      "en": "sulfide",
+      "zh-Hant": "硫化物"
+     },
+     "text": {
+      "en": "Hydrogen sulfide, the energy source and electron donor. It comes from vent fluid or sediment, and it is oxidised by prokaryotes, not by eukaryotes themselves.",
+      "zh-Hant": "硫化氫，即能量來源與電子供體。它來自熱泉流體或沉積物，由原核生物氧化，真核生物自身不能氧化。"
+     },
+     "cite": ["friedrich-2001", "nakagawa-2008"]
+    },
+    {
+     "id": "s0",
+     "kind": "box",
+     "x": 230,
+     "y": 70,
+     "w": 130,
+     "h": 44,
+     "color": "#8A6A12",
+     "name": {
+      "en": "S⁰",
+      "zh-Hant": "S⁰"
+     },
+     "sub": {
+      "en": "elemental sulfur",
+      "zh-Hant": "元素硫"
+     },
+     "text": {
+      "en": "An intermediate of sulfide oxidation. Many bacteria store it as granules, and it is oxidised further when sulfide runs low.",
+      "zh-Hant": "硫化物氧化的中間物。許多細菌把它貯存為顆粒，硫化物不足時再進一步氧化。"
+     },
+     "cite": ["wang-2019", "ghosh-2009"]
+    },
+    {
+     "id": "s2o3",
+     "kind": "box",
+     "x": 420,
+     "y": 70,
+     "w": 150,
+     "h": 44,
+     "color": "#8A6A12",
+     "name": {
+      "en": "S₂O₃²⁻ / SO₃²⁻",
+      "zh-Hant": "S₂O₃²⁻ / SO₃²⁻"
+     },
+     "sub": {
+      "en": "thiosulfate, sulfite",
+      "zh-Hant": "硫代硫酸鹽、亞硫酸鹽"
+     },
+     "text": {
+      "en": "Intermediates that the Sox system and other routes oxidise to sulfate.",
+      "zh-Hant": "由 Sox 系統與其他途徑氧化成硫酸鹽的中間物。"
+     },
+     "cite": ["ghosh-2009", "wang-2019"]
+    },
+    {
+     "id": "so4",
+     "kind": "box",
+     "x": 630,
+     "y": 70,
+     "w": 130,
+     "h": 44,
+     "color": "#555B66",
+     "name": {
+      "en": "SO₄²⁻",
+      "zh-Hant": "SO₄²⁻"
+     },
+     "sub": {
+      "en": "sulfate",
+      "zh-Hant": "硫酸鹽"
+     },
+     "text": {
+      "en": "Sulfate is the major product of sulfur oxidation and returns to the environment.",
+      "zh-Hant": "硫酸鹽是硫氧化的主要產物，回到環境中。"
+     },
+     "cite": ["friedrich-2001"]
+    },
+    {
+     "id": "sqr",
+     "kind": "box",
+     "x": 100,
+     "y": 150,
+     "w": 170,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Sulfide:quinone oxidoreductase",
+      "zh-Hant": "硫化物:醌氧化還原酶"
+     },
+     "sub": {
+      "en": "H₂S → S⁰",
+      "zh-Hant": "H₂S → S⁰"
+     },
+     "text": {
+      "en": "Oxidises sulfide and passes its electrons to the quinone pool.",
+      "zh-Hant": "氧化硫化物，並把電子交給醌池。"
+     },
+     "cite": ["wang-2019"]
+    },
+    {
+     "id": "sox",
+     "kind": "box",
+     "x": 330,
+     "y": 150,
+     "w": 290,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Sox system / reverse Dsr",
+      "zh-Hant": "Sox 系統／反向 Dsr"
+     },
+     "sub": {
+      "en": "S⁰, S₂O₃²⁻ → SO₄²⁻",
+      "zh-Hant": "S⁰、S₂O₃²⁻ → SO₄²⁻"
+     },
+     "text": {
+      "en": "The Sox multienzyme system is the central pathway for oxidising thiosulfate and sulfur in many bacteria. Some use a truncated Sox complex together with reverse-acting sulfate-reducing enzymes (reverse Dsr). Details differ between groups.",
+      "zh-Hant": "Sox 多酶系統是許多細菌氧化硫代硫酸鹽與硫的核心途徑。有些細菌使用截短的 Sox 複合體，配合反向運作的硫酸鹽還原酶（反向 Dsr）。細節因類群而異。"
+     },
+     "cite": ["ghosh-2009", "wang-2019"]
+    },
+    {
+     "id": "q",
+     "kind": "box",
+     "x": 100,
+     "y": 260,
+     "w": 170,
+     "h": 44,
+     "color": "#55662B",
+     "name": {
+      "en": "Quinone pool",
+      "zh-Hant": "醌池"
+     },
+     "sub": {
+      "en": "electrons from sulfur",
+      "zh-Hant": "來自硫的電子"
+     },
+     "text": {
+      "en": "The membrane quinone pool collects electrons from sulfur oxidation and passes them to the electron transport chain.",
+      "zh-Hant": "膜上的醌池收集硫氧化產生的電子，並傳給電子傳遞鏈。"
+     },
+     "cite": ["wang-2019", "chan-2003"]
+    },
+    {
+     "id": "etc",
+     "kind": "box",
+     "x": 330,
+     "y": 260,
+     "w": 190,
+     "h": 44,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "Electron transport chain",
+      "zh-Hant": "電子傳遞鏈"
+     },
+     "sub": {
+      "en": "cytochromes",
+      "zh-Hant": "細胞色素"
+     },
+     "text": {
+      "en": "Electrons flow through cytochromes to a terminal acceptor, and the flow pumps protons across the membrane. This is the same kind of chain as in the mitochondrion.",
+      "zh-Hant": "電子經細胞色素流向末端受體，同時把質子泵過膜。這與線粒體內的鏈屬同類。"
+     },
+     "cite": ["chan-2003"],
+     "links": ["diag:etc-pathway"]
+    },
+    {
+     "id": "o2",
+     "kind": "box",
+     "x": 570,
+     "y": 260,
+     "w": 170,
+     "h": 44,
+     "color": "#555B66",
+     "name": {
+      "en": "O₂ → H₂O",
+      "zh-Hant": "O₂ → H₂O"
+     },
+     "sub": {
+      "en": "or nitrate",
+      "zh-Hant": "或硝酸鹽"
+     },
+     "text": {
+      "en": "Oxygen is the terminal electron acceptor. Some vent bacteria use nitrate instead when oxygen is scarce.",
+      "zh-Hant": "氧是末端電子受體。部分熱泉細菌在氧不足時改用硝酸鹽。"
+     },
+     "cite": ["chan-2003", "nakagawa-2008"]
+    },
+    {
+     "id": "pmf",
+     "kind": "box",
+     "x": 330,
+     "y": 340,
+     "w": 190,
+     "h": 44,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "Proton motive force",
+      "zh-Hant": "質子動力"
+     },
+     "sub": {
+      "en": "pH and charge gradient",
+      "zh-Hant": "pH 與電荷梯度"
+     },
+     "text": {
+      "en": "The proton gradient across the membrane is the energy currency that the chain builds.",
+      "zh-Hant": "跨膜的質子梯度是電子傳遞鏈建立的能量貨幣。"
+     },
+     "cite": ["chan-2003"]
+    },
+    {
+     "id": "atps",
+     "kind": "box",
+     "x": 330,
+     "y": 420,
+     "w": 190,
+     "h": 44,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "ATP synthase",
+      "zh-Hant": "ATP 合酶"
+     },
+     "sub": {
+      "en": "H⁺ flows back",
+      "zh-Hant": "H⁺ 流回"
+     },
+     "text": {
+      "en": "Makes ATP from the proton motive force.",
+      "zh-Hant": "利用質子動力製造 ATP。"
+     },
+     "cite": ["chan-2003"]
+    },
+    {
+     "id": "atp",
+     "kind": "box",
+     "x": 570,
+     "y": 400,
+     "w": 170,
+     "h": 40,
+     "color": "#555B66",
+     "name": {
+      "en": "ATP",
+      "zh-Hant": "ATP"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "The ATP that drives CO2 fixation.",
+      "zh-Hant": "驅動 CO2 固定的 ATP。"
+     },
+     "cite": ["chan-2003"]
+    },
+    {
+     "id": "nadph",
+     "kind": "box",
+     "x": 570,
+     "y": 460,
+     "w": 170,
+     "h": 40,
+     "color": "#555B66",
+     "name": {
+      "en": "NAD(P)H",
+      "zh-Hant": "NAD(P)H"
+     },
+     "sub": {
+      "en": "by reverse electron flow",
+      "zh-Hant": "由反向電子流產生"
+     },
+     "text": {
+      "en": "Sulfide gives electrons at a less negative potential than NAD(P)+ needs, so the cell uses the proton motive force to push electrons backwards (reverse electron transport) and make NAD(P)H.",
+      "zh-Hant": "硫化物給出電子的電位不如 NAD(P)+ 所需的負，因此細胞利用質子動力把電子逆向推送（反向電子傳遞），製造 NAD(P)H。"
+     },
+     "cite": ["chan-2003"]
+    },
+    {
+     "id": "co2",
+     "kind": "box",
+     "x": 830,
+     "y": 270,
+     "w": 130,
+     "h": 40,
+     "color": "#555B66",
+     "name": {
+      "en": "CO₂",
+      "zh-Hant": "CO₂"
+     },
+     "sub": {
+      "en": "carbon source",
+      "zh-Hant": "碳來源"
+     },
+     "text": {
+      "en": "The carbon source of a chemoautotroph.",
+      "zh-Hant": "化能自養生物的碳來源。"
+     },
+     "cite": ["shively-1998", "chan-2003"]
+    },
+    {
+     "id": "cbb",
+     "kind": "box",
+     "x": 800,
+     "y": 340,
+     "w": 190,
+     "h": 50,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Calvin–Benson–Bassham cycle",
+      "zh-Hant": "卡爾文-本森-巴沙姆循環"
+     },
+     "sub": {
+      "en": "RuBisCO",
+      "zh-Hant": "RuBisCO"
+     },
+     "text": {
+      "en": "Chemoautotrophs fix CO2 through the Calvin–Benson–Bassham cycle, with RuBisCO, phosphoribulokinase and sedoheptulose bisphosphatase. Many deep-sea vent bacteria fix CO2 through the reductive TCA cycle instead.",
+      "zh-Hant": "化能自養生物經卡爾文-本森-巴沙姆循環固定 CO2，涉及 RuBisCO、磷酸核酮糖激酶與景天庚酮糖二磷酸酶。許多深海熱泉細菌改用還原性 TCA 循環固定 CO2。"
+     },
+     "cite": ["shively-1998", "nakagawa-2008"],
+     "links": ["diag:calvin-c3"]
+    },
+    {
+     "id": "bio",
+     "kind": "box",
+     "x": 800,
+     "y": 440,
+     "w": 190,
+     "h": 44,
+     "color": "#555B66",
+     "name": {
+      "en": "Organic carbon",
+      "zh-Hant": "有機碳"
+     },
+     "sub": {
+      "en": "biomass, food for the host",
+      "zh-Hant": "生物量，宿主的食物"
+     },
+     "text": {
+      "en": "Sugars and other organic compounds. In a symbiosis, the host animal lives on them. This is how a vent ecosystem runs without sunlight.",
+      "zh-Hant": "糖與其他有機化合物。在共生關係中，宿主動物靠它們生活，熱泉生態系統便是這樣在沒有陽光下運作。"
+     },
+     "cite": ["nakagawa-2008", "friedrich-2001"]
+    }
+   ]
+  },
+  {
+   "id": "chemo-methane",
+   "group": "chemo",
+   "name": {
+    "en": "Chemosynthesis: methane",
+    "zh-Hant": "化能合成：甲烷"
+   },
+   "summary": {
+    "en": "A methanotroph oxidises CH4 with O2 to methanol, formaldehyde, formate and CO2. Formaldehyde is the main source of cell carbon, assimilated through the RuMP pathway (type I and X) or the serine pathway (type II). The electrons from the oxidation steps go through the respiratory chain to O2 and make ATP. The carbon comes from methane, not CO2, so this is chemotrophy with a C1 carbon source.",
+    "zh-Hant": "甲烷氧化菌以 O2 把 CH4 氧化成甲醇、甲醛、甲酸鹽與 CO2。甲醛是細胞碳的主要來源，經 RuMP 途徑（I 與 X 型）或絲胺酸途徑（II 型）同化。氧化步驟的電子經呼吸鏈流向 O2 並產生 ATP。碳來自甲烷而非 CO2，因此這是以 C1 為碳源的化能營養。"
+   },
+   "cite": ["hanson-1996", "banerjee-2019", "semrau-2010", "chistoserdova-2011"],
+   "viewBox": [
+    1060,
+    540
+   ],
+   "bands": [
+    {
+     "id": "cell",
+     "y": 0,
+     "h": 540
+    }
+   ],
+   "labels": [
+    {
+     "x": 40,
+     "y": 490,
+     "anchor": "start",
+     "text": {
+      "en": "Not photosynthesis: no light and no CO₂ fixation",
+      "zh-Hant": "不是光合作用：沒有光，也不固定 CO₂"
+     }
+    }
+   ],
+   "edges": [
+    {
+     "type": "gly",
+     "pts": [
+      [
+       170,
+       152
+      ],
+      [
+       230,
+       152
+      ]
+     ]
+    },
+    {
+     "type": "gly",
+     "pts": [
+      [
+       360,
+       152
+      ],
+      [
+       430,
+       152
+      ]
+     ]
+    },
+    {
+     "type": "gly",
+     "pts": [
+      [
+       560,
+       152
+      ],
+      [
+       630,
+       152
+      ]
+     ]
+    },
+    {
+     "type": "gly",
+     "pts": [
+      [
+       760,
+       152
+      ],
+      [
+       830,
+       152
+      ]
+     ]
+    },
+    {
+     "type": "gly",
+     "pts": [
+      [
+       140,
+       84
+      ],
+      [
+       140,
+       130
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       495,
+       130
+      ],
+      [
+       495,
+       94
+      ]
+     ]
+    },
+    {
+     "type": "tca",
+     "pts": [
+      [
+       610,
+       67
+      ],
+      [
+       670,
+       67
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       395,
+       254
+      ],
+      [
+       395,
+       320
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       595,
+       254
+      ],
+      [
+       595,
+       320
+      ]
+     ]
+    },
+    {
+     "type": "electron",
+     "pts": [
+      [
+       795,
+       254
+      ],
+      [
+       795,
+       320
+      ]
+     ]
+    },
+    {
+     "type": "flow",
+     "pts": [
+      [
+       645,
+       364
+      ],
+      [
+       645,
+       400
+      ]
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "type": "gly",
+     "label": {
+      "en": "Oxidation of C1 compounds",
+      "zh-Hant": "C1 化合物的氧化"
+     }
+    },
+    {
+     "type": "tca",
+     "label": {
+      "en": "Carbon assimilated into cells",
+      "zh-Hant": "同化進細胞的碳"
+     }
+    },
+    {
+     "type": "electron",
+     "label": {
+      "en": "Electron flow",
+      "zh-Hant": "電子流向"
+     }
+    }
+   ],
+   "nodes": [
+    {
+     "id": "cell",
+     "kind": "region",
+     "x": 20,
+     "y": 20,
+     "w": 1020,
+     "h": 500,
+     "tx": 35,
+     "ty": 508,
+     "color": "#2F6F6F",
+     "name": {
+      "en": "Aerobic methanotroph",
+      "zh-Hant": "需氧甲烷氧化菌"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "A bacterium that uses methane as its only source of carbon and energy. Because it takes its carbon from a C1 compound, not from CO2, it is often called a methylotroph. Methanotrophs oxidise methane made in anaerobic places before it reaches the air, and they feed whole communities in the deep ocean.",
+      "zh-Hant": "以甲烷為唯一碳與能量來源的細菌。由於它的碳取自 C1 化合物而非 CO2，常被稱為甲基營養生物。甲烷氧化菌在甲烷進入大氣前氧化厭氧環境產生的甲烷，並養活深海的整個群落。"
+     },
+     "cite": ["hanson-1996", "semrau-2010", "chistoserdova-2011"]
+    },
+    {
+     "id": "meth",
+     "kind": "box",
+     "x": 40,
+     "y": 30,
+     "w": 200,
+     "h": 54,
+     "color": "#555B66",
+     "name": {
+      "en": "Methanogens",
+      "zh-Hant": "產甲烷菌"
+     },
+     "sub": {
+      "en": "anaerobic, make CH₄",
+      "zh-Hant": "厭氧，產生 CH₄"
+     },
+     "text": {
+      "en": "Methanogens use CO2 as the terminal electron acceptor and make methane. Much of the methane that methanotrophs eat comes from them.",
+      "zh-Hant": "產甲烷菌以 CO2 為末端電子受體並產生甲烷。甲烷氧化菌所食用的甲烷大部分來自它們。"
+     },
+     "cite": ["chan-2003"]
+    },
+    {
+     "id": "ch4",
+     "kind": "box",
+     "x": 40,
+     "y": 130,
+     "w": 130,
+     "h": 44,
+     "color": "#555B66",
+     "name": {
+      "en": "CH₄",
+      "zh-Hant": "CH₄"
+     },
+     "sub": {
+      "en": "methane",
+      "zh-Hant": "甲烷"
+     },
+     "text": {
+      "en": "Methane, the energy and carbon source. It is the most reduced carbon compound, and its C–H bond is very stable.",
+      "zh-Hant": "甲烷，即能量與碳的來源。它是還原程度最高的碳化合物，C–H 鍵非常穩定。"
+     },
+     "cite": ["hanson-1996", "banerjee-2019"]
+    },
+    {
+     "id": "ch3oh",
+     "kind": "box",
+     "x": 230,
+     "y": 130,
+     "w": 130,
+     "h": 44,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "CH₃OH",
+      "zh-Hant": "CH₃OH"
+     },
+     "sub": {
+      "en": "methanol",
+      "zh-Hant": "甲醇"
+     },
+     "text": {
+      "en": "Methanol is the first oxidation product of methane.",
+      "zh-Hant": "甲醇是甲烷的第一個氧化產物。"
+     },
+     "cite": ["hanson-1996", "chistoserdova-2011"]
+    },
+    {
+     "id": "hcho",
+     "kind": "box",
+     "x": 430,
+     "y": 130,
+     "w": 130,
+     "h": 44,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "HCHO",
+      "zh-Hant": "HCHO"
+     },
+     "sub": {
+      "en": "formaldehyde",
+      "zh-Hant": "甲醛"
+     },
+     "text": {
+      "en": "The branch point. Formaldehyde is the major source of cell carbon, and the rest is oxidised further for energy.",
+      "zh-Hant": "分支點。甲醛是細胞碳的主要來源，其餘部分被進一步氧化以取得能量。"
+     },
+     "cite": ["hanson-1996"]
+    },
+    {
+     "id": "hcooh",
+     "kind": "box",
+     "x": 630,
+     "y": 130,
+     "w": 130,
+     "h": 44,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "HCOOH",
+      "zh-Hant": "HCOOH"
+     },
+     "sub": {
+      "en": "formate",
+      "zh-Hant": "甲酸鹽"
+     },
+     "text": {
+      "en": "The next oxidation product, on the way to CO2.",
+      "zh-Hant": "下一個氧化產物，朝向 CO2 的途中。"
+     },
+     "cite": ["chistoserdova-2011"]
+    },
+    {
+     "id": "co2",
+     "kind": "box",
+     "x": 830,
+     "y": 130,
+     "w": 130,
+     "h": 44,
+     "color": "#555B66",
+     "name": {
+      "en": "CO₂",
+      "zh-Hant": "CO₂"
+     },
+     "sub": {
+      "en": "by-product",
+      "zh-Hant": "副產物"
+     },
+     "text": {
+      "en": "The end of the oxidation. CO2 here is a waste product, not the carbon source.",
+      "zh-Hant": "氧化的終點。這裡的 CO2 是廢物，並非碳來源。"
+     },
+     "cite": ["chistoserdova-2011"]
+    },
+    {
+     "id": "mmo",
+     "kind": "box",
+     "x": 105,
+     "y": 210,
+     "w": 180,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Methane monooxygenase",
+      "zh-Hant": "甲烷單加氧酶"
+     },
+     "sub": {
+      "en": "CH₄ + O₂ → CH₃OH",
+      "zh-Hant": "CH₄ + O₂ → CH₃OH"
+     },
+     "text": {
+      "en": "MMO inserts one oxygen atom into the C–H bond of methane. It has a soluble form (sMMO, which activates O2 step by step) and a membrane-bound particulate form (pMMO) that needs copper. It needs reducing power as well as O2.",
+      "zh-Hant": "MMO 把一個氧原子插入甲烷的 C–H 鍵。它有可溶形式（sMMO，逐步活化 O2）與膜結合的顆粒型（pMMO，需要銅）。它除 O2 外還需要還原力。"
+     },
+     "cite": ["banerjee-2019", "semrau-2010"]
+    },
+    {
+     "id": "mdh",
+     "kind": "box",
+     "x": 305,
+     "y": 210,
+     "w": 180,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Methanol dehydrogenase",
+      "zh-Hant": "甲醇脫氫酶"
+     },
+     "sub": {
+      "en": "CH₃OH → HCHO",
+      "zh-Hant": "CH₃OH → HCHO"
+     },
+     "text": {
+      "en": "Oxidises methanol to formaldehyde and passes electrons to the respiratory chain.",
+      "zh-Hant": "把甲醇氧化成甲醛，並把電子交給呼吸鏈。"
+     },
+     "cite": ["chistoserdova-2011", "hanson-1996"]
+    },
+    {
+     "id": "fald",
+     "kind": "box",
+     "x": 505,
+     "y": 210,
+     "w": 180,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Formaldehyde dehydrogenase",
+      "zh-Hant": "甲醛脫氫酶"
+     },
+     "sub": {
+      "en": "HCHO → HCOOH",
+      "zh-Hant": "HCHO → HCOOH"
+     },
+     "text": {
+      "en": "Oxidises formaldehyde to formate.",
+      "zh-Hant": "把甲醛氧化成甲酸鹽。"
+     },
+     "cite": ["chistoserdova-2011"]
+    },
+    {
+     "id": "fdh",
+     "kind": "box",
+     "x": 705,
+     "y": 210,
+     "w": 180,
+     "h": 44,
+     "color": "#5C3A8C",
+     "name": {
+      "en": "Formate dehydrogenase",
+      "zh-Hant": "甲酸脫氫酶"
+     },
+     "sub": {
+      "en": "HCOOH → CO₂",
+      "zh-Hant": "HCOOH → CO₂"
+     },
+     "text": {
+      "en": "Oxidises formate to CO2 and makes NADH.",
+      "zh-Hant": "把甲酸鹽氧化成 CO2 並產生 NADH。"
+     },
+     "cite": ["chistoserdova-2011"]
+    },
+    {
+     "id": "assim",
+     "kind": "box",
+     "x": 380,
+     "y": 40,
+     "w": 230,
+     "h": 54,
+     "color": "#2F6B4F",
+     "name": {
+      "en": "Formaldehyde assimilation",
+      "zh-Hant": "甲醛同化"
+     },
+     "sub": {
+      "en": "RuMP (type I, X) or serine (type II)",
+      "zh-Hant": "RuMP（I、X 型）或絲胺酸（II 型）"
+     },
+     "text": {
+      "en": "Type I and X methanotrophs assimilate formaldehyde through the ribulose monophosphate (RuMP) pathway, and type II methanotrophs through the serine pathway.",
+      "zh-Hant": "I 型與 X 型甲烷氧化菌經核酮糖單磷酸（RuMP）途徑同化甲醛，II 型則經絲胺酸途徑。"
+     },
+     "cite": ["hanson-1996"]
+    },
+    {
+     "id": "bio",
+     "kind": "box",
+     "x": 670,
+     "y": 40,
+     "w": 200,
+     "h": 54,
+     "color": "#555B66",
+     "name": {
+      "en": "Cell carbon",
+      "zh-Hant": "細胞碳"
+     },
+     "sub": {
+      "en": "biomass",
+      "zh-Hant": "生物量"
+     },
+     "text": {
+      "en": "The new cell material is built from formaldehyde carbon.",
+      "zh-Hant": "新的細胞物質由甲醛的碳建成。"
+     },
+     "cite": ["hanson-1996"]
+    },
+    {
+     "id": "etc",
+     "kind": "box",
+     "x": 330,
+     "y": 320,
+     "w": 600,
+     "h": 44,
+     "color": "#3B4F9C",
+     "name": {
+      "en": "Respiratory chain",
+      "zh-Hant": "呼吸鏈"
+     },
+     "sub": {
+      "en": "electrons from oxidation steps to O₂",
+      "zh-Hant": "氧化步驟的電子流向 O₂"
+     },
+     "text": {
+      "en": "The electrons from methanol, formaldehyde and formate oxidation enter the respiratory chain and reduce O2, so the cell makes a proton motive force. The chain is of the same kind as in the mitochondrion.",
+      "zh-Hant": "甲醇、甲醛與甲酸鹽氧化產生的電子進入呼吸鏈並還原 O2，細胞因此建立質子動力。此鏈與線粒體的屬同類。"
+     },
+     "cite": ["chan-2003", "hanson-1996"],
+     "links": ["diag:etc-pathway"]
+    },
+    {
+     "id": "atp",
+     "kind": "box",
+     "x": 580,
+     "y": 400,
+     "w": 130,
+     "h": 40,
+     "color": "#555B66",
+     "name": {
+      "en": "ATP",
+      "zh-Hant": "ATP"
+     },
+     "sub": {
+      "en": "",
+      "zh-Hant": ""
+     },
+     "text": {
+      "en": "Made by ATP synthase from the proton motive force.",
+      "zh-Hant": "由 ATP 合酶利用質子動力製造。"
+     },
+     "cite": ["chan-2003"]
+    }
+   ]
+  }
+ ]
+}

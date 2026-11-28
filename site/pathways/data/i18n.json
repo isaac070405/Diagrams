@@ -1,0 +1,77 @@
+{
+ "_schema": "Interface text in en and zh-Hant. Diagram text lives in diagrams.json.",
+ "strings": {
+  "status.verified": {
+   "en": "Verified",
+   "zh-Hant": "已核實"
+  },
+  "status.pending": {
+   "en": "Pending check",
+   "zh-Hant": "待核實"
+  },
+  "status.nodata": {
+   "en": "Data source not found yet",
+   "zh-Hant": "未搵到數據來源"
+  },
+  "card.links": {
+   "en": "Links",
+   "zh-Hant": "連結"
+  },
+  "diagram.pick": {
+   "en": "Click a part of the diagram to read about it.",
+   "zh-Hant": "點擊圖解的部件閱讀說明。"
+  },
+  "diagram.label": {
+   "en": "Pathway diagram",
+   "zh-Hant": "途徑圖解"
+  },
+  "panel.card": {
+   "en": "Selected object",
+   "zh-Hant": "選中物件"
+  },
+  "panel.sources": {
+   "en": "Sources on this screen",
+   "zh-Hant": "本畫面來源"
+  },
+  "theme.toggle": {
+   "en": "Switch light or dark",
+   "zh-Hant": "切換淺色或深色"
+  },
+  "lang.en": {
+   "en": "EN",
+   "zh-Hant": "EN"
+  },
+  "lang.zh": {
+   "en": "繁",
+   "zh-Hant": "繁"
+  },
+  "lang.both": {
+   "en": "雙語",
+   "zh-Hant": "雙語"
+  },
+  "site.parent": {
+   "en": "Human Biology",
+   "zh-Hant": "人體生物學"
+  },
+  "site.title": {
+   "en": "Pathway Diagrams",
+   "zh-Hant": "途徑圖解"
+  },
+  "hud.group": {
+   "en": "Group",
+   "zh-Hant": "分組"
+  },
+  "hud.viewing": {
+   "en": "Viewing",
+   "zh-Hant": "檢視"
+  },
+  "panel.chart.d": {
+   "en": "Parts",
+   "zh-Hant": "部件"
+  },
+  "diagram.note": {
+   "en": "Textbook-style schematic of the pathway. Parts are not to scale and show no measured values.",
+   "zh-Hant": "教科書式的途徑示意圖。部件並非按比例繪製，亦不含量度數值。"
+  }
+ }
+}
