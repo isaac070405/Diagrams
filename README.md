@@ -13,6 +13,10 @@ Open it online: https://isaac070405.github.io/Diagrams/
 
 Download the latest build from the Releases page.
 
+### Pathway diagrams
+
+`site/pathways/` holds Pathway Diagrams: 12 clickable, cited pathway diagrams for cell biology (respiration, photosynthesis in C3 and C4 plants, chemosynthesis, protein synthesis, apoptosis, signalling and digestion), in English and Traditional Chinese. Open it online at https://isaac070405.github.io/Diagrams/pathways/. It is separate from the editor, and its notes are in `site/pathways/README.md`.
+
 Icon credits and licences are in `site/icons/CREDITS.md`.
 
 | No. | Diagram |
