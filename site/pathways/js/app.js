@@ -32,6 +32,8 @@ $('theme-btn').addEventListener('click', () => {
 const state = { id: diagrams.diagrams[0].id, sel: null };
 function readUrl() {
   const q = new URLSearchParams(location.search);
+  const pg = (diagrams.pages ?? []).find(p => p.id === q.get('diagram'));
+  if (pg) { location.replace(pg.href + (q.get('sel') ? `#${q.get('sel')}` : '')); return; }   // a full page, not a diagram: ?diagram=nutrient-fate opens it
   if (diagrams.diagrams.some(d => d.id === q.get('diagram'))) state.id = q.get('diagram');
   state.sel = q.get('sel');
 }
@@ -51,6 +53,10 @@ function linkChip(k) {
   if (p === 'pdb') {   // pdb:5XTD#fes-n3 opens structure 5XTD at tour point fes-n3
     const [pid, tour = ''] = id.split('#');
     return `<a class="chip" href="${ATLAS}?pdb=${encodeURIComponent(pid)}${tour ? `&tour=${encodeURIComponent(tour)}` : ''}" target="_blank" rel="noopener">${esc(k)}</a>`;
+  }
+  if (p === 'page') {   // page:nutrient-fate#fat opens the full page nutrient-fate at its #fat view
+    const [pid, view = ''] = id.split('#'), pg = (diagrams.pages ?? []).find(x => x.id === pid);
+    if (pg) return `<a class="chip" href="${esc(pg.href)}${view ? `#${esc(view)}` : ''}">${esc(k)}</a>`;
   }
   if (p === 'cell') return `<a class="chip" href="${ATLAS}?cell=${encodeURIComponent(id)}" target="_blank" rel="noopener">${esc(k)}</a>`;
   return `<span class="chip" aria-disabled="true">${esc(k)}</span>`;
@@ -75,7 +81,7 @@ function render() {
   $('ro-group').innerHTML = html(group.name);
   document.title = `${text(dg.name)} · ${text('site.title')}`;
 
-  $('dg-menu').innerHTML = diagrams.groups.map(g => `<div class="dg-group"><span>${html(g.name)}</span>${diagrams.diagrams.filter(d => d.group === g.id).map(d => `<button class="chip" data-diagram-open="${esc(d.id)}" aria-pressed="${d.id === state.id}">${html(d.name)}</button>`).join('')}</div>`).join('');
+  $('dg-menu').innerHTML = diagrams.groups.map(g => `<div class="dg-group"><span>${html(g.name)}</span>${diagrams.diagrams.filter(d => d.group === g.id).map(d => `<button class="chip" data-diagram-open="${esc(d.id)}" aria-pressed="${d.id === state.id}">${html(d.name)}</button>`).join('')}${(diagrams.pages ?? []).filter(p => p.group === g.id).map(p => `<a class="chip chip-page" href="${esc(p.href)}">${html(p.name)} ↗</a>`).join('')}</div>`).join('');
   $('vp-diagram').innerHTML = `${drawDiagram(dg, state.sel)}<p class="muted cell3d-note">${html('diagram.pick')}</p>`;
   $('dg-note').innerHTML = html('diagram.note');
 

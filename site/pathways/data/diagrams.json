@@ -44,6 +44,21 @@
    }
   }
  ],
+ "pages": [
+  {
+   "id": "nutrient-fate",
+   "group": "digest",
+   "href": "nutrient-fate/",
+   "name": {
+    "en": "Nutrient absorption and fate: villus map, enterocytes and body model",
+    "zh-Hant": "營養素吸收與去向：絨毛圖、腸細胞與人體模型"
+   },
+   "summary": {
+    "en": "Interactive villus map, enterocyte views for each nutrient class, gut hormone signalling, and the downstream fate of each nutrient on a body model with 10 organs. 104 PubMed-checked references.",
+    "zh-Hant": "互動式絨毛圖、各類營養素的腸細胞圖、腸道荷爾蒙訊號，以及各營養素在人體模型 10 個器官中的去向。附 104 篇經 PubMed 核對的文獻。"
+   }
+  }
+ ],
  "diagrams": [
   {
    "id": "etc-pathway",
@@ -971,7 +986,7 @@
       "zh-Hant": "小腸的吸收性上皮細胞。頂端的刷狀緣面向腸腔，基底外側膜面向固有層。養分穿過細胞，由基底外側離開。"
      },
      "cite": ["drozdowski-2006"],
-     "link": "cell:enterocyte"
+     "links": ["cell:enterocyte", "page:nutrient-fate#villus"]
     },
     {
      "id": "amy",
@@ -993,7 +1008,8 @@
       "en": "Salivary and pancreatic amylases digest starch in the lumen into smaller sugars.",
       "zh-Hant": "唾液與胰澱粉酶在腸腔內把澱粉消化成較小的糖。"
      },
-     "cite": ["drozdowski-2006"]
+     "cite": ["drozdowski-2006"],
+     "links": ["page:nutrient-fate#glucose-fructose"]
     },
     {
      "id": "bbcarb",
@@ -1015,7 +1031,8 @@
       "en": "Enzymes of the brush border membrane split disaccharides such as lactose and sucrose into monosaccharides (glucose, galactose, fructose) right at the cell surface.",
       "zh-Hant": "刷狀緣膜上的酶在細胞表面把乳糖、蔗糖等雙糖分解成單糖（葡萄糖、半乳糖、果糖）。"
      },
-     "cite": ["drozdowski-2006"]
+     "cite": ["drozdowski-2006"],
+     "links": ["page:nutrient-fate#glucose-fructose"]
     },
     {
      "id": "sglt1",
@@ -1037,7 +1054,8 @@
       "en": "Sodium-glucose cotransporter in the apical membrane. It takes up glucose and galactose together with sodium, and it accounts for most dietary glucose uptake in the intestine. Mutations cause glucose/galactose malabsorption.",
       "zh-Hant": "頂端膜上的鈉-葡萄糖共轉運蛋白，與鈉一併攝入葡萄糖與半乳糖，負責腸道大部分膳食葡萄糖吸收。突變會導致葡萄糖／半乳糖吸收不良。"
      },
-     "cite": ["rieg-2018", "wright-2007"]
+     "cite": ["rieg-2018", "wright-2007"],
+     "links": ["page:nutrient-fate#glucose-fructose", "page:nutrient-fate#glucose-downstream"]
     },
     {
      "id": "glut5",
@@ -1059,7 +1077,8 @@
       "en": "Apical uniporter for fructose. It moves fructose into the cell down its concentration gradient, without sodium.",
       "zh-Hant": "頂端膜上的果糖單向轉運蛋白，順濃度梯度把果糖運入細胞，不需要鈉。"
      },
-     "cite": ["drozdowski-2006"]
+     "cite": ["drozdowski-2006"],
+     "links": ["page:nutrient-fate#glucose-fructose", "page:nutrient-fate#fructose-downstream"]
     },
     {
      "id": "glut2",
@@ -1081,7 +1100,8 @@
       "en": "Basolateral uniporter that lets glucose, galactose and fructose leave the cell down their gradients. The sugars then enter the capillary.",
       "zh-Hant": "基底外側的單向轉運蛋白，讓葡萄糖、半乳糖與果糖順梯度離開細胞，再進入微血管。"
      },
-     "cite": ["drozdowski-2006"]
+     "cite": ["drozdowski-2006"],
+     "links": ["page:nutrient-fate#glucose-fructose", "page:nutrient-fate#glucose-downstream"]
     },
     {
      "id": "nak",
@@ -1103,7 +1123,8 @@
       "en": "Basolateral pump that keeps intracellular sodium low. The sodium gradient it maintains drives sodium-coupled uptake by SGLT1.",
       "zh-Hant": "基底外側的泵，維持細胞內低鈉。它維持的鈉梯度驅動 SGLT1 的鈉偶聯攝取。"
      },
-     "cite": ["wright-2007"]
+     "cite": ["wright-2007"],
+     "links": ["page:nutrient-fate#glucose-fructose"]
     },
     {
      "id": "prot",
@@ -1125,7 +1146,8 @@
       "en": "Gastric and pancreatic proteases cut dietary protein into peptides in the lumen.",
       "zh-Hant": "胃與胰蛋白酶在腸腔內把膳食蛋白質切成肽。"
      },
-     "cite": ["miner-williams-2014"]
+     "cite": ["miner-williams-2014"],
+     "links": ["page:nutrient-fate#amino-acids"]
     },
     {
      "id": "bbprot",
@@ -1147,7 +1169,8 @@
       "en": "Peptidases on the brush border shorten peptides to amino acids and to di- and tripeptides, the forms the enterocyte takes up.",
       "zh-Hant": "刷狀緣上的肽酶把肽縮短成胺基酸及二肽、三肽，即腸細胞攝取的形式。"
      },
-     "cite": ["miner-williams-2014"]
+     "cite": ["miner-williams-2014"],
+     "links": ["page:nutrient-fate#amino-acids"]
     },
     {
      "id": "pept1",
@@ -1169,7 +1192,8 @@
       "en": "Proton-coupled symporter for di- and tripeptides. It is the main route for peptide uptake and absorbs the products of dietary protein digestion in the intestine.",
       "zh-Hant": "二肽與三肽的質子偶聯同向轉運蛋白，是肽攝取的主要途徑，負責吸收腸道內膳食蛋白質的消化產物。"
      },
-     "cite": ["smith-2013", "miner-williams-2014"]
+     "cite": ["smith-2013", "miner-williams-2014"],
+     "links": ["page:nutrient-fate#amino-neutral-peptide"]
     },
     {
      "id": "aat",
@@ -1191,7 +1215,8 @@
       "en": "Apical transporters for free amino acids. Amino acids enter the cell this way as well as inside peptides.",
       "zh-Hant": "頂端膜上的游離胺基酸轉運蛋白。胺基酸可經此進入細胞，亦可以肽的形式進入。"
      },
-     "cite": ["miner-williams-2014"]
+     "cite": ["miner-williams-2014"],
+     "links": ["page:nutrient-fate#amino-neutral-peptide", "page:nutrient-fate#amino-acids-downstream"]
     },
     {
      "id": "pepcyt",
@@ -1213,7 +1238,8 @@
       "en": "Most di- and tripeptides are hydrolysed to amino acids in the cytosol. Some can cross the basolateral membrane intact.",
       "zh-Hant": "大部分二肽與三肽在細胞質內水解成胺基酸，部分可完整穿過基底外側膜。"
      },
-     "cite": ["miner-williams-2014"]
+     "cite": ["miner-williams-2014"],
+     "links": ["page:nutrient-fate#amino-acids"]
     },
     {
      "id": "aatb",
@@ -1235,7 +1261,8 @@
       "en": "Basolateral transporters that release amino acids toward the capillary, which carries them into the hepatic portal system.",
       "zh-Hant": "基底外側的轉運蛋白，把胺基酸釋向微血管，再經肝門脈系統運走。"
      },
-     "cite": ["miner-williams-2014"]
+     "cite": ["miner-williams-2014"],
+     "links": ["page:nutrient-fate#amino-acids-downstream"]
     },
     {
      "id": "lip",
@@ -1257,7 +1284,8 @@
       "en": "Bile emulsifies dietary fat and pancreatic lipase hydrolyses triglyceride into fatty acids and monoglycerides.",
       "zh-Hant": "膽汁把膳食脂肪乳化，胰脂肪酶把三酸甘油酯水解成脂肪酸與單酸甘油酯。"
      },
-     "cite": ["iqbal-2009"]
+     "cite": ["iqbal-2009"],
+     "links": ["page:nutrient-fate#fat"]
     },
     {
      "id": "micelle",
@@ -1279,7 +1307,8 @@
       "en": "Bile salts gather the hydrolysis products into micelles, which carry the water-insoluble lipids to the brush border.",
       "zh-Hant": "膽鹽把水解產物聚成微胞，把不溶於水的脂質運到刷狀緣。"
      },
-     "cite": ["iqbal-2009"]
+     "cite": ["iqbal-2009"],
+     "links": ["page:nutrient-fate#fat"]
     },
     {
      "id": "fatup",
@@ -1301,7 +1330,8 @@
       "en": "Fatty acids enter the enterocyte by protein-mediated and protein-independent processes. Fatty acid transporters on the apical membrane dominate.",
       "zh-Hant": "脂肪酸經由蛋白介導與非蛋白介導的過程進入腸細胞，以頂端膜上的脂肪酸轉運蛋白為主。"
      },
-     "cite": ["iqbal-2009", "wang-2013"]
+     "cite": ["iqbal-2009", "wang-2013"],
+     "links": ["page:nutrient-fate#fat"]
     },
     {
      "id": "ser",
@@ -1323,7 +1353,8 @@
       "en": "Fatty acids and monoglycerides reach the endoplasmic reticulum and are resynthesised into neutral lipids, then used to build lipoproteins with apoB and MTP.",
       "zh-Hant": "脂肪酸與單酸甘油酯進入內質網，重新合成中性脂質，再與 apoB 及 MTP 組裝成脂蛋白。"
      },
-     "cite": ["iqbal-2009"]
+     "cite": ["iqbal-2009"],
+     "links": ["page:nutrient-fate#fat"]
     },
     {
      "id": "golgi",
@@ -1345,7 +1376,8 @@
       "en": "Lipoproteins are packaged for secretion from the basolateral side of the enterocyte.",
       "zh-Hant": "脂蛋白被包裝，由腸細胞的基底外側分泌。"
      },
-     "cite": ["iqbal-2009"]
+     "cite": ["iqbal-2009"],
+     "links": ["page:nutrient-fate#fat"]
     },
     {
      "id": "chylo",
@@ -1367,7 +1399,8 @@
       "en": "Large apoB-containing lipoprotein particle. Enterocytes secrete chylomicrons from the basolateral side, and they export dietary fat into the lymphatic system.",
       "zh-Hant": "含 apoB 的大型脂蛋白顆粒。腸細胞由基底外側分泌乳糜微粒，把膳食脂肪輸出至淋巴系統。"
      },
-     "cite": ["iqbal-2009"]
+     "cite": ["iqbal-2009"],
+     "links": ["page:nutrient-fate#fat", "page:nutrient-fate#lipids-downstream"]
     },
     {
      "id": "cap",
@@ -1390,6 +1423,7 @@
       "zh-Hant": "固有層的血液微血管，從腸細胞吸收糖與胺基酸，經肝門脈系統運往肝臟。"
      },
      "cite": ["miner-williams-2014"],
+     "links": ["page:nutrient-fate#body"],
      "textColor": "#1D232B"
     },
     {
@@ -1413,6 +1447,7 @@
       "zh-Hant": "絨毛中央的淋巴微管。乳糜微粒太大，無法進入血液微血管，故進入乳糜管並隨淋巴運行。"
      },
      "cite": ["iqbal-2009", "petrova-2018"],
+     "links": ["page:nutrient-fate#lipids-downstream"],
      "textColor": "#1D232B"
     }
    ],
