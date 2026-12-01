@@ -2,7 +2,7 @@
 
 Clickable pathway diagrams for cell biology, a sibling of [Cell Atlas](https://isaac070405.github.io/cell-atlas/) in the Human Biology platform. It lives in the `site/pathways/` folder of [Diagrams](https://github.com/isaac070405/Diagrams) and is a separate page from the editor for drawing your own figures. Every part of a diagram has a card and a source chip, in English, Traditional Chinese (繁體中文) or both.
 
-## Diagrams (12) and pages (1)
+## Diagrams (12)
 
 | Group | Diagram | `?diagram=` |
 | --- | --- | --- |
@@ -18,14 +18,6 @@ Clickable pathway diagrams for cell biology, a sibling of [Cell Atlas](https://i
 | Cell death and signalling | Apoptosis: extrinsic and intrinsic pathways | `apoptosis` |
 | | Adrenergic receptor signalling | `adrenergic` |
 | Digestion | Digestion and absorption in the small intestine | `nutrient-absorption` |
-
-One full page sits beside the diagrams in the Digestion group of the menu:
-
-| Group | Page | Address |
-| --- | --- | --- |
-| Digestion | Nutrient absorption and fate: villus map, enterocyte views, gut hormone signalling and a body model with 10 organs (104 PubMed-checked references) | `nutrient-fate/` (`?diagram=nutrient-fate` redirects to it) |
-
-The diagram parts link to it with `page:nutrient-fate#<view>` keys, for example `page:nutrient-fate#fat`. The page links back to the diagram and to the Cell Atlas enterocyte. It is a self-contained file with its own text and references, so `check-data.mjs` checks only that the page exists and that every `page:` key names a page.
 
 `?diagram=electron-path&sel=n3` opens a diagram with one part selected.
 
