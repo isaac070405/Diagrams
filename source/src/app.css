@@ -671,3 +671,36 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .mk-pick-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; border-bottom: 1px solid var(--divider); }
 .mk-pick-scroll { overflow: auto; padding: 16px; }
 .mk-pick .mk-lib-head h1 { font-size: 28px; }
+
+/* 51 Chemical and biological equations */
+.rx-shape { fill: var(--paper); stroke: var(--ink); stroke-width: 1.5; }
+.rx-role-substrate { fill: var(--accent-100); stroke: var(--accent-700); }
+.rx-role-product { fill: var(--neutral-100); stroke: var(--ink); stroke-width: 1.9; }
+.rx-role-cofactor { stroke-dasharray: 4 3; }
+.rx-label, .rx-name, .rx-key { fill: var(--ink); font-family: var(--font-arial, Arial, sans-serif); }
+.rx-label { font-weight: 600; }
+.rx-name { font-weight: 400; }
+.rx-key { font-size: 12.5px; }
+.rx-shaft { fill: none; stroke: var(--ink); stroke-width: 1.7; stroke-linecap: round; }
+.rx-dashed { stroke-dasharray: 7 5; }
+.rx-dotted { stroke-dasharray: 1.5 5; }
+.rx-head { fill: var(--ink); stroke: var(--ink); stroke-width: .6; stroke-linejoin: round; }
+.rx-hook { fill: none; stroke: var(--ink); stroke-width: 1.3; stroke-linecap: round; }
+.rx-cat, .rx-cof, .rx-cond { fill: var(--ink); font-family: var(--font-arial, Arial, sans-serif); }
+.rx-enz { font-style: italic; }
+.rx-bold { font-weight: 700; }
+.rx-cond { fill: var(--ink-muted); }
+.rx-badge circle { fill: var(--paper); stroke: var(--ink); stroke-width: 1.2; }
+.rx-badge text { font: 700 10px var(--font-arial, Arial, sans-serif); fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+.rx-pal { display: flex; flex-wrap: wrap; gap: 4px; }
+.rx-pal-b { min-width: 30px; padding: 3px 6px; border: 1px solid var(--neutral-300, #ccc); background: var(--paper); color: var(--ink); border-radius: 3px; cursor: pointer; font: 600 13px var(--font-arial, Arial, sans-serif); }
+.rx-pal-b:hover { border-color: var(--accent); }
+.rx-prev { font-size: 17px; margin: 4px 0; padding: 6px 8px; border: 1px dashed var(--neutral-300, #ccc); min-height: 1.6em; white-space: pre-wrap; }
+.rx-uni { font-size: 14px; margin: 0; padding: 6px 8px; background: var(--neutral-100); white-space: pre-wrap; word-break: break-word; }
+.rx-btns { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.rx-row { display: grid; grid-template-columns: 1fr 1fr 22px; gap: 4px; align-items: center; }
+.rx-row3 { display: grid; grid-template-columns: 1fr 1fr 22px; gap: 4px; align-items: center; }
+.rx-row3b { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; }
+.rx-cond-row { display: grid; gap: 4px; padding: 6px; border: 1px solid var(--neutral-200, #ddd); border-radius: 3px; }
+.rx-ref { margin: 0; padding-left: 16px; font-size: 12.5px; display: grid; gap: 4px; }
+.rx-ref code { background: var(--neutral-100); padding: 0 3px; }

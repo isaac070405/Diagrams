@@ -213,7 +213,7 @@
     if (mode === "cycle") {
       var md = 0; nodes.forEach(function (q) { md = Math.max(md, q.w, q.h); });
       var ann = 0; (edges || []).forEach(function (e) { ann = Math.max(ann, e.gap || 0); });
-      var chord = Math.max(md * 0.9 + 60, ann + 50), rr = Math.max(n > 1 ? chord / (2 * Math.sin(Math.PI / n)) : 0, 80);
+      var chord = Math.max(md * 0.9 + 60, ann + 50), rr = Math.max(n > 1 ? chord / (2 * Math.sin(Math.PI / n)) : 0, 80) * 1.12;
       var rx = rr * (o.squash == null ? 1.25 : o.squash), ry = rr * 0.92;
       /* more width for rows of wide boxes */
       var maxW = 0; nodes.forEach(function (q) { maxW = Math.max(maxW, q.w); });
