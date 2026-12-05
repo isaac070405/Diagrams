@@ -4,7 +4,7 @@ Biological and metabolic diagrams.
 
 ## Diagram Workspace
 
-A browser editor for scientific figures: 38 diagram types for lab reports, essays and slides. Export as PNG, SVG or JPEG.
+A browser editor for scientific figures: 39 diagram types for lab reports, essays and slides. Export as PNG, SVG or JPEG.
 
 Open it online: https://isaac070405.github.io/Diagrams/
 
@@ -59,8 +59,13 @@ Icon credits and licences are in `site/icons/CREDITS.md`.
 | 47 | Rarefaction and species accumulation |
 | 49 | Macronutrient triangle (foods, meals and diets by % of energy; AU/NZ acceptable range) |
 | 50 | Nutritional geometry (nutrient space, food rails, intake target, performance landscape) |
+| 51 | Chemical and biological equations (substrates, products, cofactors, enzymes, conditions, arrows, status symbols) |
 
 Numbers are not reused: the gaps are editors folded into another one. Old links such as `#product-flow` and saved projects open the merged editor.
+
+## Chemical and biological equations
+
+Reactions drawn as species joined by arrows. A species is text, a shape (rectangle, rounded, oval, diamond, parallelogram, hexagon) or a structure from SMILES, with a role (substrate, product, intermediate, cofactor) and a status symbol (s), (ℓ), (g) or (aq). Each arrow points toward the product, the substrate, both, or shows equilibrium (⇌) or two arrows (⇄), and can be solid, dashed or dotted. Several arrows may join the same pair. Each arrow carries an enzyme or catalyst, cofactor pairs (ATP to ADP) and conditions: temperature (°C, K, °F), pressure (mmHg, kPa, Pa, atm, bar), pH, concentration (mM, mol/L, µM), absorbance with wavelength and time, with optional conversion to a second unit. Layouts: linear (with wrapping), cycle and branch; any species can be dragged. The LaTeX panel converts markup such as `\Delta G^{\circ\prime}`, `Ca^{2+}` or `\ce{2H2 + O2 -> 2H2O}` to Unicode text or rich text, and the same markup works in every label. Seven starting points: methane combustion, Haber process, hexokinase with structures, citric acid cycle, fates of pyruvate, opposing glycolysis and gluconeogenesis steps, and an absorbance assay.
 
 ## Contour plot
 
