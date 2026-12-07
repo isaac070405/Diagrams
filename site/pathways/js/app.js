@@ -32,6 +32,7 @@ $('theme-btn').addEventListener('click', () => {
 const state = { id: diagrams.diagrams[0].id, sel: null };
 function readUrl() {
   const q = new URLSearchParams(location.search);
+  if (q.get('diagram') === 'nutrient-absorption') { location.replace('nutrient-fate/'); return; }   // the old Digestion diagram is now this page
   if (diagrams.diagrams.some(d => d.id === q.get('diagram'))) state.id = q.get('diagram');
   state.sel = q.get('sel');
 }
@@ -75,9 +76,8 @@ function render() {
   $('ro-group').innerHTML = html(group.name);
   document.title = `${text(dg.name)} · ${text('site.title')}`;
 
-  $('dg-menu').innerHTML = diagrams.groups.map(g => `<div class="dg-group"><span>${html(g.name)}</span>${diagrams.diagrams.filter(d => d.group === g.id).map(d => `<button class="chip" data-diagram-open="${esc(d.id)}" aria-pressed="${d.id === state.id}">${html(d.name)}</button>`).join('')}</div>`).join('');
-  const full = dg.full ? `<p class="dg-full"><a class="chip" href="${esc(dg.full.href)}">${html(dg.full.label)} →</a></p>` : '';
-  $('vp-diagram').innerHTML = `${full}${drawDiagram(dg, state.sel)}<p class="muted cell3d-note">${html('diagram.pick')}</p>`;
+  $('dg-menu').innerHTML = diagrams.groups.map(g => `<div class="dg-group"><span>${html(g.name)}</span>${diagrams.diagrams.filter(d => d.group === g.id).map(d => `<button class="chip" data-diagram-open="${esc(d.id)}" aria-pressed="${d.id === state.id}">${html(d.name)}</button>`).join('')}${(g.pages ?? []).map(p => `<a class="chip" href="${esc(p.href)}">${html(p.name)} →</a>`).join('')}</div>`).join('');
+  $('vp-diagram').innerHTML = `${drawDiagram(dg, state.sel)}<p class="muted cell3d-note">${html('diagram.pick')}</p>`;
   $('dg-note').innerHTML = html('diagram.note');
 
   $('chart-body').innerHTML = `<ul class="queue parts">${dg.nodes.map(n => `<li><button data-id="${esc(n.id)}" aria-pressed="${n.id === state.sel}"><span>${html(n.name)}</span></button></li>`).join('')}</ul>`;

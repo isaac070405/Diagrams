@@ -2,7 +2,7 @@
 
 Clickable pathway diagrams for cell biology, a sibling of [Cell Atlas](https://isaac070405.github.io/cell-atlas/) in the Human Biology platform. It lives in the `site/pathways/` folder of [Diagrams](https://github.com/isaac070405/Diagrams) and is a separate page from the editor for drawing your own figures. Every part of a diagram has a card and a source chip, in English, Traditional Chinese (繁體中文) or both.
 
-## Diagrams (12)
+## Diagrams (11, plus the Nutrient fate page)
 
 | Group | Diagram | `?diagram=` |
 | --- | --- | --- |
@@ -17,7 +17,7 @@ Clickable pathway diagrams for cell biology, a sibling of [Cell Atlas](https://i
 | Gene expression | Protein synthesis: transcription and translation | `protein-synthesis` |
 | Cell death and signalling | Apoptosis: extrinsic and intrinsic pathways | `apoptosis` |
 | | Adrenergic receptor signalling | `adrenergic` |
-| Digestion | Digestion and absorption in the small intestine | `nutrient-absorption` |
+| Digestion | [Nutrient fate](nutrient-fate/): villus map with microvilli zoom, absorption of each nutrient, gut hormones and body model (own page, `nutrient-fate/`; the old `?diagram=nutrient-absorption` link redirects there) | |
 
 `?diagram=electron-path&sel=n3` opens a diagram with one part selected.
 

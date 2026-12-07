@@ -357,6 +357,3 @@ body.workspace .dg-svg { max-height: 70vh; }
 .dg-key-cyc { border-top-style: dashed; border-color: #7A4DB0; } .dg-key-ox { border-top-style: dashed; border-color: #B3261E; } .dg-key-rev { border-top-style: dashed; border-color: #3B4F9C; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .dg-cyc { stroke: #B896E6; } :root:not([data-theme="light"]) .dg-head-cyc { fill: #B896E6; } :root:not([data-theme="light"]) .dg-ox { stroke: #F07A72; } :root:not([data-theme="light"]) .dg-head-ox { fill: #F07A72; } :root:not([data-theme="light"]) .dg-rev { stroke: #8FA6EE; } :root:not([data-theme="light"]) .dg-head-rev { fill: #8FA6EE; } }
 :root[data-theme="dark"] .dg-cyc { stroke: #B896E6; } :root[data-theme="dark"] .dg-head-cyc { fill: #B896E6; } :root[data-theme="dark"] .dg-ox { stroke: #F07A72; } :root[data-theme="dark"] .dg-head-ox { fill: #F07A72; } :root[data-theme="dark"] .dg-rev { stroke: #8FA6EE; } :root[data-theme="dark"] .dg-head-rev { fill: #8FA6EE; }
-
-.dg-full { margin: 0 0 var(--s3); }
-.dg-full .chip { display: inline-block; padding: var(--s2) var(--s3); text-decoration: none; }
