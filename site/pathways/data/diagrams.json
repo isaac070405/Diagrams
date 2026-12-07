@@ -497,6 +497,13 @@
   },
   {
    "id": "nutrient-absorption",
+   "full": {
+    "href": "nutrient-fate/",
+    "label": {
+     "en": "Open the full villus map: zoom into the microvilli, 85 nutrient views, gut hormones and body fate",
+     "zh-Hant": "開啟完整絨毛圖：放大至微絨毛，含 85 個營養素視圖、腸道荷爾蒙及體內去向"
+    }
+   },
    "name": {
     "en": "Digestion and absorption in the small intestine",
     "zh-Hant": "小腸的消化與吸收"
