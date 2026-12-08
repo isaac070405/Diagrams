@@ -9,7 +9,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - Chemical and biological equations (51): species as text, shapes or SMILES structures with status symbols; arrows toward product, substrate or equilibrium (several per pair); enzyme or catalyst, cofactor pairs and conditions (temperature, pressure, pH, concentration, absorbance) with unit conversion; linear, cycle and branch layouts; and a LaTeX to Unicode or rich text converter. Library in `source/src/lib/reaction.js`, tests in `node tests/reaction.test.cjs`.
 
-- Pathway Diagrams in `site/pathways/`: 12 clickable pathway diagrams with cards and verified sources, including photosynthesis (light reactions, C3 and C4 plants) and chemosynthesis (hydrogen sulfide and methane), at https://isaac070405.github.io/Diagrams/pathways/.
+- Pathway Diagrams (`site/pathways/`, 12 clickable diagrams) removed. They moved to Cell Atlas as the Metabolic Pathway Diagram (`metabolic/`, 11 diagrams; the Digestion diagram is replaced by the Absorption part of the Cell level).
 
 - Nutrition science, a new group on the home page, with two editors:
   - Macronutrient triangle (49): the macronutrient template moved here from the ternary plot, plus the AU/NZ acceptable macronutrient distribution range and a diet-change path.
