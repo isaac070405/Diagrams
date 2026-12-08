@@ -15,7 +15,7 @@ Download the latest build from the Releases page.
 
 ### Pathway diagrams
 
-`site/pathways/` holds Pathway Diagrams: 12 clickable, cited pathway diagrams for cell biology (respiration, photosynthesis in C3 and C4 plants, chemosynthesis, protein synthesis, apoptosis, signalling and digestion), in English and Traditional Chinese. Open it online at https://isaac070405.github.io/Diagrams/pathways/. It is separate from the editor, and its notes are in `site/pathways/README.md`.
+The clickable maps of metabolic reactions moved to Cell Atlas as the Metabolic Pathway Diagram (https://isaac070405.github.io/cell-atlas/metabolic/). This repository keeps the editor for making your own biological pathway diagram and saving it as an image.
 
 Icon credits and licences are in `site/icons/CREDITS.md`.
 
