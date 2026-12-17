@@ -2,6 +2,7 @@ import { S } from '../sheet';
 import { EmptyHint, lines, num, Range, RowsText, startDrag, TextView, Toggle } from '../ui';
 const SHOWN = ['affected', 'carrier', 'deceased', 'proband'];
 import type { EditorDef, EditProps } from '../shell';
+import { FAMILY_HINT, FAMILY_TEMPLATES, FamilyControls, FamilyOverlay, FamilyRender, familyModel, familyRemove, isFamily } from './family';
 
 const FLAG: any = { affected: 'affected', carrier: 'carrier', xcarrier: 'xcarrier', 'x-carrier': 'xcarrier', deceased: 'deceased', proband: 'proband',
   unknown: 'unknownSt', 'adopted-in': 'adoptedIn', 'adopted-out': 'adoptedOut', pregnancy: 'pregnancy' };
@@ -65,7 +66,9 @@ function layout(people: any[], unions: any[], by: any, gap: number) {
   });
 }
 
-function PdOverlay({ data, set, sel, setSel, toSvg }: EditProps & { toSvg: any }) {
+function PdOverlay(props: EditProps & { toSvg: any }) {
+  if (isFamily(props.data)) return <FamilyOverlay {...props} />;
+  const { data, set, sel, setSel, toSvg } = props;
   const p = parse(data);
   return <>{p.people.map((q: any) => {
     const cx = 60 + q.x, cy = 30 + q.gen * 110, on = sel && sel.kind === 'person' && sel.id === q.id;
@@ -76,11 +79,12 @@ function PdOverlay({ data, set, sel, setSel, toSvg }: EditProps & { toSvg: any }
 
 export const pedigree: EditorDef = {
   hint: 'Drag a person sideways to move them. Arrow keys nudge the selected person.',
+  hintFor: d => isFamily(d) ? FAMILY_HINT : 'Drag a person sideways to move them. Arrow keys nudge the selected person.',
   blank: { gap: 90, gens: true, spec: 'I-1 m\nI-2 f\nII-1 f\nI-1 + I-2 > II-1' },
   Overlay: PdOverlay,
-  nudge: (d, sel, dx) => { const q = parse(d).people.find((x: any) => x.id === sel.id); return q && dx ? { px: { ...(d.px || {}), [q.id]: q.x + dx } } : null; },
-  findText: (d, text) => { const q = parse(d).people.find((x: any) => x.name === text.trim()); return q ? { kind: 'person', id: q.id } : null; },
-  remove: (d, sel) => ({ spec: String(d.spec || '').split('\n').map(l => {
+  nudge: (d, sel, dx) => { const q = (isFamily(d) ? familyModel(d).M : parse(d)).people.find((x: any) => x.id === sel.id); return q && dx ? { px: { ...(d.px || {}), [q.id]: q.x + dx } } : null; },
+  findText: (d, text) => { const t = text.trim(); const q = (isFamily(d) ? familyModel(d).M : parse(d)).people.find((x: any) => x.name === t || x.id === t); return q ? { kind: 'person', id: q.id } : null; },
+  remove: (d, sel) => isFamily(d) ? familyRemove(d, sel) : ({ spec: String(d.spec || '').split('\n').map(l => {
     const m = l.trim().match(/^(\S+)\s*([+=/])\s*(\S+)\s*(?:>\s*(.*))?$/);
     if (!m) return l.trim().split(/\s+/)[0] === sel.id ? null : l;
     if (m[1] === sel.id || m[3] === sel.id) return null;
@@ -88,7 +92,7 @@ export const pedigree: EditorDef = {
     return m[1] + ' ' + m[2] + ' ' + m[3] + (kids.length ? ' > ' + kids.join(', ') : '');
   }).filter(l => l != null).join('\n') }),
   id: 'pedigree', num: '04', name: 'Pedigree', field: 'Evolution and genetics',
-  blurb: 'Standard pedigree symbols with mating, sibship and descent lines, laid out from a list of people.',
+  blurb: 'Standard pedigree symbols with mating, sibship and descent lines, laid out from a list of people. A family tree version adds photos, names and birth dates.',
   templates: [
     {
       name: 'Autosomal recessive', desc: 'Carrier parents, an affected son and grandson', title: 'Autosomal recessive trait',
@@ -102,10 +106,21 @@ export const pedigree: EditorDef = {
     {
       name: 'Consanguinity', desc: 'First-cousin union with an affected child', title: 'First-cousin marriage',
       data: { gap: 90, gens: true, spec: 'I-1 m\nI-2 f\nII-1 m carrier\nII-2 f carrier\nII-3 f\nII-4 m\nIII-1 m carrier\nIII-2 f carrier\nIV-1 f affected proband\nIV-2 m\nI-1 + I-2 > II-1, II-2\nII-3 + II-1 > III-1\nII-2 + II-4 > III-2\nIII-1 = III-2 > IV-1, IV-2' }
-    }
+    },
+    ...FAMILY_TEMPLATES
   ],
-  stats: d => { const p = parse(d); return [[p.people.length, 'people'], [p.unions.length, 'unions']]; },
-  Controls: ({ data, set }) => (
+  stats: d => { if (isFamily(d)) { const m = familyModel(d).M; return [[m.people.length, 'people'], [m.unions.length, 'couples'], [m.gens.length, 'generations']]; } const p = parse(d); return [[p.people.length, 'people'], [p.unions.length, 'unions']]; },
+  Controls: (ep) => isFamily(ep.data) ? <FamilyControls {...ep} /> : <GeneticControls {...ep} />,
+  Render: ({ data }) => {
+    if (isFamily(data)) return <FamilyRender data={data} />;
+    const p = parse(data);
+    if (!p.people.length) return <EmptyHint text="Add people in the sidebar, e.g. “I-1 m”." />;
+    return <S.Pedigree x={60} y={30} genGap={110} people={p.people} unions={p.unions} showGens={data.gens} />;
+  },
+};
+
+function GeneticControls({ data, set }: EditProps) {
+  return (
     <>
       <RowsText id="pd-people" kicker="People" help="Name with a Roman numeral for the generation, e.g. II-3. Click a symbol's name on the sheet to find it." text={data.spec}
         match={l => !/[+=/]/.test(l.replace(/^\S+\s/, ''))}
@@ -128,10 +143,5 @@ export const pedigree: EditorDef = {
         {data.px && Object.keys(data.px).length ? <S.ToolButton onClick={() => set({ px: {} })}>Tidy: automatic positions</S.ToolButton> : null}
       </S.Panel>
     </>
-  ),
-  Render: ({ data }) => {
-    const p = parse(data);
-    if (!p.people.length) return <EmptyHint text="Add people in the sidebar, e.g. “I-1 m”." />;
-    return <S.Pedigree x={60} y={30} genGap={110} people={p.people} unions={p.unions} showGens={data.gens} />;
-  },
-};
+  );
+}

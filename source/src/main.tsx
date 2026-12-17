@@ -24,6 +24,7 @@ import './lib/calib.js';
 import './lib/funnel.js';
 import './lib/pie.js';
 import './lib/reaction.js';
+import './lib/family.js';
 import './lib/pca.js';
 import './lib/rarefy.js';
 import './lib/growth.js';
