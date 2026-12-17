@@ -24,7 +24,7 @@ Icon credits and licences are in `site/icons/CREDITS.md`.
 | 01 | System Thinking Circle |
 | 02 | Phylogenetic tree |
 | 03 | Flow diagram (process, product, lab method) |
-| 04 | Pedigree |
+| 04 | Pedigree (genetic, and a family tree version with photos, names and dates) |
 | 05 | Food web |
 | 06 | Punnett square |
 | 07 | Ecological pyramid |

@@ -704,3 +704,11 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .rx-cond-row { display: grid; gap: 4px; padding: 6px; border: 1px solid var(--neutral-200, #ddd); border-radius: 3px; }
 .rx-ref { margin: 0; padding-left: 16px; font-size: 12.5px; display: grid; gap: 4px; }
 .rx-ref code { background: var(--neutral-100); padding: 0 3px; }
+
+/* 04 Pedigree: family tree version (editors/family.tsx) */
+.sd-family .sd-ft-name { font-size: 12.5px; font-weight: 600; text-anchor: middle; dominant-baseline: hanging; }
+.sd-family .sd-ft-date { font-size: 11px; fill: var(--ink-muted); text-anchor: middle; dominant-baseline: hanging; }
+.sd-family .sd-ft-rule { stroke: var(--neutral-500); stroke-width: 1px; }
+.sd-family .sd-ft-ph { fill: var(--neutral-200); stroke: none; }
+.sd-family .sd-ft-key { font-size: 11.5px; dominant-baseline: central; text-anchor: start; }
+.sd-family .sd-ft-partner { stroke-dasharray: 6 4; }

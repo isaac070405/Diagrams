@@ -7,6 +7,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- Pedigree (04): a family tree version with no health or genetic information. Each person is a square, circle or diamond with a space inside for a photo and a name and birth date below (write-in lines when empty). Relationships: married, divorced, consanguineous, unmarried partners, fraternal and identical twins, adopted in and adopted out, deceased. Generations run top to bottom, elder to younger; siblings run left to right by birth date. Starting points "Family tree" and "Family tree: write-in". Library in `source/src/lib/family.js`, tests in `node tests/family.test.cjs`.
+
 - Chemical and biological equations (51): species as text, shapes or SMILES structures with status symbols; arrows toward product, substrate or equilibrium (several per pair); enzyme or catalyst, cofactor pairs and conditions (temperature, pressure, pH, concentration, absorbance) with unit conversion; linear, cycle and branch layouts; and a LaTeX to Unicode or rich text converter. Library in `source/src/lib/reaction.js`, tests in `node tests/reaction.test.cjs`.
 
 - Pathway Diagrams (`site/pathways/`, 12 clickable diagrams) removed. They moved to Cell Atlas as the Metabolic Pathway Diagram (`metabolic/`, 11 diagrams; the Digestion diagram is replaced by the Absorption part of the Cell level).
