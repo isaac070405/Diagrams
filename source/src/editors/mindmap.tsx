@@ -122,6 +122,17 @@ export const mindmap: EditorDef = {
   blurb: 'A central idea with curved, coloured branches read clockwise. Drag a branch to move it, and lock it so later edits do not disturb it.',
   hint: 'Drag a branch to move it and everything on it. Lock a branch to hold it in place.',
   templates: [
+    { name: 'Essay plan', desc: 'General use: sections in writing order', title: 'Essay plan',
+      caption: 'Plan of an essay, read clockwise from the upper right.',
+      data: { centre: 'Essay topic', nodes: tree([
+        ['i', '', 'Introduction'], ['i1', 'i', 'Context'], ['i2', 'i', 'Thesis'],
+        ['a', '', 'Argument 1'], ['a1', 'a', 'Evidence'], ['a2', 'a', 'Analysis'],
+        ['b', '', 'Argument 2'], ['b1', 'b', 'Evidence'], ['b2', 'b', 'Analysis'],
+        ['c', '', 'Conclusion'], ['c1', 'c', 'Summary'], ['c2', 'c', 'Implications']]) } },
+    { name: 'Project brainstorm', desc: 'General use: five questions', title: 'Project brainstorm',
+      caption: 'Questions to settle for a new project, read clockwise from the upper right.',
+      data: { centre: 'Project', nodes: tree([
+        ['g', '', 'Goal'], ['t', '', 'Tasks'], ['p', '', 'People'], ['d', '', 'Deadlines'], ['r', '', 'Risks']]) } },
     { name: 'Coral reef stressors', desc: 'Marine science, four main branches', title: 'Stressors on coral reefs',
       caption: 'Mind map of pressures on coral reefs, read clockwise from the upper right.',
       data: { centre: 'Coral reefs', nodes: tree([
