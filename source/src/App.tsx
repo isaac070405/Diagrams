@@ -28,6 +28,7 @@ import { km } from './editors/km';
 import { volcano } from './editors/volcano';
 import { heatmap } from './editors/heatmap';
 import { venn } from './editors/venn';
+import { mindmap } from './editors/mindmap';
 import { sankey } from './editors/sankey';
 import { pie } from './editors/pie';
 import { rarefaction } from './editors/rarefaction';
@@ -36,10 +37,10 @@ import { ICON_EDITOR, IconEditorPage } from './iconEditor';
 
 const EDITORS: EditorDef[] = [wheel, phylo, flowAll, pedigree, foodweb, punnett, pyramid, dkey, iceberg, scalebar, gradient];
 const PATHWAY = { id: 'biological-pathway', num: '12', name: 'Biological pathway', field: 'Cells and measurement', blurb: 'Signalling and metabolic pathways with compartments, 80 BioRender icons and a Claude first draft.' };
-const ALL: any[] = [...EDITORS, PATHWAY, timeline, ternary, pkpd, sar, mechanism, wellplate, blot, contour, transect, treemap, radar, reportingFlow, forest, km, curveFit, scatterAll, diagnosticPlots, groupCompare, volcano, heatmap, venn, sankey, pie, rarefaction, macronutrient, nutrigeo, reaction];
+const ALL: any[] = [...EDITORS, PATHWAY, timeline, ternary, pkpd, sar, mechanism, wellplate, blot, contour, transect, treemap, radar, reportingFlow, forest, km, curveFit, scatterAll, diagnosticPlots, groupCompare, volcano, heatmap, venn, sankey, pie, rarefaction, macronutrient, nutrigeo, reaction, mindmap];
 const FIELDS = ['All', 'Methods', 'Evolution and genetics', 'Ecology', 'Cells and measurement', 'Pharmacology', 'Evidence and clinical', 'Nutrition science'];
 
-const WORDS: any = { 15: 'Fifteen', 16: 'Sixteen', 17: 'Seventeen', 18: 'Eighteen', 19: 'Nineteen', 20: 'Twenty', 21: 'Twenty-one', 22: 'Twenty-two', 23: 'Twenty-three', 24: 'Twenty-four', 25: 'Twenty-five', 26: 'Twenty-six', 27: 'Twenty-seven', 28: 'Twenty-eight', 29: 'Twenty-nine', 30: 'Thirty', 31: 'Thirty-one', 32: 'Thirty-two', 33: 'Thirty-three', 34: 'Thirty-four', 35: 'Thirty-five', 36: 'Thirty-six', 37: 'Thirty-seven', 38: 'Thirty-eight', 39: 'Thirty-nine', 40: 'Forty', 41: 'Forty-one', 42: 'Forty-two', 43: 'Forty-three', 44: 'Forty-four', 45: 'Forty-five', 46: 'Forty-six', 47: 'Forty-seven', 48: 'Forty-eight', 49: 'Forty-nine', 50: 'Fifty', 51: 'Fifty-one' };
+const WORDS: any = { 15: 'Fifteen', 16: 'Sixteen', 17: 'Seventeen', 18: 'Eighteen', 19: 'Nineteen', 20: 'Twenty', 21: 'Twenty-one', 22: 'Twenty-two', 23: 'Twenty-three', 24: 'Twenty-four', 25: 'Twenty-five', 26: 'Twenty-six', 27: 'Twenty-seven', 28: 'Twenty-eight', 29: 'Twenty-nine', 30: 'Thirty', 31: 'Thirty-one', 32: 'Thirty-two', 33: 'Thirty-three', 34: 'Thirty-four', 35: 'Thirty-five', 36: 'Thirty-six', 37: 'Thirty-seven', 38: 'Thirty-eight', 39: 'Thirty-nine', 40: 'Forty', 41: 'Forty-one', 42: 'Forty-two', 43: 'Forty-three', 44: 'Forty-four', 45: 'Forty-five', 46: 'Forty-six', 47: 'Forty-seven', 48: 'Forty-eight', 49: 'Forty-nine', 50: 'Fifty', 51: 'Fifty-one', 52: 'Fifty-two' };
 
 /* ids of editors folded into a merged one still open the merged editor */
 const unalias = (h: string) => { const m = ALL.find((e: any) => e.legacy && e.legacy.some((l: any) => l.id === h)); return m ? m.id : h; };

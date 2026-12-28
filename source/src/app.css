@@ -712,3 +712,16 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .sd-family .sd-ft-ph { fill: var(--neutral-200); stroke: none; }
 .sd-family .sd-ft-key { font-size: 11.5px; dominant-baseline: central; text-anchor: start; }
 .sd-family .sd-ft-partner { stroke-dasharray: 6 4; }
+
+/* mind map (52) */
+.mm-branch { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.mm-centre { fill: var(--accent-100); stroke: var(--accent); stroke-width: 2; }
+.mm-centre-text { font-size: 16px; font-weight: 700; fill: var(--ink); }
+.mm-text { font-size: var(--mm-size, 14px); fill: var(--ink); }
+.mm-main { font-weight: 700; }
+.mm-num { font-size: 10.5px; font-weight: 700; fill: var(--ink); }
+.mm-lock { fill: var(--accent); stroke: var(--accent); stroke-width: 1.5; pointer-events: none; }
+.mm-lock path { fill: none; }
+.mm-outline { display: flex; flex-direction: column; max-height: 260px; overflow: auto; }
+.mm-row { font: inherit; text-align: left; background: none; border: 0; color: inherit; padding: 4px 8px; cursor: pointer; }
+.mm-row[data-on="1"] { background: var(--accent-100); color: var(--ink); }

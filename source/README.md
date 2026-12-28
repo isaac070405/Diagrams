@@ -36,4 +36,5 @@ Copy `bundle.html` to `../site/index.html`. `public/pathway.html` and `public/ic
 - `src/lib/regress.js`, `enzyme.js` and `sankey.js`: regression, Michaelis-Menten fitting and Sankey layout for diagrams 40 to 42, run with `node tests/stats.test.cjs`
 - `src/lib/calib.js`, `funnel.js` and `pie.js`: calibration fits, Egger's test and pie geometry for diagrams 43 to 45, run with `node tests/stats.test.cjs`
 - `src/lib/pca.js`, `rarefy.js` and `growth.js`: principal components, rarefaction and growth-curve fitting for diagrams 46 to 48, run with `node tests/stats.test.cjs`
+- `src/lib/mindmap.js` and `src/editors/mindmap.tsx`: mind map layout, dragging and locking (52), run `node tests/mindmap.test.cjs`
 - `src/lib/reaction.js` and `src/editors/reaction.tsx`: LaTeX markup, conditions, unit conversion and layouts for the equation editor (51), run `node tests/reaction.test.cjs`
