@@ -11,9 +11,10 @@ pnpm approve-builds          # once: allow Parcel's native helpers
 rm -rf dist bundle.html
 pnpm exec parcel build index.html --dist-dir dist --no-source-maps
 pnpm exec html-inline dist/index.html > bundle.html
+node scripts/publish-site.cjs
 ```
 
-Copy `bundle.html` to `../site/index.html`. `public/pathway.html` and `public/icons/` go next to it.
+The last command copies `bundle.html` to `../site/index.html` and adds the app icon links. `public/pathway.html` and `public/icons/` go next to it.
 
 ## Layout
 

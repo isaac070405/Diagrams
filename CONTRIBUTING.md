@@ -17,7 +17,7 @@ For security problems, follow [SECURITY.md](SECURITY.md) instead.
 1. Fork the repository and create a branch from `main`.
 2. Edit the code in `source/`. Build steps are in [source/README.md](source/README.md).
 3. Run the tests that cover your change, for example `node tests/xyaxis.test.cjs`, `node tests/contour.test.cjs` or `node tests/kite.test.cjs` `node tests/treemap.test.cjs`, `node tests/radar.test.cjs` or `node tests/stats.test.cjs` from `source/`.
-4. Copy the rebuilt `bundle.html` to `site/index.html`. `site/pathway.html` and `site/icons/` stay beside it.
+4. Run `node scripts/publish-site.cjs` from `source/` to copy the rebuilt `bundle.html` to `site/index.html` with the app icon links. `site/pathway.html` and `site/icons/` stay beside it.
 5. Open a pull request that says what changed and why.
 
 ## Guidelines
