@@ -32,6 +32,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Timeline (14): a "Stages (no dates)" scale with free-text labels and drag reorder.
 - 12 editors folded into 6 merged ones (48 to 36 types). See `docs/flexibility-project.md`.
 
+### Fixed
+
+- App icon links (favicon, home-screen icon, web manifest) are back on the home page. The 17 December rebuild had removed them. `source/scripts/publish-site.cjs` now adds them after each build.
+
 ## [1.1.0] - 2026-11-15
 
 The workspace grows from 21 to 48 diagram types, with an icon library, many editor improvements and accessibility fixes.
