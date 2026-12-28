@@ -4,7 +4,7 @@ Biological and metabolic diagrams.
 
 ## Diagram Workspace
 
-A browser editor for scientific figures: 39 diagram types for lab reports, essays and slides. Export as PNG, SVG or JPEG.
+A browser editor for scientific figures: 40 diagram types for lab reports, essays and slides. Export as PNG, SVG or JPEG.
 
 Open it online: https://isaac070405.github.io/Diagrams/
 
@@ -60,6 +60,7 @@ Icon credits and licences are in `site/icons/CREDITS.md`.
 | 49 | Macronutrient triangle (foods, meals and diets by % of energy; AU/NZ acceptable range) |
 | 50 | Nutritional geometry (nutrient space, food rails, intake target, performance landscape) |
 | 51 | Chemical and biological equations (substrates, products, cofactors, enzymes, conditions, arrows, status symbols) |
+| 52 | Mind map (coloured branches, drag and lock) |
 
 Numbers are not reused: the gaps are editors folded into another one. Old links such as `#product-flow` and saved projects open the merged editor.
 

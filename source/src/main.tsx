@@ -28,6 +28,7 @@ import './lib/family.js';
 import './lib/pca.js';
 import './lib/rarefy.js';
 import './lib/growth.js';
+import './lib/mindmap.js';
 import './ds/tokens.css';
 import './ds/bundle.css';
 import './app.css';
